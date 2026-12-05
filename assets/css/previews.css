@@ -1,46 +1,75 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+/* Rendered at 600x315 CSS px with device scale factor 2 -> 1200x630 PNG */
+:root {
+  --preview-bg: #FAF9FD;
+  --preview-text: #1A1726;
+  --preview-muted: #6A6580;
+  --preview-primary: #6B38D4;
+  --preview-accent: #B794FF;
+}
 
-html {
-    font-size: 16px;
-  }
-  
-  body {
-    /* background: #614bc3; */
-    background: rgb(97,75,195);
-    background: linear-gradient(40deg, rgba(97,75,195,1) 15%, rgba(68,205,213,1) 85%);
-    background: -webkit-linear-gradient(40deg, rgba(97,75,195,1) 15%, rgba(68,205,213,1) 85%);
-    width: 600px;
-    height: 330px;
-    position: relative;
-    margin: 0;
-  }
-  
-  .box {
-    background-color: #fff;
-    color: #000;
-    font-family: 'Space Grotesk';
-    padding: 25px; 
-    margin: 20px; 
-    height: 240px;
-    position: relative;
-  }
+* {
+  box-sizing: border-box;
+}
 
-  .title {
-    position: absolute;
-    top: 50px;
-    max-width: 500px;
-    > h2 {
-        margin: 0;
-        font-size: 42px;
-    }
-  }
+html,
+body {
+  margin: 0;
+  width: 600px;
+  height: 315px;
+  overflow: hidden;
+}
 
-  .footer {
-    position: absolute;
-    bottom: 50px;
-    max-width: 500px;
-    > h3 {
-        margin: 0;
-        font-size: 20px;
-    }
+body {
+  background: linear-gradient(40deg, var(--preview-primary) 15%, var(--preview-accent) 85%);
+  padding: 18px;
+  font-family: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.box {
+  height: 100%;
+  background-color: var(--preview-bg);
+  color: var(--preview-text);
+  padding: 32px 36px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.title .hash {
+  color: var(--preview-primary);
+  font-family: 'Geist Mono', ui-monospace, Menlo, monospace;
+  font-weight: 500;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-family: 'Geist Mono', ui-monospace, Menlo, monospace;
+  font-size: 14px;
+  color: var(--preview-muted);
+  white-space: nowrap;
+}
+
+.footer .author {
+  color: var(--preview-text);
+  font-weight: 500;
+}
+
+.footer .site {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }

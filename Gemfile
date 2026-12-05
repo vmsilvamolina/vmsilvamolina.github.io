@@ -9,9 +9,7 @@ group :jekyll_plugins do
   gem "jekyll-gist"
   gem "jekyll-feed"
   gem "jemoji"
-  gem "imgkit"
 end
 
 gem "webrick", "~> 1.7"
-gem "wkhtmltoimage-binary", "~> 0.12.5"
 gem "faraday-retry"
