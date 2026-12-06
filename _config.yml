@@ -27,6 +27,9 @@ plugins:
   - jekyll-paginate
   - jekyll-feed
 
+sass:
+  silence_deprecations: [import]   # Jekyll >= 4.3 (Dart Sass): theme still uses @import
+
 addons:
   back_to_top            : true                  # true (default), false
   share_post             : true                  # true (default), false
