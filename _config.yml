@@ -28,6 +28,7 @@ plugins:
   - jekyll-feed
 
 sass:
+  style: compressed
   silence_deprecations: [import]   # Jekyll >= 4.3 (Dart Sass): theme still uses @import
 
 addons:
