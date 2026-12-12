@@ -1,6 +1,6 @@
 ---
 title: Integración de Ansible y Azure (parte 2)
-date: 2018-06-01T18:57:00+00:00
+date: 2018-06-01T18:57:25+00:00
 author: Victor Silva
 layout: post
 permalink: /integracion-ansible-azure-2/

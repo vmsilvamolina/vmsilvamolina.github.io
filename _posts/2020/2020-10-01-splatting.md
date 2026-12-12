@@ -1,7 +1,7 @@
 --- 
 title: "PowerShell Splatting: ¿qué y por qué?"
 author: Victor Silva
-date: 2020-10-01T23:59:00+00:00 
+date: 2020-10-01T23:59:56+00:00 
 layout: post 
 permalink: /powershell-splatting/
 excerpt: 'PowerShell tiene muchas, pero muchas cosas buenas (hasta diría que excelentes, pero quiero mantener mi subjetividad lo más alejada posible). Cosas que simplifican el día a día, el uso y hasta el formato de las expresiones y estructuras. Y es por esto último que quiero hablar del "Splatting", o cómo hacer que los valores de los parámetros de una función se vean lindos y ordenados.'

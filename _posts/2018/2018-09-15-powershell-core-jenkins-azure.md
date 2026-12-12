@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Core y Jenkins en Azure"
-date: 2018-09-15T18:57:00+00:00
+date: 2018-09-15T18:57:26+00:00
 author: Victor Silva
 layout: post
 permalink: /powershell-core-jenkins-azure/

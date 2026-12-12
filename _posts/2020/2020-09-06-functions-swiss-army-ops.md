@@ -1,7 +1,7 @@
 --- 
 title: "Azure Functions with PowerShell: Swiss army knife for Ops [English]"
 author: Victor Silva
-date: 2020-09-06T07:45:00+00:00 
+date: 2020-09-06T07:45:40+00:00 
 layout: post 
 permalink: /functions-swiss-army-ops/
 excerpt: "Nowadays, infrastructure tasks have reached a new level with the help of devs tools (like control version system) but, operations teams take all of the advantages of 'new world'? Serverless computing enables ways to build and create applications without concern about managing the infrastructure."

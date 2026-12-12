@@ -1,7 +1,7 @@
 --- 
 title: "PowerShell module for Azure Functions [English]"
 author: Victor Silva
-date: 2020-07-23T21:25:00+00:00 
+date: 2020-07-23T21:25:35+00:00 
 layout: post 
 permalink: /powershell-module-functions/
 excerpt: "I'll take a look at some of the cmdlets that are included in this initial release of the new Azure Functions module for PowerShell. The detailed tasks on this post using the module include: deploy a new function app, modify some of the settings using the Update cmdlets, and then clean-up-the-house by deleting the resources at the end."

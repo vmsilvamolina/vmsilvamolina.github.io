@@ -1,7 +1,7 @@
 ---
 title: "Failed to connect to github.com port 443: Timed out [English]"
 author: Victor Silva
-date: 2018-10-19T20:04:00+00:00
+date: 2018-10-19T20:04:42+00:00
 layout: post
 permalink: /failed-to-connect-to-github/
 excerpt: "Last week I worked behind a corporate proxy. This really was a headache because everyone knows that you have an implicit restriction when you try to surf the web. But ... I didn´t know the problems I could have with GitHub, trying to sync my repos."

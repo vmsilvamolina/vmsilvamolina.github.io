@@ -1,7 +1,7 @@
 --- 
 title: "2 maneras de trabajar con XML desde PowerShell" #XML desde PowerShell al desnudo
 author: Victor Silva
-date: 2020-05-25T16:37:00+00:00 
+date: 2020-05-25T16:37:25+00:00 
 layout: post 
 permalink: /xml-powershell/
 excerpt: "Una de las frustraciones más grande con las que uno se encuentra al momento de iniciarse con PowerShell es la simple tarea de introducir y extraer (u obtener) datos. Por consecuente, si se desear avanzar en el camino de luz que PowerShell nos brinda, se debe saber trabajar con XML, ya que es un formato de intercambio de datos esencial y aún vigente para garantizar la preservación de los datos de un objeto. Eso sin contar que PowerShell siempre facilita las tareas..."

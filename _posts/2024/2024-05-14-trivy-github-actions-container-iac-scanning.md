@@ -1,7 +1,7 @@
 ---
 title: 'Trivy in GitHub Actions: Container and IaC Scanning in One Pipeline'
 author: Victor Silva
-date: 2024-05-14T10:00:00+00:00
+date: 2024-05-14T10:00:54+00:00
 layout: post
 permalink: /trivy-github-actions-container-iac-scanning/
 excerpt: "Running separate scanners for container images and Terraform is common but wasteful. Trivy covers both scan types in a single tool. This post walks through building a GitHub Actions pipeline that scans images and IaC, uploads SARIF to the Security tab, and gates the build on HIGH and CRITICAL findings."

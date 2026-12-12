@@ -1,7 +1,7 @@
 --- 
 title: "¿Tail en PowerShell?"
 author: Victor Silva
-date: 2020-02-17T23:18:00+00:00 
+date: 2020-02-17T23:18:27+00:00 
 layout: post 
 permalink: /powershell-tail/
 excerpt: "¿A quién le gusta leer logs casi 'infinitos'? Creo que es una tarea que en Windows por mucho tiempo resultó bastante tediosa, sin contar que hacerlo desde el bloc de notas le pone un condimento adicional y, más aún, resolviendo el problema en tiempo real"

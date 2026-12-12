@@ -1,7 +1,7 @@
 ---
 title: "Query Webservices with Powershell [English]"
 author: Victor Silva
-date: 2019-09-02T22:21:00+00:00
+date: 2019-09-02T22:21:45+00:00
 layout: post
 permalink: /query-webservices-powershell/
 excerpt: "This post will introduce you to webservices and how you can interact with them using PowerShell. But first: What is a web service? The term describes a standarized way of integrating Web-based applications using the open standards (XML, SOAP, WSDL and UDDI) over an Internet protocol network."

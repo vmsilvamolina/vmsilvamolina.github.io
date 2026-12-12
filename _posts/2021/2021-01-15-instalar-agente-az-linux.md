@@ -1,7 +1,7 @@
 --- 
 title: "How to install Azure VM agent on Linux [English]"
 author: Victor Silva
-date: 2021-01-15T15:34:00+00:00 
+date: 2021-01-15T15:34:20+00:00 
 layout: post 
 permalink: /install-azure-vm-linux-agent/
 excerpt: 'Azure Virtual Machines use a lightweight process that manages the interaction with the Azure Fabric Controller, has a fundamental role in enabling and executing virtual machine extensions. This extension also enables administrative features such as resetting a password of a VM user. Another key point is to work with post-deployment configurations like software installation and configuration or enable backup.'

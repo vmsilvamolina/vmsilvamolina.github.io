@@ -1,6 +1,6 @@
 ---
 title: "Azure, SMTP y PowerShell"
-date: 2018-08-11T18:57:00+00:00
+date: 2018-08-11T18:57:38+00:00
 author: Victor Silva
 layout: post
 permalink: /powershell-azure-smtp/

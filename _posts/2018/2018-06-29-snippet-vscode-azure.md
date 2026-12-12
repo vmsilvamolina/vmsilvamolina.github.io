@@ -1,6 +1,6 @@
 ---
 title: Crear un Snippet en VSCode para Azure
-date: 2018-06-29T18:57:00+00:00
+date: 2018-06-29T18:57:09+00:00
 author: Victor Silva
 layout: post
 permalink: /snippets-vscode-azure/

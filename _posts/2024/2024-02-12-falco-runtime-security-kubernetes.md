@@ -1,7 +1,7 @@
 ---
 title: 'Getting Started with Falco for Runtime Security in Kubernetes'
 author: Victor Silva
-date: 2024-02-12T10:00:00+00:00
+date: 2024-02-12T10:00:47+00:00
 layout: post
 permalink: /falco-runtime-security-kubernetes/
 excerpt: "Most Kubernetes security tools stop at the cluster perimeter. Falco watches what happens inside - at the syscall level. This post walks through installing Falco with modern-eBPF, writing a custom rule, and routing alerts with Falco Sidekick."

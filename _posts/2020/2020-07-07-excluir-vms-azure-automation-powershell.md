@@ -1,7 +1,7 @@
 --- 
 title: "Excluir VMs de la Azure Automation Account con PowerShell"
 author: Victor Silva
-date: 2020-07-07T20:16:00+00:00 
+date: 2020-07-07T20:16:27+00:00 
 layout: post 
 permalink: /excluir-vms-azure-automation-powershell/
 excerpt: "Azure Automation permite ejecutar de manera automatizada procesos y flujos para, entre otras cosas, controlar costos en Azure. Una de las tareas más comunes es definir horas de actividad en ciertas VMs para así mantener en ejecución las cargas de trabajo cuando realmente sea necesario, aunque en ciertos casos necesitamos hacer exepciones o exclusiones."

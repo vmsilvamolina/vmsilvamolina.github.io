@@ -1,6 +1,6 @@
 ---
 title: Cambiar password en ADFS
-date: 2018-07-07T18:57:00+00:00
+date: 2018-07-07T18:57:53+00:00
 author: Victor Silva
 layout: post
 permalink: /cambiar-password-adfs/

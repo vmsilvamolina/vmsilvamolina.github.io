@@ -1,7 +1,7 @@
 ---
 title: "Deshabilitar/Habilitar el proxy desde PowerShell"
 author: Victor Silva
-date: 2018-11-22T22:21:00+00:00
+date: 2018-11-22T22:21:21+00:00
 layout: post
 permalink: /deshabilitar-habilitar-proxy/
 excerpt: "Hace un par de post comenté que estuve trabajando detrás de un proxy corporativo, y estos días he vuelto a estar en la misma condición. Por lo que al llevarme el equipo a mi casa, me encontraba con la necesidad de estar modificando la configuración del proxy en Internet Explorer para poder nevegar tranquilo."

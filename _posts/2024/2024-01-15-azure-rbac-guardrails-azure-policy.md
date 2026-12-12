@@ -1,7 +1,7 @@
 ---
 title: 'Enforcing Azure RBAC Guardrails with Azure Policy'
 author: Victor Silva
-date: 2024-01-15T10:00:00+00:00
+date: 2024-01-15T10:00:18+00:00
 layout: post
 permalink: /azure-rbac-guardrails-azure-policy/
 excerpt: "Over-permissive role assignments are one of the most common misconfigurations in Azure. Azure Policy's deny effect lets you block Owner and Contributor assignments at subscription scope before they are created — not just flag them after the fact. This post walks through building the guardrail with Terraform."

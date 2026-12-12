@@ -1,6 +1,6 @@
 ---
 title: El parámetro Passthru en PowerShell
-date: 2018-03-10T23:51:00+00:00
+date: 2018-03-10T23:51:51+00:00
 author: Victor Silva
 layout: post
 permalink: /passthru-en-powershell/
