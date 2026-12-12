@@ -1,0 +1,21 @@
+[1;32m$[0m creds boundary set --credential agent-ro --policy file:///tmp/credsd-wide.json
+[31mApproval required: replace the boundary of credential 'agent-ro'[0m
+      current  sha256:bc4a712ef406d72126c31262a89d33b5bdfa0e1188338c50c8c393b15d7a2ba1
+      new      sha256:113496d8f8dd96a266c613bbe29e56385781f6c9323dab4dc33b9b64e27750e8
+      { "Statement": [ { "Action": "*", "Effect": "Allow", "Resource": "*" } ] }
+[32m      verified with AWS: sts:GetScopedCredentials accepted the policy[0m
+
+[33mPending request req-643a3d205f57 (expires in 15m).[0m
+Approve from a privileged session:
+
+[33m  sudo creds request approve req-643a3d205f57[0m
+
+Or withdraw it: creds request withdraw req-643a3d205f57
+
+To approve with Touch ID instead, enroll a presence key: creds presence enroll
+[1;32m$[0m creds remove --credential work
+Remove credential 'work' and its encrypted data? [y/N] y
+[31mApproval required: remove credential 'work' and its sealed data[0m
+[33mPending request req-0eed905f457a (expires in 15m).[0m
+[1;32m$[0m creds request withdraw req-643a3d205f57
+[32m✓ withdrew req-643a3d205f57; nothing was changed[0m

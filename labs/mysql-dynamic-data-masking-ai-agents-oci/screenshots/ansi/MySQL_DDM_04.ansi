@@ -1,0 +1,21 @@
+[2m-- session: root (DBA)[0m
+[1;32mmysql>[0m CREATE TABLE t_shot (id INT PRIMARY KEY, email VARCHAR(254) MASKING POLICY p_email);
+Query OK
+[1;32mmysql>[0m INSERT INTO t_shot VALUES (1, 'ana.pereira@example.com');
+Query OK
+[1;32mmysql>[0m SELECT email FROM t_shot;
++------------------+
+| email            |
++------------------+
+| a***@example.com |
++------------------+
+[1;32mmysql>[0m ALTER TABLE t_shot MODIFY email VARCHAR(320);
+Query OK
+[1;32mmysql>[0m SELECT email FROM t_shot;
++-------------------------+
+| email                   |
++-------------------------+
+| ana.pereira@example.com |
++-------------------------+
+[1;32mmysql>[0m ALTER TABLE t_shot ADD INDEX ix_email (email);
+Query OK

@@ -1,0 +1,11 @@
+[2m-- HeatWave 26.10.0-u1-cloud, masked DEFINER views in support_ai, session: agent_ai[0m
+[1;32mmysql>[0m SELECT c.full_name, c.email, c.phone, c.gov_id, p.pan FROM support_ai.customers c JOIN support_ai.payment_methods p ON p.customer_id = c.id WHERE c.id = 1042;
++-------------+------------------+--------------+----------+------------------+
+| full_name   | email            | phone        | gov_id   | pan              |
++-------------+------------------+--------------+----------+------------------+
+| Ana Pereira | a***@example.com | XXXXXXXX0187 | REDACTED | XXXXXXXXXXXX4242 |
++-------------+------------------+--------------+----------+------------------+
+[1;32mmysql>[0m SELECT id, email FROM support.customers WHERE id = 1042;
+[31mERROR 1142 (42000): SELECT command denied to user 'agent_ai'@'ddm-lab-app.app.ddmlab.oraclevcn.com' for table 'customers'[0m
+[1;32mmysql>[0m SHOW CREATE VIEW support_ai.customers;
+[31mERROR 1142 (42000): SHOW VIEW command denied to user 'agent_ai'@'ddm-lab-app.app.ddmlab.oraclevcn.com' for table 'customers'[0m

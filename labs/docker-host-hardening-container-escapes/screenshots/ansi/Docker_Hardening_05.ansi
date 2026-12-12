@@ -1,0 +1,13 @@
+[1;36mrootless$[0m docker info --format '{{json .SecurityOptions}}'
+["name=seccomp,profile=builtin","name=rootless","name=cgroupns"]
+[1;36mrootless$[0m docker run --rm busybox cat /proc/self/uid_map
+         0        501          1
+         1     524288 1073741824
+[1;36mrootless$[0m ps -o user,uid,cmd -C sleep   # container 'root', seen from the host
+victor     501 sleep 60
+[1;36mrootless$[0m docker run --rm busybox cat /proc/self/attr/current
+[31mrootlesskit (unconfined)[0m
+[1;36mrootless$[0m docker run --rm python:3.13-slim python3 -c "$T"
+[32mdefault: BLOCKED: [Errno 1] Operation not permitted[0m
+[1;36mrootless$[0m docker run --rm --security-opt seccomp=unconfined python:3.13-slim python3 -c "$T"
+[31mseccomp off, rootless: AF_ALG OPEN[0m

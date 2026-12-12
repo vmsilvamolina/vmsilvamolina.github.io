@@ -1,0 +1,10 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Sid": "AllowLabQueue", "Effect": "Allow",
+      "Action": ["sqs:GetQueueAttributes", "sqs:SendMessage", "sqs:ReceiveMessage", "sqs:DeleteQueue", "sqs:SetQueueAttributes"],
+      "Resource": "arn:aws:sqs:*:*:ats-lab-*" },
+    { "Sid": "AllowListRoles", "Effect": "Allow", "Action": "iam:ListRoles", "Resource": "*" },
+    { "Sid": "DenyDeleteQueue", "Effect": "Deny", "Action": "sqs:DeleteQueue", "Resource": "*" }
+  ]
+}

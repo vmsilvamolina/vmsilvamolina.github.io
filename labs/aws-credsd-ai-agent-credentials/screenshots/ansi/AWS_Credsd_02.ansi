@@ -1,0 +1,29 @@
+[1;32m$[0m aws sts get-caller-identity --profile credsd-work --query Arn --output text
+arn:aws:sts::<acct>:assumed-role/AWSReservedSSO_Developer_7f8ba7e9ea10bedf/victor-lab
+[1;32m$[0m aws sts get-caller-identity --profile credsd-agent --query Arn --output text
+arn:aws:sts::<acct>:assumed-role/AWSReservedSSO_AgentReadOnly_26eac684429cba61/victor-lab
+
+[2m# human profile: write allowed by the Developer role[0m
+[1;32m$[0m aws s3 cp /tmp/credsd-work.txt s3://credsd-lab-1e48ce93/reports/work.txt --profile credsd-work
+upload: /tmp/credsd-work.txt to s3://credsd-lab-1e48ce93/reports/work.txt
+
+[2m# agent profile: read allowed by boundary[0m
+[1;32m$[0m aws s3 ls s3://credsd-lab-1e48ce93/reports/ --profile credsd-agent
+2026-12-04 18:19:17         32 seed.txt
+2026-12-04 18:28:01         16 work.txt
+[1;32m$[0m aws s3 cp s3://credsd-lab-1e48ce93/reports/seed.txt - --profile credsd-agent
+seed object from the credsd lab
+
+[2m# agent profile: write allowed by AgentReadOnly role, denied by boundary[0m
+[1;32m$[0m aws s3 cp /tmp/credsd-work.txt s3://credsd-lab-1e48ce93/reports/agent-test-1796419674.txt --profile credsd-agent
+[31mupload failed: /tmp/credsd-work.txt to s3://credsd-lab-1e48ce93/reports/agent-test-1796419674.txt An error occurred (AccessDenied) when[0m
+[31m    calling the PutObject operation: User: arn:aws:sts::<acct>:assumed-role/AWSReservedSSO_AgentReadOnly_26eac684429cba61/victor-lab is not[0m
+[31m    authorized to perform: s3:PutObject on resource: "arn:aws:s3:::credsd-lab-1e48ce93/reports/agent-test-1796419674.txt" because no session[0m
+[31m    policy allows the s3:PutObject action[0m
+
+[2m# agent profile: ReadOnlyAccess on role, but outside boundary[0m
+[1;32m$[0m aws iam list-users --profile credsd-agent --max-items 1 --query length(Users)
+
+[31maws: [ERROR]: An error occurred (AccessDenied) when calling the ListUsers operation: User: arn:aws:sts::<acct>:assumed-[0m
+[31m    role/AWSReservedSSO_AgentReadOnly_26eac684429cba61/victor-lab is not authorized to perform: iam:ListUsers on resource:[0m
+[31m    arn:aws:iam::<acct>:user/ because no session policy allows the iam:ListUsers action[0m

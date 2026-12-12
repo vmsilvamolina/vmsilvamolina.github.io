@@ -1,0 +1,10 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Sid": "AllowLabQueues", "Effect": "Allow", "Action": "sqs:*", "Resource": "arn:aws:sqs:*:*:ats-lab-*" },
+    { "Sid": "AllowSelfInspection", "Effect": "Allow",
+      "Action": ["iam:ListAttachedRolePolicies", "iam:ListRolePolicies", "iam:GetRole"], "Resource": "*" },
+    { "Sid": "AllowAccessTroubleshooter", "Effect": "Allow",
+      "Action": ["iam:GetRequestAuthorizationDetails", "iam:GetRequestAuthorizationPolicy"], "Resource": "*" }
+  ]
+}

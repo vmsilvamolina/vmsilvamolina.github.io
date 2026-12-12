@@ -1,0 +1,13 @@
+[2m-- HeatWave 26.10.0-u1-cloud, session: admin (DB system administrator)[0m
+[1;32mmysql>[0m CREATE MASKING POLICY ddm_smoke_p(v) CASE WHEN CURRENT_USER_IN('nobody') THEN v ELSE mask_inner(v, 1, 1) END;
+[31mERROR 1227 (42000): Access denied; you need (at least one of) the MANAGE_DATA_MASKING_POLICY privilege(s) for this operation[0m
+[1;32mmysql>[0m GRANT MANAGE_DATA_MASKING_POLICY ON *.* TO 'admin'@'%';
+[31mERROR 1227 (42000): Access denied; you need (at least one of) the GRANT OPTION privilege(s) for this operation[0m
+[1;32mmysql>[0m INSTALL COMPONENT 'file://component_object_policy';
+[31mERROR 1142 (42000): INSERT command denied to user 'admin'@'ddm-lab-app.app.ddmlab.oraclevcn.com' for table 'component'[0m
+[1;32mmysql>[0m SELECT * FROM mysql.global_grants WHERE PRIV LIKE '%MASK%';
++----------+-----------+----------------------------+-------------------+
+| USER     | HOST      | PRIV                       | WITH_GRANT_OPTION |
++----------+-----------+----------------------------+-------------------+
+| ociadmin | 127.0.0.1 | MANAGE_DATA_MASKING_POLICY | Y                 |
++----------+-----------+----------------------------+-------------------+

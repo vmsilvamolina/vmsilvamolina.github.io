@@ -1,0 +1,32 @@
+[2m-- session: root (DBA)[0m
+[1;32mmysql>[0m SELECT VERSION(), @@version_comment;
++------------------+--------------------------------------+
+| VERSION()        | @@version_comment                    |
++------------------+--------------------------------------+
+| 9.7.4-commercial | MySQL Enterprise Server - Commercial |
++------------------+--------------------------------------+
+[1;32mmysql>[0m SELECT component_urn FROM mysql.component WHERE component_urn LIKE '%policy%' OR component_urn LIKE '%masking%';
++------------------------------------+
+| component_urn                      |
++------------------------------------+
+| file://component_object_policy     |
+| file://component_masking           |
+| file://component_masking_functions |
++------------------------------------+
+[1;32mmysql>[0m SELECT USER, HOST, PRIV FROM mysql.global_grants WHERE USER='root' AND PRIV='MANAGE_DATA_MASKING_POLICY';
++------+-----------+----------------------------+
+| USER | HOST      | PRIV                       |
++------+-----------+----------------------------+
+| root | %         | MANAGE_DATA_MASKING_POLICY |
+| root | localhost | MANAGE_DATA_MASKING_POLICY |
++------+-----------+----------------------------+
+[1;32mmysql>[0m CREATE MASKING POLICY ddm_smoke_p(v) CASE WHEN CURRENT_USER_IN('nobody') THEN v ELSE mask_inner(v, 1, 1) END;
+Query OK
+[1;32mmysql>[0m SELECT policy_name, expression FROM mysql.column_masking_policies WHERE policy_name='ddm_smoke_p';
++-------------+---------------------------------------------------------------------------------------------------------+
+| policy_name | expression                                                                                              |
++-------------+---------------------------------------------------------------------------------------------------------+
+| ddm_smoke_p | (case when current_user_in(_latin1'nobody') then `v` else mask_inner(`v` AS `v`,1 AS `1`,1 AS `1`) end) |
++-------------+---------------------------------------------------------------------------------------------------------+
+[1;32mmysql>[0m DROP MASKING POLICY ddm_smoke_p;
+Query OK

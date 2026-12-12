@@ -1,0 +1,41 @@
+[2m-- session: agent_ai@10.0.2.132[0m
+[1;32mmysql>[0m SELECT CURRENT_ROLE();
++------------------------+
+| CURRENT_ROLE()         |
++------------------------+
+| `support_agent_ai`@`%` |
++------------------------+
+[1;32mmysql>[0m SELECT c.full_name, c.email, c.phone, p.pan FROM customers c JOIN payment_methods p ON p.customer_id = c.id WHERE c.id = 1042;
++-------------+------------------+--------------+------------------+
+| full_name   | email            | phone        | pan              |
++-------------+------------------+--------------+------------------+
+| Ana Pereira | a***@example.com | XXXXXXXX0187 | XXXXXXXXXXXX4242 |
++-------------+------------------+--------------+------------------+
+
+[2m-- session: tier2_rep[0m
+[1;32mmysql>[0m SELECT CURRENT_ROLE();
++---------------------------+
+| CURRENT_ROLE()            |
++---------------------------+
+| `support_human_tier2`@`%` |
++---------------------------+
+[1;32mmysql>[0m SELECT c.full_name, c.email, c.phone, p.pan FROM customers c JOIN payment_methods p ON p.customer_id = c.id WHERE c.id = 1042;
++-------------+-------------------------+--------------+------------------+
+| full_name   | email                   | phone        | pan              |
++-------------+-------------------------+--------------+------------------+
+| Ana Pereira | ana.pereira@example.com | XXXXXXXX0187 | XXXXXXXXXXXX4242 |
++-------------+-------------------------+--------------+------------------+
+
+[2m-- session: fraud_an[0m
+[1;32mmysql>[0m SELECT CURRENT_ROLE();
++---------------------+
+| CURRENT_ROLE()      |
++---------------------+
+| `fraud_analyst`@`%` |
++---------------------+
+[1;32mmysql>[0m SELECT c.full_name, c.email, c.phone, p.pan FROM customers c JOIN payment_methods p ON p.customer_id = c.id WHERE c.id = 1042;
++-------------+-------------------------+--------------+------------------+
+| full_name   | email                   | phone        | pan              |
++-------------+-------------------------+--------------+------------------+
+| Ana Pereira | ana.pereira@example.com | +59899120187 | 4111111111114242 |
++-------------+-------------------------+--------------+------------------+

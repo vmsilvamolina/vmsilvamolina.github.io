@@ -1,0 +1,1 @@
+{"Version":"2012-10-17","Statement":[{"Sid":"ReadLabBucket","Effect":"Allow","Action":["s3:GetObject","s3:ListBucket"],"Resource":["arn:aws:s3:::credsd-lab-1e48ce93","arn:aws:s3:::credsd-lab-1e48ce93/*"]},{"Sid":"KeepScopingForConsumers","Effect":"Allow","Action":"sts:GetScopedCredentials","Resource":"*"}]}

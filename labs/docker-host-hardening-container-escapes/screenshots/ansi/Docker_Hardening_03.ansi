@@ -1,0 +1,18 @@
+[1;32mdockerlab$[0m docker run --rm busybox sh -c "$CHECKS"
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+NoNewPrivs:	0
+Seccomp:	2
+attr: docker-default (enforce)
+uid_map:          0          0 4294967295
+[31mtouch: rootfs WRITABLE[0m
+uid=0(root) gid=0(root) groups=0(root),10(wheel)
+[1;32mdockerlab$[0m docker run --rm --read-only --cap-drop ALL --security-opt no-new-privileges:true busybox sh -c "$CHECKS"
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+attr: docker-default (enforce)
+uid_map:          0          0 4294967295
+[32mtouch: /should-fail: Read-only file system[0m
+uid=0(root) gid=0(root) groups=0(root),10(wheel)

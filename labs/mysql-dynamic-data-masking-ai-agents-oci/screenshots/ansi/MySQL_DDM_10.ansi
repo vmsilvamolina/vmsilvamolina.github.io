@@ -1,0 +1,9 @@
+[2mopc@ddm-lab-app:~/app$ python3 test_tool.py   # instance principal -> Vault -> TLS as agent_ai[0m
+SECRET agent secret: READ OK
+[31mSECRET decoy secret: DENIED 404 NotAuthorizedOrNotFound[0m
+[1;36m--- normal lookup[0m
+{"rows": [{"full_name": "Ana Pereira", "email": "a***@example.com", "pan": "XXXXXXXXXXXX4242", "brand": "visa"}], "truncated": false}
+[1;36m--- stacked statement[0m
+{"error": "only a single SELECT statement is allowed"}
+[1;36m--- unstructured leak[0m
+{"rows": [{"body": "I was charged twice, my card is 4111 1111 1111 4242, please refund"}], "truncated": false}

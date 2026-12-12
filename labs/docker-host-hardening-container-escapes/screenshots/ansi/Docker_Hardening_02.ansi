@@ -1,0 +1,10 @@
+[2m# harmless AF_ALG socket-open test (no exploit), Engine 29.10.1, Ubuntu 24.04[0m
+[1;32mdockerlab$[0m sudo -u nobody python3 -c "$T"   # on the host
+[31mAF_ALG OPEN - exposed[0m
+[1;32mdockerlab$[0m for opts in ...; do docker run --rm $opts python:3.13-slim python3 -c "$T"; done
+[32mdefault profiles                              BLOCKED: PermissionError [Errno 1] Operation not permitted[0m
+[32mseccomp=unconfined (AppArmor only)            BLOCKED: PermissionError [Errno 13] Permission denied[0m
+[32mapparmor=unconfined (seccomp only)            BLOCKED: PermissionError [Errno 1] Operation not permitted[0m
+[31mseccomp+apparmor unconfined (no profiles)     AF_ALG OPEN - exposed[0m
+[32m--cap-drop ALL --read-only (checklist flags)  BLOCKED: PermissionError [Errno 1] Operation not permitted[0m
+[2m# Errno 1 = seccomp (EPERM)   Errno 13 = AppArmor (EACCES)[0m

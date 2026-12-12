@@ -1,0 +1,6 @@
+[2m# this process is an AI agent running as the same macOS user[0m
+[1;32m$[0m creds get --credential work --format shell
+export AWS_ACCESS_KEY_ID=<redacted>
+export AWS_SECRET_ACCESS_KEY=<redacted>
+export AWS_SESSION_TOKEN=<redacted>
+[31mRESULT: served (no approval needed for reads)[0m

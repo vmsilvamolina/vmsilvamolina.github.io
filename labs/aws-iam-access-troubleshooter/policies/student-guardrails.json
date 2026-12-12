@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Sid": "DenyPolicyReads", "Effect": "Deny",
+      "Action": ["iam:GetPolicy", "iam:GetPolicyVersion", "iam:ListPolicyVersions", "iam:GetRolePolicy",
+                 "iam:GetAccountAuthorizationDetails", "organizations:Describe*", "organizations:List*"],
+      "Resource": "*" },
+    { "Sid": "DenyCredentialCreation", "Effect": "Deny",
+      "Action": ["iam:CreateAccessKey", "iam:CreateLoginProfile"], "Resource": "*" }
+  ]
+}

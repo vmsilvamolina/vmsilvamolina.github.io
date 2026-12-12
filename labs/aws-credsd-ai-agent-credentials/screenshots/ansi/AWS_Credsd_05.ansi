@@ -1,0 +1,15 @@
+[1;32m$[0m aws cloudtrail lookup-events --lookup-attributes AttributeKey=EventName,AttributeValue=GetScopedCredentials
+[2m# time, role, requestParameters.policy, errorCode, responseElements.scopedPoliciesCount[0m
+2026-12-04T21:28:38Z AWSReservedSSO_AgentReadOnly_26eac684429cba61 | policy:
+    {"Statement":[{"Action":"*","Effect":"Allow","Resource":"*"}],"Version... | err: - | layers: 1
+2026-12-04T21:28:08Z AWSReservedSSO_AgentReadOnly_26eac684429cba61 | policy:
+    {"Statement":[{"Action":"s3:ListBucket","Effect":"Allow","Resource":"*... | err: - | layers: 2
+2026-12-04T21:27:57Z AWSReservedSSO_AgentReadOnly_26eac684429cba61 | policy:
+    {"Statement":[{"Action":["s3:GetObject","s3:ListBucket"],"Effect":"All... | err: - | layers: 1
+2026-12-04T21:27:27Z AWSReservedSSO_AgentReadOnly_26eac684429cba61 | policy:
+    {"Statement":[{"Action":"*","Effect":"Allow","Resource":"*"}],"Version... | err: - | layers: 2
+2026-12-04T21:27:26Z AWSReservedSSO_AgentReadOnly_26eac684429cba61 | policy:
+    {"Statement":[{"Action":["s3:GetObject","s3:ListBucket"],"Effect":"All... | err: - | layers: 1
+[1;32m$[0m aws cloudtrail lookup-events --lookup-attributes AttributeKey=EventName,AttributeValue=ListUsers
+[31m2026-12-04T21:28:08Z ListUsers AWSReservedSSO_AgentReadOnly_26eac684429cba61 | accessKeyId: ASIA… | err: AccessDenied[0m
+2026-12-04T21:23:46Z ListUsers arn:aws:iam::<acct>:user | accessKeyId: ASIA… | err: -

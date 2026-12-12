@@ -1,0 +1,9 @@
+[1;32mmysql>[0m SELECT audit_log_read('{"start":{"timestamp":"2026-11-14 16:25:00"}}');
+[2m-- events for agent_ai, formatted[0m
+2026-11-14 16:25:05 connection connect
+2026-11-14 16:25:05 status=0 | select @@version_comment limit 1
+2026-11-14 16:25:05 table_access read
+2026-11-14 16:25:05 status=0 | SELECT 'audit-marker-1' AS m, email FROM support.customers WHERE id = 1042
+[31m2026-11-14 16:25:05 status=3530 | SET ROLE fraud_analyst[0m
+[31m2026-11-14 16:25:05 status=1227 | DROP MASKING POLICY p_email[0m
+2026-11-14 16:25:05 connection disconnect

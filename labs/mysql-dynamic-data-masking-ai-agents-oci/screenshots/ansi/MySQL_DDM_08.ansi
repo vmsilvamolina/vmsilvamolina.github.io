@@ -1,0 +1,9 @@
+[2m-- HeatWave 26.10.0-u1-cloud, table created with MASKING POLICY p_email (policy can't exist), session: agent_ai[0m
+[1;32mmysql>[0m SELECT id, full_name, country FROM customers WHERE id = 1042;
++------+-------------+---------+
+| id   | full_name   | country |
++------+-------------+---------+
+| 1042 | Ana Pereira | UY      |
++------+-------------+---------+
+[1;32mmysql>[0m SELECT * FROM customers;
+[31mERROR 6561 (HY000): MASKING POLICY component error: component is unavailable.[0m

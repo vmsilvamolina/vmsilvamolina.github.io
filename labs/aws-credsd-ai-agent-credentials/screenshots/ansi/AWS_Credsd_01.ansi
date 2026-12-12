@@ -1,0 +1,19 @@
+[1;32m$[0m gpg --fingerprint aws-credential-daemon@amazon.com
+ 91AA 53FE 815B 7D0D C20D 1467 189A 6EBA E4B4 D2A4
+[1;32m$[0m gpg --verify credsd-macos-aarch64.pkg.sig credsd-macos-aarch64.pkg
+gpg:                using RSA key 91AA53FE815B7D0DC20D1467189A6EBAE4B4D2A4
+[32mgpg: Good signature from "AWS Credential Daemon <aws-credential-daemon@amazon.com>" [unknown][0m
+[1;32m$[0m installer -pkg credsd-macos-aarch64.pkg -target CurrentUserHomeDirectory
+installer: Package name is credsd
+installer: Installing at base path /Users/victor
+installer: The install was successful.
+[1;32m$[0m credsd status
+installed: true
+[32mrunning:   true[0m
+binary:    /Users/victor/Applications/Credsd.app/Contents/MacOS/credsd
+args:      --storage-backend data-protection-keychain serve
+[32mbackend:   data-protection-keychain[0m
+socket:    /Users/victor/Library/Application Support/credsd/credsd.sock
+[1;32m$[0m codesign -dvvv ~/Applications/Credsd.app/Contents/MacOS/credsd | grep -E 'flags|TeamIdentifier'
+flags=0x10000(runtime) hashes=708+7 location=embedded
+TeamIdentifier=94KV3E626L

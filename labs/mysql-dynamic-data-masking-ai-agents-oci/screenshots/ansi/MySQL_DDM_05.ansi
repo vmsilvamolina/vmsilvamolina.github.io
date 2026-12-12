@@ -1,0 +1,20 @@
+[2m-- session: agent_ai@10.0.2.132[0m
+[1;32mmysql>[0m SELECT TABLE_NAME, SECURITY_TYPE, DEFINER FROM information_schema.VIEWS WHERE TABLE_SCHEMA='support';
++----------------+---------------+------------+
+| TABLE_NAME     | SECURITY_TYPE | DEFINER    |
++----------------+---------------+------------+
+| v_cust_definer | DEFINER       | fraud_an@% |
+| v_cust_invoker | INVOKER       | fraud_an@% |
++----------------+---------------+------------+
+[1;32mmysql>[0m SELECT id, email, phone, pan FROM v_cust_definer WHERE id = 1042;
++------+-------------------------+--------------+------------------+
+| id   | email                   | phone        | pan              |
++------+-------------------------+--------------+------------------+
+| 1042 | ana.pereira@example.com | +59899120187 | 4111111111114242 |
++------+-------------------------+--------------+------------------+
+[1;32mmysql>[0m SELECT id, email, phone, pan FROM v_cust_invoker WHERE id = 1042;
++------+------------------+--------------+------------------+
+| id   | email            | phone        | pan              |
++------+------------------+--------------+------------------+
+| 1042 | a***@example.com | XXXXXXXX0187 | XXXXXXXXXXXX4242 |
++------+------------------+--------------+------------------+

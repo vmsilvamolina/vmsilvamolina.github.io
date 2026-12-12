@@ -1,0 +1,10 @@
+[1;32mdockerlab$[0m docker inspect -f 'User={{.Config.User}}' dhi.io/python:3.13 dhi.io/python:3.13-dev
+User=65532
+User=0
+[1;32mdockerlab$[0m docker run --rm --entrypoint sh dhi.io/python:3.13 -c true
+[32mexec: "sh": executable file not found in $PATH[0m
+[1;32mdockerlab$[0m for i in python:3.13 python:3.13-slim dhi.io/python:3.13; do trivy image -q --severity HIGH,CRITICAL --format json $i | count; done
+[2m# trivy 0.77.0, 2026-12-04, arm64; JSON results counted per image[0m
+python:3.13          1.13GB   HIGH+CRIT = 414  CRIT = 6
+python:3.13-slim     144MB    HIGH+CRIT = 59   CRIT = 0
+[32mdhi.io/python:3.13   84.7MB   HIGH+CRIT = 22   CRIT = 0[0m

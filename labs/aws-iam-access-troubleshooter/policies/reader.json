@@ -1,0 +1,6 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Sid": "TroubleshooterDetailsOnly", "Effect": "Allow", "Action": "iam:GetRequestAuthorizationDetails", "Resource": "*" }
+  ]
+}
