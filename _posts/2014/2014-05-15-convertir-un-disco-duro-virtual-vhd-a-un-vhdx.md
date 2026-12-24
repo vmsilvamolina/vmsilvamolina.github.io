@@ -3,6 +3,7 @@ title: 'Convertir un disco duro virtual VHD a un VHDX'
 date: 2014-05-15T22:08:48+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /convertir-un-disco-duro-virtual-vhd-a-un-vhdx/
 dsq_thread_id:
   - "4471578415"

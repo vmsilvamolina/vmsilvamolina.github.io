@@ -3,6 +3,7 @@ title: 'Crear un post en Jekyll con PowerShell'
 date: 2019-11-24T16:04:26+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /post-con-powershell/
 excerpt: "Luego de hacer el cambio de plataforma en mi blog, sigo cautivado por los encantos de la simplicidad y la personalización. No voy a decir que con Wordpress no podía hacer cosas... pero acá, en Jekyll, es mucho más simple."
 categories:

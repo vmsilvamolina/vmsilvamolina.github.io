@@ -3,6 +3,7 @@ title: 'PowerShell - Como trabajar con el registro de Windows'
 date: 2014-09-01T20:57:18+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-trabajar-con-el-registro-de-windows/
 dsq_thread_id:
   - "4472450908"

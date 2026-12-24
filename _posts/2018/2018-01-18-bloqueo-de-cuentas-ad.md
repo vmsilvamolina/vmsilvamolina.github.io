@@ -3,6 +3,7 @@ title: Bloqueo de cuentas en Active Directory
 date: 2018-01-18T19:30:46
 author: Victor Silva
 layout: post
+lang: es
 permalink: /bloqueo-cuentas-ad/
 categories:
   - PowerShell

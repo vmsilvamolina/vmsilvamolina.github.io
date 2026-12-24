@@ -3,6 +3,7 @@ title: 'Hyper-V: Tareas básicas con PowerShell'
 date: 2014-05-03T12:44:15+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-hyper-v-tareas-basicas/
 dsq_thread_id:
   - "4484897179"

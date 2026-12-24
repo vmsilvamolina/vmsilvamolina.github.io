@@ -3,6 +3,7 @@ title: Git en PowerShell
 date: 2017-11-24T7:24:21+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /git-en-powershell/
 excerpt: "Actualmente creo que nadie que trabaja en áreas de tecnologías de la información desconoce lo que es Git. O al menos, creo que nadie debería continuar por la vida sin tener ni la más mínima idea de lo beneficioso que es el mundo del control de versiones. Git es un sistema de control de versiones (Version Control System o VCS en inglés) distribuidas y 'open source'. Por más información, adjunto el enlace a la web oficial aquí: https://git-scm.com/."
 categories:

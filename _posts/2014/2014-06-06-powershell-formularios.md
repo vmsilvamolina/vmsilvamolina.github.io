@@ -3,6 +3,7 @@ title: 'Formularios en PowerShell'
 date: 2014-06-06T16:01:02+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-formularios/
 dsq_thread_id:
   - "4478591231"

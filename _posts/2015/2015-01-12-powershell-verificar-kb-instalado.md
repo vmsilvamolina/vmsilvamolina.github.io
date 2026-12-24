@@ -3,6 +3,7 @@ title: 'PowerShell - Verificar KB instalado'
 date: 2015-01-12T10:22:05+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-verificar-kb-instalado/
 dsq_thread_id:
   - "4488037003"

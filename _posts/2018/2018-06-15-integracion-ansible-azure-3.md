@@ -3,6 +3,7 @@ title: Integración de Ansible y Azure (parte 3)
 date: 2018-06-15T18:57:30+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /integracion-ansible-azure-3/
 excerpt: "Con lo expuesto en las entradas anteriores sobre Ansible vamos a desplegar una VM en Azure de una forma sencilla utilizando la CLI de Azure y un playbook con unas pocas líneas de código, sin tener que instalar ningún tipo de software adicional."
 categories:

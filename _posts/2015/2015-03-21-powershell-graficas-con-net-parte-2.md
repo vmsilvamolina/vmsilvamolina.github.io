@@ -3,6 +3,7 @@ title: 'PowerShell - Gráficas con .Net (Parte 2)'
 date: 2015-03-21T11:08:35+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-graficas-con-net-parte-2/
 dsq_thread_id:
   - "4491099645"

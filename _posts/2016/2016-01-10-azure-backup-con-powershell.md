@@ -3,6 +3,7 @@ title: 'Azure Backup con PowerShell'
 date: 2016-01-10T22:55:25+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /azure-backup-con-powershell/
 dsq_thread_id:
   - "4483035952"

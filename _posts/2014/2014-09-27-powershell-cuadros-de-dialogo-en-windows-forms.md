@@ -3,6 +3,7 @@ title: 'PowerShell - Cuadros de diálogo en Windows Forms'
 date: 2014-09-27T20:23:43+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-cuadros-de-dialogo-en-windows-forms/
 dsq_thread_id:
   - "4480207448"

@@ -3,6 +3,7 @@ title: 'Plan de pruebas post migración de AD'
 date: 2014-06-13T10:23:37+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /plan-de-pruebas-post-migracion-de-ad/
 dsq_thread_id:
   - "4490825219"

@@ -3,6 +3,7 @@ title: Cambiar password en ADFS
 date: 2018-07-07T18:57:53+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /cambiar-password-adfs/
 excerpt: "ADFS ofrece la posibilidad de habilitar (por defecto se encuentra deshabilitada) una funcionalidad para permitir al usuario cambiar la contraseña desde el propio portal. Esto permite resolver situaciones como usuarios con contraseñas expiradas o nuevos usuarios que deben cambiar la password en el siguiente inicio de sesión."
 categories:

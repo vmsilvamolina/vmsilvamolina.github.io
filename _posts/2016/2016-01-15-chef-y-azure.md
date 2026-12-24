@@ -3,6 +3,7 @@ title: 'Chef y Azure'
 date: 2016-01-15T19:30:39+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /chef-y-azure/
 dsq_thread_id:
   - "4527838006"

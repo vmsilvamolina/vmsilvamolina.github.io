@@ -3,6 +3,7 @@ title: 'PowerShell - Crear reporte del sistema'
 date: 2020-11-12T18:14:52+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-crear-reporte-del-sistema/
 dsq_thread_id:
   - "4473723983"

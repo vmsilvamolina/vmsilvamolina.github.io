@@ -3,6 +3,7 @@ title: 'PowerShell - Administrar Azure: Parte 1'
 date: 2015-05-02T10:46:49+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-administrar-azure-parte-1/
 dsq_thread_id:
   - "4585843211"

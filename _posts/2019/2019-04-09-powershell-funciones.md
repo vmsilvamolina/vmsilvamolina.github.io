@@ -3,6 +3,7 @@ title: 'Funciones en PowerShell'
 date: 2019-04-09T14:43:11+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-funciones/
 dsq_thread_id:
   - "4482550947"

@@ -3,6 +3,7 @@ title: 'Crear Hyper-V Containers'
 date: 2016-01-01T10:31:54+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /crear-hyper-v-containers/
 dsq_thread_id:
   - "4473134480"

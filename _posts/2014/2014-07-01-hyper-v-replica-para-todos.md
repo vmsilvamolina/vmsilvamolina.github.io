@@ -3,6 +3,7 @@ title: 'Hyper-V Replica para todos!!!'
 date: 2014-07-01T21:43:55+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /hyper-v-replica-para-todos/
 dsq_thread_id:
   - "4486883912"

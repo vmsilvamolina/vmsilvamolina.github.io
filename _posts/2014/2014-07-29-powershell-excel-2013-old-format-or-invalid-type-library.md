@@ -3,6 +3,7 @@ title: 'PowerShell - Excel 2013: Old format or invalid type library'
 date: 2014-07-29T17:51:44+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-excel-2013-old-format-or-invalid-type-library/
 dsq_thread_id:
   - "4531223485"

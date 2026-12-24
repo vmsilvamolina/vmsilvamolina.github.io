@@ -3,6 +3,7 @@ title: 'Crear Windows Server Containers'
 date: 2015-12-28T14:39:13+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /crear-windows-server-containers/
 dsq_thread_id:
   - "4473270286"

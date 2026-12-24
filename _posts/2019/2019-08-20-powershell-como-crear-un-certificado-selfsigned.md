@@ -3,6 +3,7 @@ title: 'Powershell - Cómo crear un certificado SelfSigned?'
 date: 2019-08-20T11:27:43+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-crear-un-certificado-selfsigned/
 dsq_thread_id:
   - "4584003331"

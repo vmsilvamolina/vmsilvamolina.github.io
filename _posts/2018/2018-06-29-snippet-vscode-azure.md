@@ -3,6 +3,7 @@ title: Crear un Snippet en VSCode para Azure
 date: 2018-06-29T18:57:09+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /snippets-vscode-azure/
 excerpt: "Hace un tiempo que vengo utilizando Visual Studio Code y la verdad es, que cada día que pasa, le voy tomando más cariño. Es ágil, tiene una interfaz muy cuidada, está repleto de extensiones (a nivel de lenguajes o tecnologías) y es super customizable. En referencia a esto último es que he decidido armar esta entrada en el blog."
 categories:

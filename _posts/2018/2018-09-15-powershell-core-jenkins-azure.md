@@ -3,6 +3,7 @@ title: "PowerShell Core y Jenkins en Azure"
 date: 2018-09-15T18:57:26+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-core-jenkins-azure/
 excerpt: "Automatizar tareas aburridas es una de las cosas más divertidas para los que amamos el scripting, pero que sucede si nos detenemos a pensar en la cantidad de scripts de PowerShell que hemos escrito para uso personal o del equipo. Módulos y/o funciones que ayudar a automatizar o solucionar problemas de forma más sencilla. A pesar del esfuerzo que lleva realizar este tipo de tareas, la mayoría de las veces se terminan olvidando o dejando de lado."
 categories:

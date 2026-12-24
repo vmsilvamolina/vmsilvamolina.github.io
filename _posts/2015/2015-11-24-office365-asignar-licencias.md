@@ -3,6 +3,7 @@ title: 'PowerShell - Office365 asignar licencias'
 date: 2015-11-24T22:47:37+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /office365-asignar-licencias/
 dsq_thread_id:
   - "4488032056"

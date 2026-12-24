@@ -3,6 +3,7 @@ title: REST API y PowerShell para mortales
 date: 2023-04-18T10:47:58+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /rest-api-powershell/
 categories:
   - PowerShell

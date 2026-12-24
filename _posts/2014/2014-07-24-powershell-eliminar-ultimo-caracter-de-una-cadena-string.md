@@ -3,6 +3,7 @@ title: 'PowerShell - Eliminar último caracter de una cadena (String)'
 date: 2014-07-24T19:40:57+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-eliminar-ultimo-caracter-de-una-cadena-string/
 dsq_thread_id:
   - "4492344694"

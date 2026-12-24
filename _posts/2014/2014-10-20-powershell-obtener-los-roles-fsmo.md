@@ -3,6 +3,7 @@ title: 'PowerShell - Obtener los roles FSMO'
 date: 2014-10-20T18:59:49+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-obtener-los-roles-fsmo/
 dsq_thread_id:
   - "4528066059"

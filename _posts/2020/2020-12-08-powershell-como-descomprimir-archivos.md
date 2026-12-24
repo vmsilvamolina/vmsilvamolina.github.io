@@ -3,6 +3,7 @@ title: 'PowerShell - Cómo descomprimir archivos?'
 date: 2020-12-08T13:47:29+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-descomprimir-archivos/
 dsq_thread_id:
   - "4487759298"

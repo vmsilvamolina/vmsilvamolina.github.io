@@ -3,6 +3,7 @@ title: 'Trabajar en PowerShell con fechas'
 date: 2019-03-14T09:17:34+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-fechas/
 dsq_thread_id:
   - "4490571645"

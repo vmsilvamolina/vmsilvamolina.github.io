@@ -3,6 +3,7 @@ title: 'Azure Active Directory - Error al instalar DirSync'
 date: 2015-09-12T21:42:25+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /azure-active-directory-error-al-instalar-dirsync/
 dsq_thread_id:
   - "4473652421"

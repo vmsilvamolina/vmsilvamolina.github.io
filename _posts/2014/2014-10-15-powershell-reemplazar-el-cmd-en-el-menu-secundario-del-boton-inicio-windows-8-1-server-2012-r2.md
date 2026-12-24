@@ -3,6 +3,7 @@ title: 'PowerShell - Reemplazar cmd en el menú secundario del botón inicio (Wi
 date: 2014-10-15T12:21:59+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-reemplazar-el-cmd-en-el-menu-secundario-del-boton-inicio-windows-8-1-server-2012-r2/
 dsq_thread_id:
   - "4493255871"

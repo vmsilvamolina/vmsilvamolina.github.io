@@ -3,6 +3,7 @@ title: Integración de Ansible y Azure (parte 2)
 date: 2018-06-01T18:57:25+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /integracion-ansible-azure-2/
 excerpt: "En la entrega anterior se prepararon las credenciales que vamos a utilizar al momento de generar nuestros playbooks en Ansible. Como se comentó anteriormente Ansible, siendo un lenguaje declarativo, permite trabajar de tal manera que simplifica las tareas de administración de la infraestructura sumado a la flexibilidad generada a la hora de implementar soluciones, y sin tener que implementar agentes para tal fin."
 categories:

@@ -3,6 +3,7 @@ title: 'PowerShell - Ocultar parámetros para IntelliSense'
 date: 2014-12-05T20:03:25+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-ocultar-parametros-para-intellisense/
 dsq_thread_id:
   - "4505225347"

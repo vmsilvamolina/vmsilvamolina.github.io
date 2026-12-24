@@ -3,6 +3,7 @@ title: 'PowerShell - Cómo redondear números decimales'
 date: 2014-10-23T19:09:16+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-redondear-numeros-decimales/
 dsq_thread_id:
   - "4472639286"

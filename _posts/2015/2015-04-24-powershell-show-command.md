@@ -3,6 +3,7 @@ title: 'PowerShell - Show-Command'
 date: 2015-04-24T10:29:46+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-show-command/
 dsq_thread_id:
   - "4486990669"

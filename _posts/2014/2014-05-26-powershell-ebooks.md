@@ -3,6 +3,7 @@ title: 'PowerShell eBooks'
 date: 2014-05-26T17:56:43+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-ebooks/
 dsq_thread_id:
   - "4763609458"

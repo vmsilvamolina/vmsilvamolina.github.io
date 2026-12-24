@@ -3,6 +3,7 @@ title: 'PowerShell - Añadir y remover items de un Array'
 date: 2019-06-11T21:08:55+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-anadir-y-remover-items-de-un-array/
 dsq_thread_id:
   - "4491949024"

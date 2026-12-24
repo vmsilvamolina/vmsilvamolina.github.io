@@ -3,6 +3,7 @@ title: 'PowerShell - Cómo crear una gráfica con .Net Framework'
 date: 2015-02-15T09:21:46+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-crear-una-grafica/
 dsq_thread_id:
   - "4530750455"

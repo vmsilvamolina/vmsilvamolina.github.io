@@ -3,6 +3,7 @@ title: Utilizando Gherkin con Pester
 date: 2017-11-03T22:17:33+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /gherkin-con-pester/
 excerpt: "Hace un tiempo leí por ahí que Pester tenía una característica secreta, muy interesante, de la que tenía que hablar en mi blog. Para los que no recuerdan que es Pester, les comparto un enlace a un post en el blog del que hablamos sobre Pester: https://blog.victorsilva.com.uy/pester-framework/ "
 categories:

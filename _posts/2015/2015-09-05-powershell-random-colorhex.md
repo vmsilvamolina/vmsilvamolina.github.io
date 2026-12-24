@@ -3,6 +3,7 @@ title: 'PowerShell - Random-ColorHex'
 date: 2015-09-05T16:00:20+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-random-colorhex/
 dsq_thread_id:
   - "4472946398"

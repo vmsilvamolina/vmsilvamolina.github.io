@@ -3,6 +3,7 @@ title: Acortar URLs con PowerShell
 date: 2018-07-14T15:57:32+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-short-URLs/
 excerpt: "Desde hace un tiempo soy usuario de Bit.ly, si no lo conocen la explicación más breve es un servicio (y app) para acortar los links (URLs). Dentro de las opciones que permite se encuentran: Modificar el nombre, Agregar etiquetas, Dashboard de información, Cantidad de clics en el enlace."
 categories:

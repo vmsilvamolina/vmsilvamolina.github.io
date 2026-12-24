@@ -3,6 +3,7 @@ title: "¿Cómo actualizar por PowerShell las reglas de firewall en Azure SQL? [
 author: Felipe Schneider
 date: 2020-08-06T19:30:38+00:00 
 layout: post 
+lang: es
 permalink: /powershell-firewall-azure-sql/
 excerpt: "Debido a la pandemia que afecta a todos en el mundo, la mayoría de los que trabajamos en TI nos vimos forzados a trabajar desde casa con un montón de desafíos. En esta entrada de blog les quiero comentar un problema que me surgió relacionado con la seguridad del lugar donde trabajo y una posible forma de solucionar ese problema de forma 'automática'."
 categories: 

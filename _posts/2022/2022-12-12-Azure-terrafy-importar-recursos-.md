@@ -3,6 +3,7 @@ title: 'Usando Azure Terrafy para importar recursos en Terraform'
 author: Victor Silva
 date: 2022-12-12T07:23:56+00:00
 layout: post
+lang: es
 permalink: /azure-terrafy-importar-recursos/
 excerpt: 'Dado el uso de Terraform para la definición de recursos, una necesidad que ha surgido en las tareas de gestión de los mismos, es la posibilidad de importar recursos de Azure que se encuentran fuera del estado que terraform mantiene al día. Gracias a esta necesidad llegamos a "Azure Terrafy".'
 categories:

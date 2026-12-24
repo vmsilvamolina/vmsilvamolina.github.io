@@ -3,6 +3,7 @@ title: Integración de Ansible y Azure (parte 1)
 date: 2018-05-01T18:57:37+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /integracion-ansible-azure/
 excerpt: "En los días que corren, el concepto de IaC (Insfrastructure as Code) se ha vuelto moneda corriente entre los sysadmins. Por ello, creo que es necesario hablar sobre las posibilidades que Azure nos brinda realizar las tareas de la mejor manera posible."
 categories:

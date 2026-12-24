@@ -3,6 +3,7 @@ title: 'Creando usuarios en Active Directory'
 date: 2014-04-30T18:34:33+00:00
 author: Victor Silva
 layout: post
+lang: es
 redirect_from: /creando-usuarios-en-active-directory-2/
 permalink: /creando-usuarios-en-ad/
 dsq_thread_id:

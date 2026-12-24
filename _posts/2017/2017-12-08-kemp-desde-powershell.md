@@ -3,6 +3,7 @@ title: Kemp LoadMaster desde PowerShell
 date: 2017-12-08T11:21:46
 author: Victor Silva
 layout: post
+lang: es
 permalink: /kemp-desde-powershell/
 excerpt: "Actualmente existen una gran oferta en el mundo de networking y seguridad sobre balanceadores de carga, o si queremos ir un poco más allá: Application Delivery Controller. ¿Cuál es la diferencia? Un controlador de entrega de aplicaciones (ADC) es un dispositivo de red específico para tal fin. Su rol es mejorar el rendimiento, la seguridad y capacidad de recuperación de las aplicaciones en la red. Un dispositivo ADC es un balanceador y mucho más."
 categories:

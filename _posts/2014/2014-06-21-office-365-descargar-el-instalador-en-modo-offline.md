@@ -3,6 +3,7 @@ title: 'Office 365 - Descargar el instalador en modo offline'
 date: 2014-06-21T23:14:44+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /office-365-descargar-el-instalador-en-modo-offline/
 dsq_thread_id:
   - "4471578479"

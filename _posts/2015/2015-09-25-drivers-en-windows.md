@@ -3,6 +3,7 @@ title: 'PowerShell - Drivers en Windows'
 date: 2015-09-25T21:42:01+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /drivers-en-windows/
 dsq_thread_id:
   - "4488032741"

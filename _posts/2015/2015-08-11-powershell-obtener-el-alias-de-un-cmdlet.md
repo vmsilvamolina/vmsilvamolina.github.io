@@ -3,6 +3,7 @@ title: 'PowerShell - Obtener el alias de un cmdlet'
 date: 2015-08-11T02:10:10+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-obtener-el-alias-de-un-cmdlet/
 excerpt: 'En alguna oportunidad nos vamos a encontrar algún ejemplo de código el cuál se encuentra utilizando un alias. El "alias" es una forma abreviada del nombre del cmdlet. Un ejemplo es "gcm", que es el alias de "Get-Command".'
 dsq_thread_id:

@@ -3,6 +3,7 @@ title: 'GCP Cloud Run Security Terraform: IAM, Egress, BinAuthz'
 author: Victor Silva
 date: 2026-07-13T00:00:00+00:00
 layout: post
+lang: es
 permalink: /gcp-cloud-run-security-terraform/
 excerpt: "Cloud Run no tiene cluster_admission_rules. IAM invoker bindings, Direct VPC egress y Binary Authorization por servicio, con Terraform, sin repetir GKE."
 categories:

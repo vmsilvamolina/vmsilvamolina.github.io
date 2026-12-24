@@ -3,6 +3,7 @@ title: 'Auditar VMs en VMware desde PowerShell'
 date: 2015-12-18T23:49:18+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /auditar-vms-en-vmware-desde-powershell/
 dsq_thread_id:
   - "4473477638"

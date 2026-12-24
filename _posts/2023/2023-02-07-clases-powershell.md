@@ -3,6 +3,7 @@ title: Clases en PowerShell
 date: 2023-02-07T17:33:22+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /clases-powershell/
 categories:
   - PowerShell

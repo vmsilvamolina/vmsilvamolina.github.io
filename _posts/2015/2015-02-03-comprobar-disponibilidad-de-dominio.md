@@ -3,6 +3,7 @@ title: 'PowerShell y Office 365 - Script para comprobar disponibilidad de domini
 date: 2015-02-03T19:46:16+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /comprobar-disponibilidad-de-dominio/
 dsq_thread_id:
   - "4552077371"

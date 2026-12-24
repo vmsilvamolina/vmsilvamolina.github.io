@@ -3,6 +3,7 @@ title: 'Desinstalar aplicaciones del Windows Store con PowerShell'
 date: 2014-12-28T23:53:57+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-desinstalar-aplicaciones-del-windows-store/
 dsq_thread_id:
   - "4478386073"

@@ -3,6 +3,7 @@ title: PowerShell Polaris
 date: 2017-10-23T23:35:53+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-polaris/
 excerpt: "PowerShell Polaris es un framework web, multi plataforma, que se ejecuta sobre PowerShell Core 6. Antes de seguir con los detalles de Polaris, quiero recalcar que un 'web framework' es: Es un entorno de trabajo diseñado para apoyar el desarrollo de aplicaciones web, incluyendo servicios y APIs."
 medium_post:

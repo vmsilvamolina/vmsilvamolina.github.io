@@ -3,6 +3,7 @@ title: 'Windows Server Containers'
 date: 2015-12-24T09:16:32+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /windows-server-containers/
 dsq_thread_id:
   - "4483865845"

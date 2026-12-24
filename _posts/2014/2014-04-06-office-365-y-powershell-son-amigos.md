@@ -3,6 +3,7 @@ title: 'Office 365 y Powershell... son amigos!'
 date: 2014-04-06T18:25:33+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /office-365-y-powershell-son-amigos/
 dsq_thread_id:
   - "4471578414"

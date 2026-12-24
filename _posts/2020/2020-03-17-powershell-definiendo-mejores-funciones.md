@@ -3,6 +3,7 @@ title: 'PowerShell - Definiendo mejores funciones!'
 date: 2020-03-17T16:54:38+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-definiendo-mejores-funciones/
 dsq_thread_id:
   - "4488313826"

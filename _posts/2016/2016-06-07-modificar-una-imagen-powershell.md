@@ -3,6 +3,7 @@ title: Modificar una imagen con PowerShell
 date: 2016-06-07T10:09:38+00:00
 author: Victor Silva
 layout: post
+lang: es
 redirect_from: /modificar-una-imagen-powershell/
 permalink: /modificar-imagen-powershell/
 medium_post:

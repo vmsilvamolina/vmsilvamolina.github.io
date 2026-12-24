@@ -3,6 +3,7 @@ title: 'PowerShell - RunOnce'
 date: 2015-04-01T16:20:37+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-runonce/
 dsq_thread_id:
   - "4524196751"

@@ -3,6 +3,7 @@ title: '¿Cómo instalar Windows a un VHD utilizando PowerShell?'
 date: 2015-07-04T22:21:38+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-como-instalar-windows-a-un-vhd/
 dsq_thread_id:
   - "4519251321"

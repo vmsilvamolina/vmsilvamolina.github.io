@@ -3,6 +3,7 @@ title: "ForEach-Object en paralelo con PowerShell 7.0"
 author: Victor Silva
 date: 2020-01-02T13:27:17+00:00 
 layout: post 
+lang: es
 permalink: /foreach-paralelo/
 excerpt: "Los 'loops' o bucles, son pilares fundamentales en los lenguajes de programación/scripting en donde se utilizan ampliamente debido al componente lógico crucial permitiendo iterar a través de una colección de objetos." 
 categories: 

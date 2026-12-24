@@ -3,6 +3,7 @@ title: Invoke-WebRequest o el cURL de PowerShell
 date: 2022-06-07T14:29:51+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /invoke-webrequest/
 categories:
   - PowerShell

@@ -3,6 +3,7 @@ title: 'PowerShell Direct - Ejecutar PowerShell en una VM desde el Hyper-V host'
 date: 2015-10-08T12:47:04+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /powershell-direct/
 dsq_thread_id:
   - "4481906361"

@@ -3,6 +3,7 @@ title: Azure Resource Manager desde PowerShell
 date: 2016-10-13T15:33:49+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /azure-resource-manager/
 medium_post:
   - 'O:11:"Medium_Post":11:{s:16:"author_image_url";s:68:"https://cdn-images-1.medium.com/fit/c/200/200/0*Sz3Js055VwE6KyPu.jpg";s:10:"author_url";s:33:"https://medium.com/@vmsilvamolina";s:11:"byline_name";N;s:12:"byline_email";N;s:10:"cross_link";s:2:"no";s:2:"id";s:12:"6c17b4afc035";s:21:"follower_notification";s:3:"yes";s:7:"license";s:19:"all-rights-reserved";s:14:"publication_id";s:2:"-1";s:6:"status";s:6:"public";s:3:"url";s:69:"https://medium.com/@vmsilvamolina/azure-resource-manager-6c17b4afc035";}'

@@ -3,6 +3,7 @@ title: Historial de comandos en una sesión
 date: 2020-04-21T09:32:17+00:00
 author: Victor Silva
 layout: post
+lang: es
 permalink: /historial-de-comandos-en-una-sesion/
 dsq_thread_id:
   - "4485216458"
