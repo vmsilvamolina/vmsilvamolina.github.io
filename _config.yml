@@ -35,6 +35,15 @@ addons:
   back_to_top            : true                  # true (default), false
   share_post             : true                  # true (default), false
   old_post_warning       : true                  # true, false (default)
+  buymeacoffee:
+    id                   : "vmsilvamolina"       # empty disables the widget
+    description          : "Support me on Buy me a coffee!"
+    message              : ""
+    color                : ""                    # empty follows the theme accent color
+    position             : "left"                # left, right
+    x_margin             : "18"
+    x_margin_desktop     : "72"
+    y_margin             : "18"
 
 header_pages:
   # - _pages/contact.md
