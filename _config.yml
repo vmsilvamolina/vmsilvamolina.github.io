@@ -1,7 +1,8 @@
 ﻿# Site Settings
 title: $blogTopics | % {echo $_}
 url: "https://blog.victorsilva.com.uy"
-description: "Technical blog about development, ai, security, and cloud engineering by Victor Silva."
+seo_title: "Victor Silva · Cloud Security"   # <title>, og:site_name, RSS (whiteblog-theme >= 0.11.0)
+description: "Cloud security by Victor Silva: identity, workloads and pipelines on Azure, AWS, GCP and OCI. I read the docs, then check whether the cloud agrees."
 
 
 theme: whiteblog-theme
@@ -14,6 +15,15 @@ author:
   about-photo      : "/assets/images/bio-photo.jpg"
   bio              : "Cloud Security Engineer. I read the docs, then check whether the cloud agrees."
   location         : "Montevideo, Uruguay"
+  job_title        : "Cloud Security Engineer"
+  knows_about      :
+    - Cloud security
+    - Workload identity
+    - Kubernetes security
+    - Azure
+    - AWS
+    - Google Cloud
+    - Oracle Cloud Infrastructure
   uri              :
   x                : "vmsilvamolina"
   linkedin         : "vmsilvamolina" # "john-doe-12345678" (the last part of your profile url, e.g. https://www.linkedin.com/in/john-doe-12345678)
