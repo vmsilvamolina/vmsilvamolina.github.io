@@ -1,0 +1,4 @@
+Contact: mailto:info@victorsilva.com.uy
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, es
+Canonical: https://blog.victorsilva.com.uy/.well-known/security.txt

@@ -12,7 +12,7 @@ author:
   name             : "Victor Silva"
   avatar           : "/assets/images/avatar.jpg"
   about-photo      : "/assets/images/bio-photo.jpg"
-  bio              : 
+  bio              : "Cloud Security Engineer. I break and fix cloud identity, workloads and pipelines in real labs, then write down what I find."
   location         : "Montevideo, Uruguay"
   uri              :
   x                : "vmsilvamolina"
@@ -35,6 +35,9 @@ addons:
   back_to_top            : true                  # true (default), false
   share_post             : true                  # true (default), false
   old_post_warning       : true                  # true, false (default)
+  related_posts:
+    enabled              : true                  # related posts by shared category
+    limit                : 3
   buymeacoffee:
     id                   : "vmsilvamolina"       # empty disables the widget
     description          : "Support me on Buy me a coffee!"
@@ -55,6 +58,7 @@ header_pages:
 
 include:
   - _pages
+  - .well-known
 
 exclude:
   - Gemfile
@@ -71,7 +75,7 @@ comments:
     category_id          : "DIC_kwDOOFsMfM4C_KQA"
     mapping              : "pathname"
     reactions_enabled    : "1"
-    lang                 : "es"
+    lang                 : "en"
 
 analytics:
   google:
