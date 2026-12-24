@@ -20,7 +20,7 @@ First, we need a Webservice to start to illustrate how to work with PowerShell. 
 
 If you go to the above website you'll see a list of math operations available to use. As you can see bellow, there are 4 methods listed:
 
-<img src="/assets/images/postsImages/PS_WS_01.png" alt="Webservice example" class="alignnone"/>
+<img src="/assets/images/postsImages/PS_WS_01.webp" alt="Webservice example" class="alignnone"/>
 
 We'll start with the Add method, then open PowerShell and start typing the following:
 
@@ -43,11 +43,11 @@ Then we can execute the following command to identify the available methods of t
   $proxy | gm
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/WS_1.png>
+<img src="/assets/images/postsImages/WS_1.webp>
 
 In our case, we can take *Add*, where the output of the previous command indicates the following:
 
-<img src="/assets/images/postsImages/WS_2.png>
+<img src="/assets/images/postsImages/WS_2.webp>
 
 That gives us a clue of how to consume it... To make a sum I invoke the `Add` method as follows:
 
@@ -57,7 +57,7 @@ That gives us a clue of how to consume it... To make a sum I invoke the `Add` me
 
 Obtaining the result of the operation:
 
-<img src="/assets/images/postsImages/WS_3.png>
+<img src="/assets/images/postsImages/WS_3.webp>
 
 This is an easy way to consume a webservice using PowerShell.
 

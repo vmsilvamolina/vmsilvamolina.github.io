@@ -135,7 +135,7 @@ containerd.io: /usr/bin/runc
 
 runc 1.5.3 covers CVE-2026-119101, but not the runc 1.6.0 fix for CVE-2026-135844, even on the newest Engine. `dpkg -S` confirms which package to watch for the update.
 
-<img src="/assets/images/postsImages/Docker_Hardening_01.png" class="alignnone" alt="Inventory on the lab VM: Docker Engine 29.10.1, SecurityOptions, runc 1.5.3 owned by the containerd.io package, kernel 6.8 with AF_ALG as a module">
+<img src="/assets/images/postsImages/Docker_Hardening_01.webp" class="alignnone" alt="Inventory on the lab VM: Docker Engine 29.10.1, SecurityOptions, runc 1.5.3 owned by the containerd.io package, kernel 6.8 with AF_ALG as a module">
 
 What to aim for:
 
@@ -211,7 +211,7 @@ drwx--x--- 12 root 100000 4096 Dec  4 07:22 /var/lib/docker/100000.100000/
 
 The more convincing check is to start a container and look at it from the host. With remapping on, `ps` shows the container's "root" process running as UID 100000, not 0.
 
-<img src="/assets/images/postsImages/Docker_Hardening_04.png" class="alignnone" alt="userns-remap on: SecurityOptions with userns, dockremap range 100000, uid_map 0 100000 65536, container root as UID 100000 on the host, and the daemon refusing host network and privileged mode">
+<img src="/assets/images/postsImages/Docker_Hardening_04.webp" class="alignnone" alt="userns-remap on: SecurityOptions with userns, dockremap range 100000, uid_map 0 100000 65536, container root as UID 100000 on the host, and the daemon refusing host network and privileged mode">
 
 On SELinux hosts (RHEL, Fedora), add `"selinux-enabled": true`. Without it you don't get the SELinux half of the Copy Fail mitigation. If you ship a custom profile with `"seccomp-profile": "/etc/docker/seccomp-strict.json"`, start from the current moby default, because an older copy won't have the AF_ALG rule.
 
@@ -258,7 +258,7 @@ $ docker info --format '{{json .SecurityOptions}}'
 
 Container root is my own user on the host. Notice what's missing from the last line, though: no `apparmor`. `cat /proc/self/attr/current` inside a rootless container returned `rootlesskit (unconfined)`, so the `deny network alg,` rule from the Copy Fail fix never applies here. My take: rootless is still the right default for build runners, and userns-remap is the compromise for hosts where something needs host networking. On rootless hosts, though, the kernel patch for Copy Fail isn't optional, and `seccomp=unconfined` there leaves nothing in front of AF_ALG.
 
-<img src="/assets/images/postsImages/Docker_Hardening_05.png" class="alignnone" alt="Rootless Docker: no apparmor in SecurityOptions, container root mapped to the user, rootlesskit unconfined, and AF_ALG opening once seccomp is off">
+<img src="/assets/images/postsImages/Docker_Hardening_05.webp" class="alignnone" alt="Rootless Docker: no apparmor in SecurityOptions, container root mapped to the user, rootlesskit unconfined, and AF_ALG opening once seccomp is off">
 
 ## Step 4: harden the workload
 
@@ -342,7 +342,7 @@ Here's what Trivy 0.77.0 reported on December 4, 2026 (arm64 images):
 
 Against the full image it's a 95% drop, which matches Docker's marketing almost exactly. Against `-slim`, which is what most teams that care already use, it's about 63%. That's still a real improvement, and it's the honest comparison. These numbers will be different next week, so run the comparison against the tags you use.
 
-<img src="/assets/images/postsImages/Docker_Hardening_06.png" class="alignnone" alt="Docker Hardened Images: runtime image runs as UID 65532 with no shell, dev image as root, and Trivy HIGH and CRITICAL counts for python:3.13, python:3.13-slim and dhi.io/python:3.13">
+<img src="/assets/images/postsImages/Docker_Hardening_06.webp" class="alignnone" alt="Docker Hardened Images: runtime image runs as UID 65532 with no shell, dev image as root, and Trivy HIGH and CRITICAL counts for python:3.13, python:3.13-slim and dhi.io/python:3.13">
 
 If you followed the [SBOM post with Trivy and Syft](/sbom-trivy-syft/), the attestations are where this gets more useful than a CVE count. `oras discover dhi.io/node:24-dev --platform linux/amd64` lists them (the `--platform` flag is required). For your own images, [Cosign](/signing-container-images-cosign-sigstore/) is now the way to go, because Engine 29.0.0 removed Docker Content Trust from the CLI.
 
@@ -376,7 +376,7 @@ In a throwaway VM, run it with each combination of profiles. This is what Engine
 
 The error number tells you which layer stopped it: `Errno 1` (EPERM) is seccomp, `Errno 13` (EACCES) is AppArmor. That's the layering from the Copy Fail section, visible in one command. The `--cap-drop ALL --read-only` row is blocked by seccomp, not by those flags. The host line just shows that this kernel allows AF_ALG, which is normal. It says nothing about whether it's patched for Copy Fail, so check that against your distro's tracker.
 
-<img src="/assets/images/postsImages/Docker_Hardening_02.png" class="alignnone" alt="AF_ALG socket test: open on the host, blocked by seccomp with Errno 1, by AppArmor with Errno 13, and open only with both profiles disabled">
+<img src="/assets/images/postsImages/Docker_Hardening_02.webp" class="alignnone" alt="AF_ALG socket test: open on the host, blocked by seccomp with Errno 1, by AppArmor with Errno 13, and open only with both profiles disabled">
 
 If your default container prints `AF_ALG OPEN - exposed`, your Engine is older than 29.4.3 or something replaced the default seccomp profile.
 
@@ -411,7 +411,7 @@ Here's the default `busybox` next to the hardened one, from the lab:
 
 `capsh --decode=00000000a80425fb` on the host lists the 14 capabilities Docker grants by default, including `cap_net_raw`, `cap_mknod` and `cap_setuid`. Once userns-remap was on, `NoNewPrivs` was `1` even without the flag, because `daemon.json` sets it for every container.
 
-<img src="/assets/images/postsImages/Docker_Hardening_03.png" class="alignnone" alt="Default busybox container next to the hardened one: capabilities, NoNewPrivs, seccomp, AppArmor, uid_map and read-only rootfs">
+<img src="/assets/images/postsImages/Docker_Hardening_03.webp" class="alignnone" alt="Default busybox container next to the hardened one: capabilities, NoNewPrivs, seccomp, AppArmor, uid_map and read-only rootfs">
 
 The `uid_map` line is the one I'd check first. `0 0 4294967295` means UID 0 in the container is UID 0 on the host, and every runc bug in this post is worse because of it.
 

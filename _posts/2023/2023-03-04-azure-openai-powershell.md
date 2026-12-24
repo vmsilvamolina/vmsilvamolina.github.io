@@ -23,11 +23,11 @@ Go to [https://oai.azure.com/](https://oai.azure.com/). If you already have acce
 
 The previous action move you to your Azure Portal and open a wizard to fill the needed fields to create the resource.
 
-<img src="/assets/images/postsImages/AZ_OpenAI_POSH_0.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_OpenAI_POSH_0.webp" class="alignnone">
 
 Fill out the following and click **Review/Create**. The name you set here, is the Resource name, and you will need it in the PowerShell script further down.
 
-<img src="/assets/images/postsImages/AZ_OpenAI_POSH_1.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_OpenAI_POSH_1.webp" class="alignnone">
 
 Click Create and wait while the resource is deploying on Azure.
 
@@ -83,7 +83,7 @@ A little style to show the answer:
 Write-Host "`nAzure OpenAI response:`n" + $Request.choices.text "`n"
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AZ_OpenAI_POSH_2.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_OpenAI_POSH_2.webp" class="alignnone">
 
 And you can access to the token info (please read: (What are tokens and how to count them?)[https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them]) using the same variable but accessing to the usage property:
 

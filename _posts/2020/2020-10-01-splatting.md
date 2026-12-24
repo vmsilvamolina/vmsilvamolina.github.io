@@ -54,7 +54,7 @@ A su vez, Splatting permite dos maneras de dar formato: utilizando *arrays* o *h
 
 En la documentación del cmdlet `Get-ItemProperty` se detalla que los parámetros **Path** y **Name** tienen la posición 0 y 1 respectivamente:
 
-<img src="/assets/images/postsImages/PS_Splatting_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_Splatting_0.webp" class="alignnone">
 
 Por lo que la sentencia para ejecutar el comando sin dejar explícitos los parámetros (simplemente utilizando "*positional parameters*") tendríamos lo siguiente:
 

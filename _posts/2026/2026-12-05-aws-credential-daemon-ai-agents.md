@@ -100,7 +100,7 @@ socket:    /Users/victor/Library/Application Support/credsd/credsd.sock
 
 `codesign -dvvv` on the binary showed hardened runtime (`flags=0x10000(runtime)`) and Team ID `94KV3E626L`. That matters more than it looks: on the user-scoped macOS install the daemon runs as *you*, and the protection comes from the keychain releasing the key only to that signed binary.
 
-<img src="/assets/images/postsImages/AWS_Credsd_01.png" class="alignnone" alt="Signature verification of the credsd package and credsd status showing the data-protection keychain backend">
+<img src="/assets/images/postsImages/AWS_Credsd_01.webp" class="alignnone" alt="Signature verification of the credsd package and credsd status showing the data-protection keychain backend">
 
 ### Two credentials, two profiles
 
@@ -195,7 +195,7 @@ aws s3 cp s3://credsd-lab-1e48ce93/reports/seed.txt - # 403
 
 The sessions the daemon served lasted one hour, matching the permission set's `PT1H`.
 
-<img src="/assets/images/postsImages/AWS_Credsd_02.png" class="alignnone" alt="Agent profile denied s3:PutObject and iam:ListUsers because no session policy allows them, while the human profile can write">
+<img src="/assets/images/postsImages/AWS_Credsd_02.webp" class="alignnone" alt="Agent profile denied s3:PutObject and iam:ListUsers because no session policy allows them, while the human profile can write">
 
 ## What it doesn't stop
 
@@ -214,7 +214,7 @@ So what does credsd actually change for a prompt-injected agent? It can no longe
 
 What closes the gap is the combination AWS recommends: give the agent its own credential, with its own role and a boundary, and run it somewhere it can't reach the socket for yours. AWS points to [Strands Box](https://github.com/strands-agents/box) for the sandbox half, where the agent sees placeholder keys and requests get signed outside the sandbox. I didn't test Box here.
 
-<img src="/assets/images/postsImages/AWS_Credsd_03.png" class="alignnone" alt="The agent process asking credsd for the human work credential and receiving it without approval">
+<img src="/assets/images/postsImages/AWS_Credsd_03.webp" class="alignnone" alt="The agent process asking credsd for the human work credential and receiving it without approval">
 
 ## The approval gates
 
@@ -245,7 +245,7 @@ error: configuration error: config drifted: credential 'agent-ro' credential sou
 
 One gap in the gates: `creds logout` is explicitly not gated. An agent can sign a credential out, and you'd have to sign back in through the browser. That's a denial of service, not an escalation, but it's worth knowing.
 
-<img src="/assets/images/postsImages/AWS_Credsd_04.png" class="alignnone" alt="Attempts to widen the boundary, remove it and delete a credential, each parked as a pending approval request">
+<img src="/assets/images/postsImages/AWS_Credsd_04.webp" class="alignnone" alt="Attempts to widen the boundary, remove it and delete a credential, each parked as a pending approval request">
 
 ## Agent detection missed my agent
 
@@ -276,7 +276,7 @@ There's a detail here that works in your favor. When I tried to widen the bounda
 
 Two caveats from the [IAM documentation for GetScopedCredentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_control-access_getscopedcredentials.html): a scoped session keeps its parent's principal ARN, so to tell sessions of the same role apart you join on `accessKeyId`. And if the scoped credentials can call `sts:AssumeRole`, the new role session isn't scoped. Keep `sts:AssumeRole*` out of agent boundaries, as I did here by simply not allowing it.
 
-<img src="/assets/images/postsImages/AWS_Credsd_05.png" class="alignnone" alt="CloudTrail GetScopedCredentials events under the AgentReadOnly role with the boundary policy and layer count">
+<img src="/assets/images/postsImages/AWS_Credsd_05.webp" class="alignnone" alt="CloudTrail GetScopedCredentials events under the AgentReadOnly role with the boundary policy and layer count">
 
 ## Where it sits next to aws-vault and Granted
 

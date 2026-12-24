@@ -42,7 +42,7 @@ Para obtener la lista de VMs excluídas debemos ejecutar el siguiente cmdlet, to
 Get-AzAutomationVariable -Name External_ExcludeVMNames -AutomationAccountName StartStopVM -ResourceGroupName Automation
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_AutomationExclude_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_AutomationExclude_0.webp" class="alignnone">
 
 Obviamente que el resultado no contiene valores, ya que no se han agregado anteriormente.
 
@@ -53,7 +53,7 @@ Get-AzAutomationVariable -Name External_ExcludeVMNames -AutomationAccountName St
   | Set-AzAutomationVariable -Value "vm-testing"
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_AutomationExclude_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_AutomationExclude_1.webp" class="alignnone">
 
 Listo!
 
@@ -65,7 +65,7 @@ En caso que nos encontremos con la necesidad de quitar VMs de esta lista, para q
 
 A modo de ejemplo vamos a contemplar que la lista definida contenía las siguientes VMs:
 
-<img src="/assets/images/postsImages/PS_AutomationExclude_2.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_AutomationExclude_2.webp" class="alignnone">
 
 Donde se ve que la lista de VMs es "azDemoVM, vm-testing, w2019test", para quitar la VM **vm-testing** de la lista de excluídas se deberá ejecutar lo siguiente:
 

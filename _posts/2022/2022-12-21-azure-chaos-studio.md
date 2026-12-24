@@ -34,13 +34,13 @@ Overall, Azure Chaos Studio is an important tool for any organization that relie
 
 Before you can use Azure Chaos Studio, you will need to sign up for an Azure account. If you do not already have an Azure account, you can sign up for a free trial at https://azure.microsoft.com/. Once you have an Azure account, you can access Azure Chaos Studio by logging into the Azure portal and searching Chaos Studio in the seach bar.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_01.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_01.webp" class="alignnone">
 
 Now, it's time to create a Managed Identity to give Chaos Studio the ability to wreak havoc on the resources. Search `managed identities` and click on the **Create** button.
 
 Select the `Subscription` the resources that you want to test against. Select your `Resource Group` (I prefer a new one) to place the managed identity in. Select the `Region` on the Instance details section and type in a name.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_02.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_02.webp" class="alignnone">
 
 Click on Review and create and create again.
 
@@ -59,13 +59,13 @@ Once you are into the Azure Chaos Studio page, the first step is to select the a
 
 Click on the Targets option from the left side of the page, and use the search bar to select across your subscriptions the resource (or resources). I'll use a Windows 10 VM, named `W10` from the `LAB` subscription and resource group `automation`.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_03.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_03.webp" class="alignnone">
 
 Click the `Enable targets` button and select the Enable agent-based targets (VM, VMSS) because the target is a VM and you can run in-guest failures like applying virtual memory pressure or killing a specific process.
 
 Now appears a new wizard to complete the configuration of the target, selecting the managed identity previously created. Last section in this wizard is the posibility to send diagnostic information to an Application Insights account. For this demo, select disable to skip it.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_04.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_04.webp" class="alignnone">
 
 Click to the button `Review + Enable` and click again on the button `Enable`.
 
@@ -75,19 +75,19 @@ After you have chosen the type of test you want to run, you will need to configu
 
 Click on `Experiments` and click on `Create chaos experiment`. Type a name for the experiment and select the correct Resource group and Subscription:
 
-<img src="/assets/images/postsImages/AZ_CHAOS_05.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_05.webp" class="alignnone">
 
 Click on `Next: Experiment designer` to define the steps required. Next, click on `Add action` and select the Add fault option, because will select an option related to the system (for this demo).
 
 Select the CPU Pressure faul from the fault list and set the time and pressure level parameters:
 
-<img src="/assets/images/postsImages/AZ_CHAOS_06.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_06.webp" class="alignnone">
 
 Click on the Next: `Target resources` button.
 
 Choose the W10 resource and click to Add.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_07.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_07.webp" class="alignnone">
 
 Click on `Review + Create` to access to the summary information. Click on the Create button to complete the process of create an experiment.
 
@@ -97,7 +97,7 @@ Once you have configured the test settings, you are ready to run the test. To st
 
 As the test is running, you can monitor the performance of your system in real-time using the Azure Chaos Studio interface. You can also set up alerts to notify you if certain thresholds are reached or if any issues arise during the test. Once the test is complete, you can review the results and use the insights gained to identify and address any vulnerabilities or weaknesses in your system.
 
-<img src="/assets/images/postsImages/AZ_CHAOS_08.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_CHAOS_08.webp" class="alignnone">
 
 ## Iteration
 

@@ -40,7 +40,7 @@ Tal como se mencionó en el párrafo anterior, `ForEach-Object` está diseñado 
 }).TotalMilliseconds
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_7_Parallel_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_7_Parallel_0.webp" class="alignnone">
 
 ## ForEach-Object reloaded
 
@@ -55,7 +55,7 @@ Tal como se mencionó en el párrafo anterior, `ForEach-Object` está diseñado 
 }).TotalMilliseconds
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_7_Parallel_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_7_Parallel_1.webp" class="alignnone">
 
 Lo que anteriormente tomó unos 10 segundos, ahora se ejecutó en menos de 3 segundos. Un dato importante a resaltar es el orden de los objetos devueltos: ya no fue ejecutado secuencialmente. Esto se debe a que está ejecutando varias operaciones a la vez y las devuelve tan pronto como se realiza. De forma predeterminada ejecuta 5 operaciones simultáneas.
 

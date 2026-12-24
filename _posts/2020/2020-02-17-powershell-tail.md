@@ -60,6 +60,6 @@ De forma contraria, si queremos obtener las últimas líneas, usamos **-Tail** (
 Get-Content -Path .\file.log -Tail 5
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_Tail_2.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_Tail_2.webp" class="alignnone">
 
 Happy scripting!

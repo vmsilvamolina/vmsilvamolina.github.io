@@ -29,11 +29,11 @@ Debemos generar un usuario con privilegios, que vamos a usar durante el procedim
 
 Ya habiendo generado el usuario, vamos a crearle una key de acceso. Desde el portal web (https://aws.amazon.com/console), seleccionamos el usuario creado en **IAM** y luego vamos a la sección `Create access key`.
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_1.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_1.webp" class="alignnone">
 
 De las opciones disponibles, vamos a elegir `Command Line Interface (CLI)`, ingresamos una descripción y listo! Tenemos la clave y el secret.
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_2.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_2.webp" class="alignnone">
 
 > Recordar que estos valores aparecen una única vez, si bien es posible descargar un archivo .csv, lo ideal es poder guardarlos de forma segura por temas de seguridad.
 
@@ -129,7 +129,7 @@ Agregamos una ruta predeterminada:
 New-EC2Route -GatewayId $internetGateway.InternetGatewayId -RouteTableId $routeTable.RouteTableId -DestinationCidrBlock '0.0.0.0/0'
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_3.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_3.webp" class="alignnone">
 
 Dado que la ruta predeterminada es la única ruta que está agregando a la tabla de rutas, todo el tráfico pasa por el internet gateway. Se puede modificar esta regla o agregar más reglas, dependiendo de la necesidad. 
 
@@ -161,7 +161,7 @@ A modo de ejemplo, para buscar imágenes Windows, podemos ejecutar:
 Get-SSMLatestEC2Image -Path ami-windows-latest -Region us-east-1
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_4.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_4.webp" class="alignnone">
 
 O podemos mirar las imágenes de Amazon Linux disponibles también:
 
@@ -201,7 +201,7 @@ $newEC2Sparams = @{
 New-Ec2Instance @newEC2Sparams
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_5.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_5.webp" class="alignnone">
 
 Ahora, ya es posible encontrar la instancia con `Get-Ec2InstanceStatus`:
 
@@ -209,7 +209,7 @@ Ahora, ya es posible encontrar la instancia con `Get-Ec2InstanceStatus`:
 Get-Ec2InstanceStatus
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_6.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_6.webp" class="alignnone">
 
 Para eliminar esa instancia, recupere el ID de la instancia con el comando anterior y luego use Remove-EC2Instance:
 
@@ -223,7 +223,7 @@ Remove-EC2Instance -InstanceId $instanceId -Region us-east-1
 
 Ingresamos la letra "A" para confirmar todo y que proceda a eliminar la instancia creada anteriormente.
 
-<img src="/assets/images/postsImages/AWS_POSH_EC2_7.png" class="alignnone">
+<img src="/assets/images/postsImages/AWS_POSH_EC2_7.webp" class="alignnone">
 
 Listo! Hemos borrado la instancia de EC2. Resta borrar el resto de los recursos o seguir explorando AWS hasta dominarlo!
 

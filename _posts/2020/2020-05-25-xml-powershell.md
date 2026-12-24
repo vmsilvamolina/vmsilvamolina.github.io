@@ -43,7 +43,7 @@ Fácil, no?
 
 Ahoa veamos que nos devuelve al invocar la variable `$xDoc`, así como también un poco más de info al respecto:
 
-<img src="/assets/images/postsImages/PS_XML_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_0.webp" class="alignnone">
 
 ## Utilizando XPath
 
@@ -53,7 +53,7 @@ Con el archivo cargado en un objeto **XmlDocument**, es posible navegar por el �
 $xdoc.SelectNodes("//author")
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_XML_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_1.webp" class="alignnone">
 
 Donde el resultado es una lista de todos los autores disponibles. Pero hay un pequeño problema: existen repetidos. ¿Cómo sería la mejor manera de poder filtrar con los valores únicos? PowerShell tiene un cmdlet llamado [Select-Xml](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-xml?view=powershell-7), que permite realizar esto de la siguiente manera:
 
@@ -70,7 +70,7 @@ $xdoc.SelectSingleNode("//book[2]")
 $xdoc.SelectSingleNode("//book[2]/title")
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_XML_2.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_2.webp" class="alignnone">
 
 ## Accediendo a XML como Objetos
 
@@ -80,11 +80,11 @@ Siguiendo con el mismo objeto **XmlDocument**, PowerShell también proporciona c
 
 A continuación un par de ejemplos de cómo XML se convierte en objetos de PowerShell:
 
-<img src="/assets/images/postsImages/PS_XML_4.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_4.webp" class="alignnone">
 
 En donde también podemos acceder de forma individual a cada elemento (libro, en este caso) y sus respectivos datos:
 
-<img src="/assets/images/postsImages/PS_XML_5.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_5.webp" class="alignnone">
 
 Vale la pena destacar que todos los XML nodes del documento se convierten en propiedades de PowerShell, donde los valores de los elementos y los valores de los atributos se tratan exactamente de la misma manera: utilizando la notación de "punto" estándar.
 
@@ -105,6 +105,6 @@ Donde al revisar el archivo anterior obtenemos el precio del libro actualizado, 
 Get-Content .\booksNewPrice.xml | Select-String "Midnight Rain" -Context 2,7
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_XML_6.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_XML_6.webp" class="alignnone">
 
 Happy scripting!

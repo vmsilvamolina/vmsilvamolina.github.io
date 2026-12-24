@@ -52,11 +52,11 @@ Lo primero es crear el recurso en Azure, así que vamos a recurrir al portal de 
 
 Completar el asistente, tal como indica la siguiente imagen:
 
-<img src="/assets/images/postsImages/PS_StaticWebApp_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_StaticWebApp_0.webp" class="alignnone">
 
 En la sección **Source Control Details** se debe iniciar sesión con nuestra cuenta de GitHub y autorizar para acceder a nuestro repo nuevo. Al finalizar se tendrá una configuración similar a la siguiente imange:
 
-<img src="/assets/images/postsImages/PS_StaticWebApp_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_StaticWebApp_1.webp" class="alignnone">
 
 ## Git Actions
 
@@ -125,7 +125,7 @@ Como ya tenemos un commit, se dispara la acción de publicar sobre la Static Web
 
 En el portal de Azure, dede el panel de overview del recurso Static Web App podemos sacar la URL a utilizar:
 
-<img src="/assets/images/postsImages/PS_StaticWebApp_2.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_StaticWebApp_2.webp" class="alignnone">
 
 Si ahora navegamos a la URL de la Static Web App: `https://wonderful-island-0c8bd4c0f.azurestaticapps.net/` vamos a ser redirigidos a la URL de WVD.
 
@@ -133,11 +133,11 @@ Si ahora navegamos a la URL de la Static Web App: `https://wonderful-island-0c8b
 
 El útlimo paso es generar un CNAME de nuestro dominio para asociar la URL anterior a un nombre más lindo. Las instrucciones se encuentran en la sección custom domain dentro del recurso Static Web App:
 
-<img src="/assets/images/postsImages/PS_StaticWebApp_3.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_StaticWebApp_3.webp" class="alignnone">
 
 Luego de generado el CNAME y validado por el asistente se creará el custom domain:
 
-<img src="/assets/images/postsImages/PS_StaticWebApp_4.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_StaticWebApp_4.webp" class="alignnone">
 
 Ahora si podremos acceder a WVD usando la URL **wvd.victorsilva.com.uy**.
 

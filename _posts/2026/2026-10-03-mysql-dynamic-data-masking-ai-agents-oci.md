@@ -110,7 +110,7 @@ CREATE MASKING POLICY IF NOT EXISTS ddm_smoke_p(v)
 DROP MASKING POLICY ddm_smoke_p;
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/MySQL_DDM_01.png" class="alignnone" alt="MySQL Enterprise 9.7.4 with the object_policy component installed and the smoke-test masking policy created">
+<img src="/assets/images/postsImages/MySQL_DDM_01.webp" class="alignnone" alt="MySQL Enterprise 9.7.4 with the object_policy component installed and the smoke-test masking policy created">
 
 On OCI you run it on a Compute instance. Keep in mind the official container image is published for **amd64 only**, so pick an x86 shape (E4/E5 Flex), not Ampere A1. The RPMs from Oracle Software Delivery Cloud are the other route. Either way it's Enterprise Edition and needs a license for production; the trial is fine for a lab.
 
@@ -258,7 +258,7 @@ WHERE c.id = 1042;
 | `gov_id` | `01a54629…6d7a31a0` (SHA-256) | `01a54629…6d7a31a0` (SHA-256) | `123-45-6789` |
 | `pan` | `XXXXXXXXXXXX4242` | `XXXXXXXXXXXX4242` | `4111111111114242` |
 
-<img src="/assets/images/postsImages/MySQL_DDM_02.png" class="alignnone" alt="Same query as agent_ai, tier2_rep and fraud_an returning three different representations of the row">
+<img src="/assets/images/postsImages/MySQL_DDM_02.webp" class="alignnone" alt="Same query as agent_ai, tier2_rep and fraud_an returning three different representations of the row">
 
 Tier-2 sees the masked PAN, not "BIN plus last four" via `mask_pan_relaxed()` (which returns `411111XXXXXX4242`). That's the one-`WHEN` limit in practice. If you really need three tiers on one column, you need a second representation of the data, like a view for tier-2 that applies `mask_pan_relaxed()` itself.
 
@@ -356,7 +356,7 @@ def agent_turn(llm, messages: list) -> list:
 
 The comment in the middle is the point of the whole post. The `json.dumps(result)` line is where data crosses from your database into the model's world. Here is what `run_sql` returned when I ran it on the OCI VM, using an instance principal and the Vault secret (against the HeatWave view schema described later, which produces the same values as the policies):
 
-<img src="/assets/images/postsImages/MySQL_DDM_10.png" class="alignnone" alt="run_sql on the OCI VM: instance principal reads only its Vault secret, rows arrive masked, free-text ticket body leaks the card number">
+<img src="/assets/images/postsImages/MySQL_DDM_10.webp" class="alignnone" alt="run_sql on the OCI VM: instance principal reads only its Vault secret, rows arrive masked, free-text ticket body leaks the card number">
 
 That's the value your tracing tool logs, the value your provider sees, and the value in the eval dataset someone exports next quarter.
 
@@ -419,7 +419,7 @@ SELECT audit_log_read('{"start": {"timestamp": "2026-11-14 16:25:00"}, "max_arra
 
 That's what made this click for me. After the agent ran one lookup and two forbidden statements, the log had all of them, failures included:
 
-<img src="/assets/images/postsImages/MySQL_DDM_06.png" class="alignnone" alt="Enterprise Audit events for agent_ai including the denied SET ROLE and DROP MASKING POLICY">
+<img src="/assets/images/postsImages/MySQL_DDM_06.webp" class="alignnone" alt="Enterprise Audit events for agent_ai including the denied SET ROLE and DROP MASKING POLICY">
 
 This matters more for agents than for normal applications. A traditional app sends the same twenty parameterized queries forever. An agent writes novel SQL every conversation, so the audit log is the only reliable record of what the model actually asked for, as opposed to what it claimed it asked for in the chat. Keep in mind the split on OCI: OCI Audit captures control-plane calls (someone changed the instance; the same logs I used to [detect unused OCI IAM permissions](/oci-unused-iam-permissions/)), Enterprise Audit captures SQL. You want both.
 
@@ -469,7 +469,7 @@ SELECT id FROM customers WHERE email_lookup = SHA2('ana.pereira@example.com', 25
 | 7 | Lookup by `email_lookup` | Nothing (intended) | **Works** |
 | — | `CREATE TABLE x AS SELECT ...`, `INTO OUTFILE` | No `CREATE`, no `FILE` | Blocked |
 
-<img src="/assets/images/postsImages/MySQL_DDM_03.png" class="alignnone" alt="agent_ai session: masked SELECT results, SET ROLE, ALTER and DROP MASKING POLICY denied, clear-text predicates return 0">
+<img src="/assets/images/postsImages/MySQL_DDM_03.webp" class="alignnone" alt="agent_ai session: masked SELECT results, SET ROLE, ALTER and DROP MASKING POLICY denied, clear-text predicates return 0">
 
 Row 5 was the one I'd flagged as "probably closed" before running anything, and I'm happy to report it's properly closed. The rewrite applied to everything I tried: `WHERE` with `=`, `LIKE` and `SUBSTRING()`, `JOIN ... ON`, `IN (subquery)`, `ORDER BY`, `GROUP BY`, derived tables, CTEs, `UNION`, `JSON_OBJECT()`, `HEX()` and `CAST(... AS BINARY)`. Each one saw `a***@example.com` or `XXXXXXXXXXXX4242`, never the stored value. The one thing that leaks is shape: `LENGTH(pan)` returns 15 for the Amex and 16 for the others, because the mask keeps the length.
 
@@ -502,7 +502,7 @@ Since `email` is typically `UNIQUE`, you drop that index and add an indexed `ema
 
 **`MODIFY` or `CHANGE` without `MASKING POLICY` removes the policy.** Silently. In the lab, `ALTER TABLE t_mod MODIFY email VARCHAR(320);` returned `Query OK`, and the very next `SELECT` showed `ana.pereira@example.com` instead of `a***@example.com`. `CHANGE email email VARCHAR(320)` does the same thing. Picture a migration that widens `email`: CI goes green, and the agent sees clear-text emails from that point forward. Always restate it:
 
-<img src="/assets/images/postsImages/MySQL_DDM_04.png" class="alignnone" alt="ALTER TABLE MODIFY without MASKING POLICY silently removes the policy and the email reads in clear">
+<img src="/assets/images/postsImages/MySQL_DDM_04.webp" class="alignnone" alt="ALTER TABLE MODIFY without MASKING POLICY silently removes the policy and the email reads in clear">
 
 {% highlight sql %}
 ALTER TABLE customers MODIFY COLUMN email VARCHAR(320) MASKING POLICY p_email;
@@ -514,7 +514,7 @@ Add a pipeline check that fails if a column expected to be masked comes out of a
 
 **DEFINER views hand out the definer's view of the data.** A view created by `fraud_an` with `SQL SECURITY DEFINER`, granted to the agent, returned clear email, phone and PAN to `agent_ai`. The same view as `SQL SECURITY INVOKER` stayed masked.
 
-<img src="/assets/images/postsImages/MySQL_DDM_05.png" class="alignnone" alt="agent_ai reading a DEFINER view owned by fraud_an gets clear text, the INVOKER view stays masked"> Views and routines you build for the agent should be `SQL SECURITY INVOKER`, and it's worth auditing for existing DEFINER views owned by privileged accounts. Of everything the lab turned up, this is the leak I'd most expect to find in a real environment, because nobody thinks of creating a view as a data export.
+<img src="/assets/images/postsImages/MySQL_DDM_05.webp" class="alignnone" alt="agent_ai reading a DEFINER view owned by fraud_an gets clear text, the INVOKER view stays masked"> Views and routines you build for the agent should be `SQL SECURITY INVOKER`, and it's worth auditing for existing DEFINER views owned by privileged accounts. Of everything the lab turned up, this is the leak I'd most expect to find in a real environment, because nobody thinks of creating a view as a data export.
 
 **Dangling and dropped policies fail closed.** You can reference a policy that doesn't exist yet, and `CREATE TABLE` succeeds. Dropping a policy that a column uses also succeeds. Either way, reading that column then fails for everyone with `ERROR 6561 (HY000): MASKING POLICY component error: Failed to read specific entry from mysql.column_masking_policies table.` Other columns still read normally, and re-creating the policy brings the column back. I like that behavior, but it will look like an outage if you drop and recreate a policy during a deploy.
 
@@ -541,11 +541,11 @@ ERROR 1142 (42000): INSERT command denied to user 'admin'@'...' for table 'compo
 
 The privilege exists (`SHOW PRIVILEGES` lists it), but `mysql.global_grants` shows exactly one holder: `ociadmin@127.0.0.1`, the service's internal account.
 
-<img src="/assets/images/postsImages/MySQL_DDM_07.png" class="alignnone" alt="HeatWave 26.10.0: CREATE MASKING POLICY, GRANT and INSTALL COMPONENT denied; only ociadmin holds MANAGE_DATA_MASKING_POLICY"> The OCI [data masking page](https://docs.oracle.com/en-us/iaas/mysql-database/doc/data-masking.html) only documents the masking *functions*, and those do work: `mask_pan`, `mask_pan_relaxed`, `mask_inner`, `mask_outer`, `mask_ssn`, `gen_range`, `gen_rnd_email`, `gen_rnd_ssn` and `gen_rnd_us_phone`. The ones it lists as unsupported don't exist on the server.
+<img src="/assets/images/postsImages/MySQL_DDM_07.webp" class="alignnone" alt="HeatWave 26.10.0: CREATE MASKING POLICY, GRANT and INSTALL COMPONENT denied; only ociadmin holds MANAGE_DATA_MASKING_POLICY"> The OCI [data masking page](https://docs.oracle.com/en-us/iaas/mysql-database/doc/data-masking.html) only documents the masking *functions*, and those do work: `mask_pan`, `mask_pan_relaxed`, `mask_inner`, `mask_outer`, `mask_ssn`, `gen_range`, `gen_rnd_email`, `gen_rnd_ssn` and `gen_rnd_us_phone`. The ones it lists as unsupported don't exist on the server.
 
 Pay attention to one detail if you run the schema above on HeatWave anyway. `CREATE TABLE ... MASKING POLICY p_email` is accepted even though the policy can't exist, and `SHOW CREATE TABLE` shows it as if everything were fine. Every read of those columns then fails for every user with `ERROR 6561 (HY000): MASKING POLICY component error: component is unavailable.` That fails closed, which is the right direction, but don't mistake a table definition for working protection.
 
-<img src="/assets/images/postsImages/MySQL_DDM_08.png" class="alignnone" alt="HeatWave: a column declared with a masking policy that cannot exist fails with ERROR 6561 for every reader">
+<img src="/assets/images/postsImages/MySQL_DDM_08.webp" class="alignnone" alt="HeatWave: a column declared with a masking policy that cannot exist fails with ERROR 6561 for every reader">
 
 ### The HeatWave pattern that works: masked DEFINER views
 
@@ -575,7 +575,7 @@ GRANT SELECT ON support_ai.* TO support_agent_ai;   -- and nothing on support.*
 
 Here DEFINER is the point: the view reads the base tables with the definer's rights, so the agent never needs (and never gets) access to them. On HeatWave 26.10.0 the agent saw `a***@example.com`, `XXXXXXXX0187`, `REDACTED` and `XXXXXXXXXXXX4242`. Its attempts on the base tables failed (`SELECT command denied ... for table 'customers'`), and so did its attempts to read the view definitions (`SHOW VIEW command denied`, with an empty `VIEW_DEFINITION` in `information_schema`). Predicates run against the masked expression here too: `WHERE email LIKE 'ana.p%'` returns 0.
 
-<img src="/assets/images/postsImages/MySQL_DDM_09.png" class="alignnone" alt="HeatWave: agent_ai reads masked values through support_ai DEFINER views and is denied on the base tables and view definitions">
+<img src="/assets/images/postsImages/MySQL_DDM_09.webp" class="alignnone" alt="HeatWave: agent_ai reads masked values through support_ai DEFINER views and is denied on the base tables and view definitions">
 
 What you give up compared to policies:
 

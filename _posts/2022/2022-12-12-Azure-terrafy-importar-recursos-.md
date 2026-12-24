@@ -193,9 +193,9 @@ terraform plan -out "plan"
 terraform apply "plan"
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AZ_TERRAFY_01.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_TERRAFY_01.webp" class="alignnone">
 
-<img src="/assets/images/postsImages/AZ_TERRAFY_02.png" class="alignnone">
+<img src="/assets/images/postsImages/AZ_TERRAFY_02.webp" class="alignnone">
 
 Al final el comando en cuestión se desplegará un output que reflejará el estado de la implementación.
 

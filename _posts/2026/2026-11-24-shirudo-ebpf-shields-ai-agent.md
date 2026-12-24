@@ -104,7 +104,7 @@ sudo loginctl enable-linger azureuser
 
 The target boots Ubuntu 26.04.1 on kernel `7.4-shirudo-ci-20261123`. `shirudo init` ran from the initrd, sealed the keyrings, attached its LSM programs and bound the TPM register before the root filesystem took over. Inside the target, the `shirudo` you call has to be the binary from the runtime image. A byte-identical copy at another path gets `shirudo: image state: Permission denied`, because the LSM grants access to Shirudo's state by where the binary was executed from, not by what it contains.
 
-<img src="/assets/images/postsImages/Shirudo_01.png" class="alignnone" alt="shirudo status on the target with every condition OK, tamper counters, and root denied reading a shirudo pin">
+<img src="/assets/images/postsImages/Shirudo_01.webp" class="alignnone" alt="shirudo status on the target with every condition OK, tamper counters, and root denied reading a shirudo pin">
 
 The tamper counters were already non-zero before I did anything: other software on the guest had tried to load BPF that wasn't a signed loader, and got refused. Root reading one of Shirudo's pins is refused too, and counted.
 
@@ -112,11 +112,11 @@ The tamper counters were already non-zero before I did anything: other software 
 
 The quickstart's first upatch is deliberately boring, an `fentry` on `do_nanosleep()` that returns 0. The point is the lifecycle. You sign on the operator, and the kernel checks the loader's signature against the sealed keyring on the target. Then shirudo pins the link and extends the TPM register:
 
-<img src="/assets/images/postsImages/Shirudo_02.png" class="alignnone" alt="Building and signing basic.upatch on the operator, loading it on the target, and listing it">
+<img src="/assets/images/postsImages/Shirudo_02.webp" class="alignnone" alt="Building and signing basic.upatch on the operator, loading it on the target, and listing it">
 
 Then the part I'd show to an auditor. You generate a nonce on the operator, ask the target for evidence, and predict the register value from things you already know: the enrolled certificates and the payload digest of what you loaded. `attest verify` checks the TPM's signatures, the nonce, the eventlog replay and the final value. When I passed it a wrong expected value on purpose, it failed:
 
-<img src="/assets/images/postsImages/Shirudo_03.png" class="alignnone" alt="shirudo attest predict and verify returning verdict ok, and verdict fail with a wrong expected register">
+<img src="/assets/images/postsImages/Shirudo_03.webp" class="alignnone" alt="shirudo attest predict and verify returning verdict ok, and verdict fail with a wrong expected register">
 
 Unloading needs a signed directive that names the exact payload, so nobody can unload "whatever is called `basic`" with a different artifact. The register then moves forward to a third value; it doesn't roll back until the TPM resets at the next boot.
 
@@ -143,7 +143,7 @@ http.server.ThreadingHTTPServer(("127.0.0.1", 8080), Handler).serve_forever()
 
 `host=127.0.0.1; id` runs `id`. Without a shield, as root on the target:
 
-<img src="/assets/images/postsImages/Shirudo_04.png" class="alignnone" alt="Exploit run without a shield: legitimate pings work and every injected command runs as root">
+<img src="/assets/images/postsImages/Shirudo_04.webp" class="alignnone" alt="Exploit run without a shield: legitimate pings work and every injected command runs as root">
 
 The real fix is one line (`subprocess.run(["ping", "-c1", "-W1", host])`), but pretend the service belongs to another team, the release train left yesterday, and you need something between now and next week.
 
@@ -258,7 +258,7 @@ shirudo build --unload pingsvc-exec-guard --payload-sha256 "$PAYLOAD" \
 
 The code above is version 2. Version 1 was identical except for one line in `in_service()`: it read `task->comm` instead of `task->group_leader->comm`. It compiled, signed, passed the verifier on the target, and showed up as `success` in `shirudo status`. Then the exploit ran exactly as before, and the counters said why:
 
-<img src="/assets/images/postsImages/Shirudo_05.png" class="alignnone" alt="Shield v1 loads successfully but the injected id still runs and both counters stay at zero; ps shows the request thread is named Thread-20">
+<img src="/assets/images/postsImages/Shirudo_05.webp" class="alignnone" alt="Shield v1 loads successfully but the injected id still runs and both counters stay at zero; ps shows the request thread is named Thread-20">
 
 Zero allowed, zero refused: the shield never recognized a single process as part of the service. Two things combine here:
 
@@ -269,7 +269,7 @@ Checking `group_leader->comm` at each level fixed it. I'd usually file this unde
 
 ## Version 2 blocks the exploit, not the feature
 
-<img src="/assets/images/postsImages/Shirudo_06.png" class="alignnone" alt="Shield v2 loaded: legitimate pings work, id, head, curl and bash are refused with Operation not permitted, and the builtin write still succeeds">
+<img src="/assets/images/postsImages/Shirudo_06.webp" class="alignnone" alt="Shield v2 loaded: legitimate pings work, id, head, curl and bash are refused with Operation not permitted, and the builtin write still succeeds">
 
 Every injected program now dies at `execve()` with `Operation not permitted`. That covers `id`, `head /etc/shadow`, `curl` and the `bash -c` that would have become a reverse shell. Both legitimate requests keep working, and the counters show 16 allowed execs (a shell and a ping per request) and 8 refused. Outside the service nothing changed: from a root shell, `id`, `curl` and `bash` ran normally.
 
@@ -279,11 +279,11 @@ Look at the last injection, though. `echo builtin-write > /tmp/pwned` still wrot
 
 This is where Shirudo earns its complexity. With the shield loaded, I tried to remove it the ways a root attacker would:
 
-<img src="/assets/images/postsImages/Shirudo_07.png" class="alignnone" alt="Root cannot remove the shield's pin or detach its link; shirudo status counts PinUnlink and BpfCommand tamper attempts">
+<img src="/assets/images/postsImages/Shirudo_07.webp" class="alignnone" alt="Root cannot remove the shield's pin or detach its link; shirudo status counts PinUnlink and BpfCommand tamper attempts">
 
 Unlinking the pin and detaching the link through `bpftool` both fail, and both show up in the tamper counters. The only way to remove the shield is the signed unload directive:
 
-<img src="/assets/images/postsImages/Shirudo_08.png" class="alignnone" alt="Signed unload directive detaches the shield and the injected id runs again">
+<img src="/assets/images/postsImages/Shirudo_08.webp" class="alignnone" alt="Signed unload directive detaches the shield and the injected id runs again">
 
 The exploit works again after the unload, which is the last check I wanted: the block came from the shield, not from something else in the environment.
 

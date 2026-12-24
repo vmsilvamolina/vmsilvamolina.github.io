@@ -169,7 +169,7 @@ The agent should catch:
 
 Verify that it correctly references your specific policies in its violation descriptions.
 
-<img src="/assets/images/postsImages/AZ_Agent_01.png" alt="Agent Compliance-as-Code output" />
+<img src="/assets/images/postsImages/AZ_Agent_01.webp" alt="Agent Compliance-as-Code output" />
 
 
 ### Pipeline Integration

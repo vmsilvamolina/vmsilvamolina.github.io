@@ -85,7 +85,7 @@ func init --worker-runtime powershell
 
 This command creates the basic structure for a PowerShell-based function app, including the `host.json`, `local.settings.json`, and other configuration files.
 
-<img src="/assets/images/postsImages/Mac_PoSh_Function_0.png" alt="Initialize PowerShell Function App" />
+<img src="/assets/images/postsImages/Mac_PoSh_Function_0.webp" alt="Initialize PowerShell Function App" />
 
 Let's create our first HTTP-triggered function:
 

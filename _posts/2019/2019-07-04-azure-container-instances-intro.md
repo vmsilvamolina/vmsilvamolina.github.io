@@ -58,11 +58,11 @@ Luego de esperar unos segundos a que finalice el deploy, es necesario ejecutar e
     --out table
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/AZ_ACI_01.png" alt="Show container provisioningState" class="alignnone"/>
+<img src="/assets/images/postsImages/AZ_ACI_01.webp" alt="Show container provisioningState" class="alignnone"/>
 
 Si el valor de `ProvisioningState` es **Succeeded**, entonces al acceder desde el navegador utilizando el FQDN resultante, se debería desplegar algo como la siguiente imagen:
 
-<img src="/assets/images/postsImages/AZ_ACI_02.png" alt="Hello world webpage" class="alignnone"/>
+<img src="/assets/images/postsImages/AZ_ACI_02.webp" alt="Hello world webpage" class="alignnone"/>
 
 Si esto es así, felicitaciones! Se ha desplegado correctamente un container de Docker sobre Azure utilizando el servicio Container Instances.
 
@@ -96,7 +96,7 @@ En caso de querer ver que realmente se encuentre con la configuración deseada, 
 
 Obteniendo como resultado:
 
-<img src="/assets/images/postsImages/AZ_ACI_03.png" alt="Container info" class="alignnone"/>
+<img src="/assets/images/postsImages/AZ_ACI_03.webp" alt="Container info" class="alignnone"/>
 
 Lo siguiente es ver como armar una imagen y publicarla en un Container Registry en Azure para luego ejecutar un container en Container Instances, así que atentos al blog...
 

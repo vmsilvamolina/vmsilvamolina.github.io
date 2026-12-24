@@ -33,21 +33,21 @@ El primer desafío que debemos sortear es obtener nuestra IP pública, por suert
 
 Ahora bien, si hacemos `curl ifconfig.io/ip` desde un cmd todo anda bien:
 
-<img src="/assets/images/postsImages/PS_FW_SQL_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FW_SQL_0.webp" class="alignnone">
 
 Pero si lo hacemos desde PowerShell no tanto:
 
-<img src="/assets/images/postsImages/PS_FW_SQL_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FW_SQL_1.webp" class="alignnone">
 
 El problema radica en que PowerShell para acelear la adaptación genero un montón de alias de comandos, cURL en este caso es un alias de `Invoke-WebRequest`:
 
-<img src="/assets/images/postsImages/PS_FW_SQL_2.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FW_SQL_2.webp" class="alignnone">
 
 Si bien el comando **Invoke-WebRequest** ha mejorado grandemente desde su comienzo, sigue teniendo dificultades (que Microsoft ya se ha planteado mejorar en sus próximas versiones, por ejemplo: el manejo de credenciales temporales y/o cookies).
 
 De nuevo en lo que estábamos, como PowerShell trabaja con objetos, vamos a hacer un ajuste a nuestra línea de código:
 
-<img src="/assets/images/postsImages/PS_FW_SQL_3.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FW_SQL_3.webp" class="alignnone">
 
 Listo! Ya tenemos nuestra IP pública haciendo una asignación:
 
@@ -133,7 +133,7 @@ Una vez que temenos el valor de **$NuevaIP**, retomamos el script anterior en la
 Para cerrar quería agradecer a mi amigo Victor que me presto el espacio para publicar.
 
 <div style="display:block;float:left;padding:10px;width:100px;height:150px;">
-  <img alt="Foto de perfil de Felipe Schneider" style="border-radius: 50%;width: 100px;" src="/assets/images/postsImages/perfil_Felipe.jpg">
+  <img alt="Foto de perfil de Felipe Schneider" style="border-radius: 50%;width: 100px;" src="/assets/images/postsImages/perfil_Felipe.webp">
 </div>
 <div style="float: left;padding: 10px;width: 250px;height: 150px;">
   <p style="margin:8px 10px;">Felipe Schneider</p>

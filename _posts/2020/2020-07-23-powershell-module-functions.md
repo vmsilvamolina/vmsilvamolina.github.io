@@ -81,7 +81,7 @@ We can use the `Get-AzFunctionApp` function to check existent functions, filteri
 Get-AzFunctionApp -ResourceGroupName $ResourceGroupName
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_FunctionModule_0.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FunctionModule_0.webp" class="alignnone">
 
 With the function app identified, we can manage settings or add news:
 
@@ -107,7 +107,7 @@ An alternative to achieve that:
 (Get-AzFunctionAppSetting -Name $FunctionAppName -ResourceGroupName $ResourceGroupName).get_Item("Test")
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/PS_FunctionModule_1.png" class="alignnone">
+<img src="/assets/images/postsImages/PS_FunctionModule_1.webp" class="alignnone">
 
 Wait... what is the method **get_Item()**? It's a "hidden" method on hash tables.
 

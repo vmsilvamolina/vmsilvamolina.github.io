@@ -119,14 +119,14 @@ oci network subnet create \
 
 After that, we will see the following error message:
 
-<img src="/assets/images/postsImages/OCI_0.png" alt="Error creating public subnet in OCI Security Zone" />
+<img src="/assets/images/postsImages/OCI_0.webp" alt="Error creating public subnet in OCI Security Zone" />
 
 
 Perfect! OK, return an error message, but it's the behavior we expect. The Security Zone prevents the creation of a public subnet, as it violates the security policies defined in the Security Recipe.
 
 The same action, but using the web portal return ths message:
 
-<img src="/assets/images/postsImages/OCI_1.png" alt="Error creating public subnet in OCI Security Zone using web portal" />
+<img src="/assets/images/postsImages/OCI_1.webp" alt="Error creating public subnet in OCI Security Zone using web portal" />
 
 Resuming, Security Zones in OCI are a powerful feature that helps enforce security best practices across your cloud environment. By defining Security Recipes, you can ensure that resources created within a Security Zone comply with your organization's security policies.
 

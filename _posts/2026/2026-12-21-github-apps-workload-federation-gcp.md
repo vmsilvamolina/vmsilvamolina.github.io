@@ -120,11 +120,11 @@ The App itself is ordinary: private ("Only on this account"), webhook off, and t
 
 Policies live under the App's settings: **Credentials → Workload federation → New policy**. The form has two steps. The first is just a name and the issuer, which is filled in for GitHub Actions:
 
-<img src="/assets/images/postsImages/GH_Federation_01.png" class="alignnone" alt="New workload federation policy, step 1: policy name iam-drift and issuer type GitHub Actions with the default issuer URL">
+<img src="/assets/images/postsImages/GH_Federation_01.webp" class="alignnone" alt="New workload federation policy, step 1: policy name iam-drift and issuer type GitHub Actions with the default issuer URL">
 
 The second is where the trust is defined:
 
-<img src="/assets/images/postsImages/GH_Federation_02.png" class="alignnone" alt="New workload federation policy, step 2: repository fed-lab-platform, workflow file .github/workflows/iam-drift.yml, branch main, two selected trigger events, read-only audience and an empty additional claims section">
+<img src="/assets/images/postsImages/GH_Federation_02.webp" class="alignnone" alt="New workload federation policy, step 2: repository fed-lab-platform, workflow file .github/workflows/iam-drift.yml, branch main, two selected trigger events, read-only audience and an empty additional claims section">
 
 A few things the docs leave vague that the form answers. The workflow file is the **full path**, `.github/workflows/iam-drift.yml`, not the file name. The branch comes from a picker, so you never type `refs/heads/`. The audience is shown but can't be changed. And **Additional claims** has both a list of standard claims and a free-form custom claim, which is where `environment` or `actor` would go.
 
@@ -136,7 +136,7 @@ I created three policies against the same repository and branch:
 | `probes` | `.github/workflows/probes.yml` | `workflow_dispatch` |
 | `chatops` | `.github/workflows/chatops.yml` | All events (deliberately loose) |
 
-<img src="/assets/images/postsImages/GH_Federation_03.png" class="alignnone" alt="Credentials page of the GitHub App with the Workload federation tab marked Preview and three policies: iam-drift, probes and chatops">
+<img src="/assets/images/postsImages/GH_Federation_03.webp" class="alignnone" alt="Credentials page of the GitHub App with the Workload federation tab marked Preview and three policies: iam-drift, probes and chatops">
 
 My first attempt at creating a policy failed, and I didn't capture the error. At that point the App was installed only on the baseline repository. After I added the platform repository to the installation, all three policies saved. The repository picker says it "only shows repositories you have access to", which is about my access rather than the App's, so I can't tell you whether that installation change was required. If your policy won't save, it's the first thing I'd try.
 
@@ -205,7 +205,7 @@ run 50881292707: DRIFT|reported|https://github.com/CloudPatrol/fed-lab-iam-basel
 secrets in CloudPatrol/fed-lab-platform: 0
 {% endhighlight %}
 
-<img src="/assets/images/postsImages/GH_Federation_04.png" class="alignnone" alt="Pull request IAM drift in fed-lab-05dff3 opened by fed-lab-drift-bot[bot], with a diff adding roles/viewer for the drift-demo service account">
+<img src="/assets/images/postsImages/GH_Federation_04.webp" class="alignnone" alt="Pull request IAM drift in fed-lab-05dff3 opened by fed-lab-drift-bot[bot], with a diff adding roles/viewer for the drift-demo service account">
 
 The commit shows `verified: true`. Commits created through the REST API by an App are signed by GitHub, so if the baseline repository requires signed commits, the bot passes without managing a signing key either.
 
@@ -239,7 +239,7 @@ An issue comment produced an installation token with every write permission the 
 
 Then I edited the policy to **Selected events** with only `workflow_dispatch`:
 
-<img src="/assets/images/postsImages/GH_Federation_05.png" class="alignnone" alt="Editing the chatops policy: the trigger events picker lists repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch and workflow_run, with only workflow_dispatch selected">
+<img src="/assets/images/postsImages/GH_Federation_05.webp" class="alignnone" alt="Editing the chatops policy: the trigger events picker lists repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch and workflow_run, with only workflow_dispatch selected">
 
 Same comment, same workflow, same branch:
 
@@ -304,7 +304,7 @@ After the federated flow worked, I deleted my local copy of the `.pem` and ran t
 
 GitHub won't let you get rid of the last key entirely:
 
-<img src="/assets/images/postsImages/GH_Federation_06.png" class="alignnone" alt="Key pairs tab of the GitHub App: the only private key cannot be deleted, tooltip says You cannot delete the only private key. Generate a new key first.">
+<img src="/assets/images/postsImages/GH_Federation_06.webp" class="alignnone" alt="Key pairs tab of the GitHub App: the only private key cannot be deleted, tooltip says You cannot delete the only private key. Generate a new key first.">
 
 That's reasonable, since endpoints outside the five supported ones still need a JWT. In practice the private key is downloaded once when you generate it, so the honest version of "delete the key" is: make sure no copy exists anywhere. Delete the Actions secret, the file in Downloads, the one in the password manager someone "just in case" saved. If you have an old key that was ever stored in a secret, generate a new one, delete the old one in the App, and throw the new file away. The App keeps a key pair you can't use. I'd rather have that than a key in a secret store.
 
