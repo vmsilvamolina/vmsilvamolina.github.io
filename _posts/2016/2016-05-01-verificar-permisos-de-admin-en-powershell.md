@@ -11,6 +11,8 @@ dsq_thread_id:
   - "4847230596"
 categories:
   - PowerShell
+tags:
+  - powershell
 ---
 Algunas tareas necesitan ciertos privilegios de administrador para poder ejecutarse, por lo que conocer si nuestra sesión dispone, o no, de esta capacidad es una información relevante a la hora de trabajar desde PowerShell. Hoy vamos a ver como verificar permisos de admin en PowerShell para poder tener mayor control de nuestros scripts y, de paso, seguir aprendiendo.
 

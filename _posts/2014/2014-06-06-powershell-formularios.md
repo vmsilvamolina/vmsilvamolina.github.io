@@ -10,10 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Windows Forms
-  - WinForms
-  - Forms
+  - powershell
+  - windows-server
 ---
 A la hora de crear nuestros scripts, por necesidad o por tratar de agregar una capa de interacción con el usuario, podemos crear formularios de Windows, por medio de .Net Framework, permitiendo agregar una **GUI** (Graphical User Interface) a nuestros scripts.
 

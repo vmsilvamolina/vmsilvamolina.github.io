@@ -9,9 +9,8 @@ categories:
   - Oracle
   - Security
 tags:
-  - Oracle Cloud
-  - Security Zones
-  - Security
+  - oci
+  - policy-as-code
 ---
 
 In today's cloud-first world, security isn't just about monitoring threats—it's about preventing them from happening in the first place. Oracle Cloud Infrastructure (OCI) Security Zones provide exactly this capability: proactive, policy-driven security enforcement that prevents misconfigurations before they can become vulnerabilities.

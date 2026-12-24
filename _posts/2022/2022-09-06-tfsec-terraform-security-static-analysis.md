@@ -9,12 +9,11 @@ categories:
   - DevSecOps
   - Terraform
 tags:
-  - tfsec
-  - Terraform
-  - DevSecOps
-  - Security
-  - GitHub Actions
-  - IaC
+  - supply-chain
+  - terraform
+  - devsecops
+  - ci-cd
+  - iac
 ---
 
 Terraform lets you deploy infrastructure fast. That speed works in both directions — a misconfigured storage account with public blob access enabled deploys just as fast as a secure one. The difference is that the misconfigured one usually makes it through review because the Terraform looks correct at a glance. The attribute is missing, not wrong, and missing attributes tend not to catch the eye during a code review.

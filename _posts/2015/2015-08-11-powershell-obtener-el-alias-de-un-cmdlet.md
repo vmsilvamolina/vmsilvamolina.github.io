@@ -11,10 +11,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - gal
-  - Get-Alias
-  - PowerShell
+  - powershell
 ---
 En alguna oportunidad nos vamos a encontrar algún ejemplo de código el cuál se encuentra utilizando un alias. El **alias** es una forma abreviada del nombre del cmdlet. Un ejemplo es **_gcm_**, que es el alias de **_Get-Command_**.
 

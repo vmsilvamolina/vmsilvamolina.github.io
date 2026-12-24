@@ -11,10 +11,8 @@ categories:
   - PowerShell
   - Windows
 tags:
-  - Acceso
-  - Menú inicio secundario
-  - PowerShell
-  - Windows
+  - powershell
+  - windows-server
 ---
 En caso de que usen demasiado PowerShell,o que les guste tanto como a mi, podemos establecer este cambio en el menú secundario del inicio.
 

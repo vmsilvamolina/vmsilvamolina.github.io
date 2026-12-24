@@ -9,11 +9,9 @@ categories:
   - OCI
   - DevOps
 tags:
-  - cert-manager
-  - OKE
-  - OCI DNS
-  - dns-01
-  - Kubernetes
+  - tls
+  - kubernetes
+  - oci
 ---
 
 If you're running workloads on Oracle Kubernetes Engine and need a wildcard certificate — `*.example.com` — the standard HTTP-01 challenge is a dead end. Let's Encrypt can't validate a wildcard by hitting an HTTP endpoint. And if your OKE cluster is private, HTTP-01 doesn't even get off the ground: there's no publicly reachable ingress for Let's Encrypt to call back to.

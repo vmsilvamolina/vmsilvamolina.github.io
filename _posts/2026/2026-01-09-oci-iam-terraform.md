@@ -9,13 +9,10 @@ categories:
   - OCI
   - Terraform
 tags:
-  - oci iam terraform
-  - oci dynamic groups
-  - oci compartments
-  - oci instance principals
-  - oracle cloud iam policy
-  - terraform oci provider
-  - oci identity policy
+  - iam
+  - workload-identity
+  - terraform
+  - oci
 ---
 
 You spin up a fresh OCI tenancy, launch a compute instance, write a small script that calls the OCI API — maybe to pull a secret from [OCI Vault](/oci-vault-secrets-management-terraform/) or list objects in Object Storage — and you get back a 401. You check the instance. The OCI CLI is installed and the region is right. You try running the same call with your personal API key and it works fine. The instance just returns `Authorization failed or requested resource not found`.

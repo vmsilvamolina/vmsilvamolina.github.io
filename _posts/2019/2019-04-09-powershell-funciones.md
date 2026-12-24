@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Function
-  - Funciones
+  - powershell
 ---
 En PowerShell podemos hacer uso de las llamadas funciones. _Definición:_ Una función es un bloque de código con un nombre definido, que permite "llamar" por este nombre a ese bloque de código, una o varias veces en nuestro script, para evitar la repetición de un conjunto de instrucciones continuamente.
 

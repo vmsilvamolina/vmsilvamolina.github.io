@@ -12,13 +12,10 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Containers
-  - Get-Container
-  - Hyper-V Containers
-  - PowerShell
-  - Set-Container
-  - Windows Server 2016
-  - Windows Server Containers
+  - docker
+  - powershell
+  - windows-server
+  - hyper-v
 ---
 Sabemos que existen 2 tipos de _containers_ (gracias a mi post anterior: [Windows Server Containers](http://blog.victorsilva.com.uy/windows-server-containers/)). Hoy me toca hablar de los _Hyper-V Containers_, haciendo especial énfasis en como crear Hyper-V Containers, utilizando siempre PowerShell como principal herramienta de gestión.
 

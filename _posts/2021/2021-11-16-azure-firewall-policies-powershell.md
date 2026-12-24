@@ -9,11 +9,9 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Azure Firewall
-  - Security
-  - PowerShell
-  - Networking
+  - azure
+  - network-security
+  - powershell
 ---
 
 When you stand up Azure Firewall for the first time, the portal makes it very easy to start clicking rules into place. A DNAT rule here, a network rule collection there, and you're up and running in twenty minutes. That works fine for a proof of concept, but it falls apart the moment you need to replicate the same configuration across a dev, staging, and production firewall, roll back a change that broke something at 2 AM, or onboard a second team that needs to add their own application rules without touching yours.

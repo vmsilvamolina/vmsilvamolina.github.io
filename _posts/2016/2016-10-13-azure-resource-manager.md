@@ -13,11 +13,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - ARM
-  - Azure
-  - Azure Resource Explorer
-  - Azure Resource Manager
-  - PowerShell
+  - iac
+  - azure
+  - powershell
 ---
 **Azure Resource Manager** o **ARM** es un paradigma en el que se estructura la administración de Microsoft Azure, por lo que todos los componentes se transforman a recursos; sea una Máquina Virtual, el adaptador de red, la IP pública, sitios web o bases de datos. A su vez, existe una agrupación para estos recursos llamada Resource Group, que permite embolsarlos dentro de una unidad administrativa.
 

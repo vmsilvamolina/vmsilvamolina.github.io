@@ -9,9 +9,7 @@ excerpt: "Actualmente creo que nadie que trabaja en áreas de tecnologías de la
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Git
-  - Posh-Git
+  - powershell
 ---
 
 Actualmente creo que nadie que trabaja en áreas de tecnologías de la información desconoce lo que es Git. O al menos, creo que nadie debería continuar por la vida sin tener ni la más mínima idea de lo beneficioso que es el mundo del control de versiones. Git es un sistema de control de versiones (Version Control System o VCS en inglés) distribuidas y *open source*. Por más información, adjunto el enlace a la web oficial [aquí](https://git-scm.com/).

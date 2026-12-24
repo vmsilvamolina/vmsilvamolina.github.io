@@ -11,13 +11,10 @@ categories:
   - Azure
   - DevOps
 tags:
-  - PowerShell
-  - Azure
-  - ARM
-  - ARM templates
-  - GUID
-  - DevOps
-  - Automatización
+  - powershell
+  - azure
+  - iac
+  - automation
 ---
 
 Los que hemos trabajado en Azure con *ARM templates* sabemos que puede tornarse difícil gestionar los diferentes recursos de un template y más aún, se vuelve un poco engorroso el tema del manejo de los GUID (Globally Unique Identifier). Estos amigos generan muchos dolores de cabeza a la hora de intentar orquestar los identificadores y que éstos sean únicos.

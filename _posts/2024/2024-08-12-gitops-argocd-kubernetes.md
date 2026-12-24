@@ -8,11 +8,10 @@ excerpt: "Manually applying kubectl manifests to a cluster is a change managemen
 categories:
   - IaC & GitOps
 tags:
-  - argocd
   - gitops
   - kubernetes
   - cncf
-  - continuous-delivery
+  - ci-cd
 ---
 
 You have Kubernetes manifests in a Git repository. Deploying them looks like this: someone runs `kubectl apply -f ./manifests`, watches for errors, and hopes the cluster reflects what is in Git. Then a colleague makes a hotfix directly against the cluster with `kubectl edit`. Then someone else applies an older version of the manifests from their local machine. Three days later, nobody agrees on what is actually running, and the Git history is only one version of the truth.

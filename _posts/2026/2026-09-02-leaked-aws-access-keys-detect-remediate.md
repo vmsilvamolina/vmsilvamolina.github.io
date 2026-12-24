@@ -9,13 +9,11 @@ categories:
   - AWS
   - Security
 tags:
-  - AWS
-  - IAM
-  - Secret Scanning
-  - Incident Response
-  - Credential Hygiene
-  - GuardDuty
-  - OIDC
+  - aws
+  - iam
+  - secrets-management
+  - incident-response
+  - detection
 ---
 
 On 21 August 2026, BleepingComputer and Infosecurity Magazine picked up research from Truffle Security that should make anyone running an AWS account uncomfortable. Truffle scanned public artifacts and pulled out **64,024 unique AWS key pairs** across **431,875 public findings**. They then re-verified a sample of 10,616 complete pairs against AWS on 10 August 2026, and **roughly 88% of them (9,308 keys) still authenticated**. These are not honeypots or expired test credentials. They are leaked AWS access keys and exposed IAM credentials that still open a live door into someone's account, years after they were first pushed somewhere public.

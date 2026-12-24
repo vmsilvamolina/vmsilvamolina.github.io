@@ -9,12 +9,10 @@ categories:
   - Security
   - DevOps
 tags:
-  - Falco
-  - Kubernetes
-  - CNCF
-  - Runtime Security
-  - eBPF
-  - DevSecOps
+  - runtime-security
+  - kubernetes
+  - cncf
+  - devsecops
 ---
 
 You've hardened your cluster with network policies, scanned your images for CVEs, and locked down RBAC. Then a compromised container drops a reverse shell at 2 AM and none of those controls fire a single alert. That's the gap runtime security fills, and that's exactly what Falco is built for.

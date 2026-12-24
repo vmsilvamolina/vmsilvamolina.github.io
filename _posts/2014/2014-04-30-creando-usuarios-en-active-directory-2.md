@@ -11,10 +11,7 @@ dsq_thread_id:
 categories:
   - Active Directory
 tags:
-  - Active Directory
-  - AD
-  - Crear usuarios
-  - Batch
+  - active-directory
 ---
 A menudo en los dominios los usuarios comparten muchas propiedades similares. Por ejemplo: los representantes del sector ventas pueden pertenecer a los mismos grupos de seguridad, iniciar sesión en el mismo rango de horas y tener carpetas de inicio y perfiles (como también carpetas compartidas) en el mismo servidor. Cuando se crea un nuevo usuario, simplemente se puede copiar de uno ya existente, en lugar de crear una cuenta en blanco y rellenar cada propiedad.
 

@@ -9,9 +9,7 @@ excerpt: 'PowerShell tiene muchas, pero muchas cosas buenas (hasta diría que ex
 categories: 
   - PowerShell
 tags: 
-  - PowerShell
-  - PowerShell 7
-  - Splatting
+  - powershell
 ---
 
 PowerShell tiene muchas, pero muchas cosas buenas (hasta diría que excelentes, pero quiero mantener mi subjetividad lo más alejada posible). Cosas que simplifican el día a día, el uso y hasta el formato de las expresiones y estructuras. Y es por esto último que quiero hablar del "Splatting", o cómo hacer que los valores de los parámetros de una función se vean lindos y ordenados.

@@ -11,10 +11,8 @@ categories:
   - Hyper-V
   - PowerShell
 tags:
-  - Hyper-V
-  - PowerShell
-  - VHDX
-  - VHD
+  - hyper-v
+  - powershell
 ---
 En Windows 8 y Windows Server 2012 se introdujo un nuevo formato de disco duro virtual denominado **.VHDX** y hoy vamos a ver como convertir hacia este nuevo formato.
 

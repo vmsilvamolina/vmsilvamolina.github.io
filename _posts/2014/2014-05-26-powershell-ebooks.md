@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - eBooks
-  - Libros gratis
-  - PowerShell
+  - powershell
 format: aside
 ---
 En este post quiero compartir una publicación de **Martin Schvartzman**, que en esta pportunidad nos publica una serie de links para poder acceder a varios libros de PowerShell.

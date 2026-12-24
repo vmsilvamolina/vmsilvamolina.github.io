@@ -9,16 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - oci-bastion
+  - network-security
   - terraform
-  - oracle-cloud
-  - security
-  - ssh
+  - oci
+  - linux
   - iac
-  - cloud-security
-  - oci-bastion-plugin
-  - oci-port-forwarding
-  - oracle-cloud-infrastructure
 ---
 
 You've just deployed a private compute instance — no public IP, sits in a private subnet, exactly as it should be. Now you need to SSH in to run a diagnostic or deploy a hotfix. The standard answers are a VPN, a self-managed jump host, or a bastion VM you're responsible for hardening, patching, and keeping alive. Every one of them is either slow to set up or a permanent operational burden. This post covers the OCI Bastion Service with Terraform as the managed alternative to all of them.

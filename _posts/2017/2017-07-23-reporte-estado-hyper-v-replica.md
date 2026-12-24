@@ -13,11 +13,8 @@ categories:
   - Hyper-V
   - PowerShell
 tags:
-  - Get-VM
-  - Get-VMReplication
-  - Hyper-V Replica
-  - PowerShell
-  - Replica
+  - hyper-v
+  - powershell
 ---
 
 En el blog anteriormente ya he hablado algo sobre Hyper-V Replica, aunque apuntando más a entender cómo funciona y que se debe tener en cuenta a la hora de implementar esta solución. El enlace a la publicación anterior sobre Hyper-V Replica es el siguiente:

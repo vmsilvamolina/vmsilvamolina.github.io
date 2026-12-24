@@ -9,15 +9,8 @@ categories:
   - PowerShell
   - DevOps
 tags:
-  - PowerShell
-  - Git
-  - GitHub
-  - Proxy
-  - git config
-  - DevOps
-  - Automatización
-  - posh-git
-  - English
+  - powershell
+  - automation
 ---
 
 Last week I worked behind a corporate proxy. This really was a headache because everyone knows that you have an implicit restriction when you try to surf the web. But ... I didn´t know the problems I could have with GitHub, trying to sync my repos.

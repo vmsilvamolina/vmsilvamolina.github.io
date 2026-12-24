@@ -8,9 +8,8 @@ excerpt: "If you already live in Kubernetes, why switch tools to provision cloud
 categories:
   - IaC & GitOps
 tags:
-  - crossplane
+  - iac
   - kubernetes
-  - infrastructure-as-code
   - cncf
   - azure
   - gitops

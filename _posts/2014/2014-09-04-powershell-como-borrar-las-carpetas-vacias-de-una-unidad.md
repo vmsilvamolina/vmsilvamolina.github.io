@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Borrar carpetas vacias
-  - Cmdlets
-  - PowerShell
+  - powershell
 ---
 Este es un pequeño bloque de código que alguna vez vi por la web:
 

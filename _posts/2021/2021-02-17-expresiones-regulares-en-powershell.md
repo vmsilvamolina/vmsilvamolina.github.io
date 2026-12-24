@@ -11,6 +11,8 @@ dsq_thread_id:
   - "5353506418"
 categories:
   - PowerShell
+tags:
+  - powershell
 ---
 Para los que piensan en que situación vamos a depender de usar o no expresiones regulares en PowerShell, los invito a seguir leyendo el post ya que vamos a ver varios prácticos que se resuelven utilizando expresiones regulares. Por más que parezca un tema complejo vamos a ver que a medida que empezamos a utilizarlas el camino es más sencillo.
 

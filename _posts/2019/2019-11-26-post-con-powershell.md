@@ -9,10 +9,7 @@ excerpt: "Luego de hacer el cambio de plataforma en mi blog, sigo cautivado por 
 categories:
   - PowerShell
 tags:
-  - Jekyll post
-  - Jekyll
-  - PowerShell
-  - PowerShell function
+  - powershell
 ---
 
 Luego de hacer el cambio de plataforma en mi blog (si no lo sabían hablé de esto [acá](https://blog.victorsilva.com.uy/cambio-de-look/) ), sigo cautivado por los encantos de la simplicidad y la personalización. No voy a decir que con Wordpress no podía hacer cosas... pero acá, en Jekyll, es mucho más simple.

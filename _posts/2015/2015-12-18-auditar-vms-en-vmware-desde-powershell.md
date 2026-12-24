@@ -10,10 +10,9 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Audit
-  - Auditoría
-  - PowerShell
-  - VMware
+  - logging-monitoring
+  - powershell
+  - vmware
 ---
 No todo en el mundo es Microsoft, y hoy por hoy debemos manejar herramientas que también lideran el mercado, en este caso, el de la Virtualización. Hoy quiero compartir como auditar VMs en VMware desde PowerShell.
 

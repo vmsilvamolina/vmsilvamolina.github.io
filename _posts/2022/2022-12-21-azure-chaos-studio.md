@@ -10,9 +10,8 @@ categories:
   - Chaos Engineering
   - Azure Chaos Studio
 tags:
-  - Azure
-  - Chaos Engineering
-  - Azure Chaos Studio
+  - azure
+  - chaos-engineering
 ---
 
 <div>

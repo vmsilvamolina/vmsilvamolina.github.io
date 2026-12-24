@@ -11,8 +11,9 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - FSMO Roles
-  - PowerShell
+  - active-directory
+  - powershell
+  - windows-server
 ---
 Los experimentados en Active Directory, recordarán que para obtener los controladores de dominio que tienen en su haber los roles FSMO deberíamos ejecutar lo siguiente:
 

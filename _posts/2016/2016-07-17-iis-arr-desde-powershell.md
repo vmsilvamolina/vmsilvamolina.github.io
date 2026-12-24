@@ -13,14 +13,9 @@ categories:
   - PowerShell
   - Skype for Business Server
 tags:
-  - Application Request Routing
-  - ARR
-  - IIS
-  - IIS ARR
-  - PowerShell
-  - Reverse Proxy
-  - SfB
-  - Skype for Business
+  - windows-server
+  - powershell
+  - office-365
 ---
 Los que trabajamos con **Skype for Business/Lync** tenemos un rol que, si bien pertenece a la solución, no viene dentro del paquete de implementación: el _Reverse Proxy_. Existen varias soluciones para poder llevar a cabo este rol aunque la más extendida es utilizar un servidor web (IIS). Para ello se debe agregar el módulo de Application Request Routing (ARR) y luego configurar nuestros requerimientos. En este post pretendo compartir cómo implementar un **_reverse proxy_** para utilizar en nuestros proyectos de comunicaciones unificadas utilizando IIS ARR desde PowerShell.
 

@@ -10,11 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - BackUp
-  - Cmdlet
-  - Get-WindowsFeature
-  - PowerShell
-  - Windows Backup
+  - powershell
+  - windows-server
 ---
 Dentro de las características que trae Windows Server 2012 R2 (también presente en versiones anteriores), y una de las más importantes creo yo, es el tema de los respaldos o Backups. Si bien la mayoría de las empresas deben contar con una solución para obtener copias de seguridad, no todo el mundo sabe que se puede utilizar el mismo Windows Server para este fin y sin costo alguno. Por ello hoy vamos a ver como trabajar con esta _feature_ y como no, desde nuestro querido PowerShell.
 

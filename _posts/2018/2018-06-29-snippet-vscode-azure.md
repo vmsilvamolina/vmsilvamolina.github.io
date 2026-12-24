@@ -10,13 +10,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - PowerShell
-  - Infrastructure as Code
-  - Azure Cloud Shell
-  - Scripting
-  - Visual Studio Code
-  - Snippets
+  - azure
+  - powershell
+  - iac
 ---
 
 Hace un tiempo que vengo utilizando **Visual Studio Code** y la verdad es, que cada día que pasa, le voy tomando más cariño. Es ágil, tiene una interfaz muy cuidada, está repleto de extensiones (a nivel de lenguajes o tecnologías) y es super customizable. En referencia a esto último es que he decidido armar esta entrada en el blog.

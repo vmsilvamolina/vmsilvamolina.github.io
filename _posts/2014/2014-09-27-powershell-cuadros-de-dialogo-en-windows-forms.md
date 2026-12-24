@@ -10,10 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - Cuadro de dialogo
-  - PowerShell
-  - Windows Forms
+  - powershell
+  - windows-server
 ---
 Para los que les gusta crear una interfaz visual a nuestros scripts (Windows Forms), les voy a compartir una pequeña función que permite crear esos mensajes de advertencia, o de error, o simplemente de información para que nuestros programas queden mas lindos y tengan otros aportes visuales a la hora de interactuar con el usuario que los ejecuta.
 

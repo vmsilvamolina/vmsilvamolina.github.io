@@ -13,9 +13,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure Automation
-  - PowerShell
-  - Runbooks
+  - automation
+  - powershell
+  - azure
 ---
 ## ¿Qué es Azure Automation?
 

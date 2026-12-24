@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - rename
-  - Rename-Computer
-  - renombrar computadora
-  - renombrar servidor
+  - powershell
 ---
 Una tarea sencilla, pero que no todos saben como se hace. Cada día estoy más seguro que podemos hacer casi todo tipo de tareas desde PowerShell, desde las mas complejas a las mas simples. Y renombrar una computadora o servidor es una de ellas.
 

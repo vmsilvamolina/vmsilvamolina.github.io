@@ -11,15 +11,9 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Dism
-  - Instalacion de SO
-  - Mount-DiskImage
-  - New-Partition
-  - New-VHD
-  - PowerShell
-  - VHDX
-  - VM
-  - Windows Server
+  - windows-server
+  - powershell
+  - hyper-v
 ---
 En PowerShell, cada ve que pensamos en automatizar cosas, se nos van ocurriendo otras cosas más complejas o interesantes.
 

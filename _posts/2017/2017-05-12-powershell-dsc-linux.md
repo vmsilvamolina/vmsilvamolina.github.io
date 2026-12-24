@@ -12,12 +12,9 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Automatización
-  - Desire State Configuration
-  - Linux
-  - PowerShell DSC
-  - PowerShell DSC en Linux
-  - Scripting
+  - automation
+  - linux
+  - powershell
 ---
 PowerShell DSC en Linux es algo que todos los administradores que usamos PowerShell y que trabajamos sobre ambientes heterogéneos aparece como una luz en la oscuridad. Las posibilidades que aparecen a la hora de generar plantillas de configuración para Linux, permiten seguir optimizando recursos a la hora de realizar las tareas del día a día.
 

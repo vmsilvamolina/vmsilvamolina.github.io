@@ -13,10 +13,7 @@ medium_post:
 categories:
   - PowerShell
 tags:
-  - Consola
-  - Custom
-  - Customizar
-  - PowerShell
+  - powershell
 ---
 PowerShell ofrece muchas maneras de hacernos felices y una de ellas es la customización de la consola 🙂
 

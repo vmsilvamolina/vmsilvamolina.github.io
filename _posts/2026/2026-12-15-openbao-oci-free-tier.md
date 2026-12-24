@@ -10,14 +10,11 @@ categories:
   - Security
   - Terraform
 tags:
-  - openbao
-  - oci-vault
-  - oci-kms
-  - auto-unseal
-  - oci-certificates
-  - always-free
-  - instance-principal
   - secrets-management
+  - tls
+  - workload-identity
+  - oci
+  - terraform
 ---
 
 I wanted to see OpenBao on OCI fail the way it's supposed to. The node auto-unseals with an OCI KMS key, so if I removed the `use keys` statement from the VM's policy and restarted the service, I expected OpenBao to come back sealed and wait for me. It didn't. OpenBao 2.7 refused to start at all, systemd retried three times in fifteen seconds, printed `Start request repeated too quickly`, and stopped trying. When I restored the policy a couple of minutes later nothing happened, because nothing was running anymore.

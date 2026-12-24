@@ -13,12 +13,9 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - AADSTS50008
-  - Office 365
-  - Portal STS
-  - PowerShell
-  - SAML token is invalid
-  - STS
+  - active-directory
+  - office-365
+  - powershell
 format: aside
 ---
 Si están leyendo esto seguramente es porque en Office 365 dentro de una implementación de federación de Active Directory, al intentar acceder al portal STS, les apareció el siguiente error al momento de validar las credenciales:

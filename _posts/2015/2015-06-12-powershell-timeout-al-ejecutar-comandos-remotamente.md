@@ -10,10 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Registro Remoto
-  - Servicio
-  - Timeout
+  - powershell
+  - windows-server
 ---
 Trabajando con scripts que se ejecutan en servidores remotos, en una oportunidad encontré que al intentar ejecutar un comando, generaba un error de timeout al ejecutar comandos remotamente.
 

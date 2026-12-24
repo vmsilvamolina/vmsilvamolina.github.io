@@ -9,9 +9,8 @@ categories:
   - Oracle
   - Security
 tags:
-  - Oracle Cloud
-  - Security Zones
-  - Security
+  - oci
+  - policy-as-code
 ---
 
 [Part 1 of this series](https://blog.victorsilva.com.uy/oci-security-zones/) covered the conceptual foundation of OCI Security Zones: what they are, how they enforce policy by denying API calls outright, and what the Maximum Security Recipe actually blocks. Read that first if you haven't.

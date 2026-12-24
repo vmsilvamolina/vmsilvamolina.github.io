@@ -13,9 +13,8 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - JSON
-  - Microsoft Teams
-  - PowerShell
+  - office-365
+  - powershell
 ---
 Por qué quisiéramos nosotros publicar en Microsoft Teams desde PowerShell? Existen muchas respuestas a esa pregunta, pero la que primero se me viene a la mente es que la idea que impulsa el desarrollo de Microsoft Teams es la colaboración dinámica entre integrantes de un equipo (o varios) por lo que es necesario contar con información de sucesos o situaciones en tiempo real, en tiempos en donde el mail se encuentra un poco desfasado al dinamismo actual.
 

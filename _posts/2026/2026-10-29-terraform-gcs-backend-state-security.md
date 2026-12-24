@@ -10,12 +10,11 @@ categories:
   - Security
   - Terraform
 tags:
-  - terraform-gcs-backend
-  - terraform-state
-  - google-cloud-storage
-  - gcp-iam-conditions
-  - cloud-kms
-  - cloud-audit-logs
+  - terraform
+  - gcp
+  - iam
+  - secrets-management
+  - logging-monitoring
 ---
 
 The Terraform GCS backend documentation has one line about permissions: the credentials need Storage Object Admin (`roles/storage.objectAdmin`) on the state bucket. A security reviewer will push back on that, and they'll be right. Object Admin includes `setRetention`, `overrideUnlockedRetention`, `restore`, `move` and object-level IAM, and Terraform calls none of them. So the reviewer suggests the obvious cut: Object Creator to write, Object Viewer to read. You bind both to the pipeline's service account, run `terraform init` against an empty prefix, and the backend answers with something like this:

@@ -12,10 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - choco
-  - Chocolatey
-  - Gestor de paquetes
-  - PowerShell
+  - automation
+  - powershell
 ---
 ## Chocolatey?
 

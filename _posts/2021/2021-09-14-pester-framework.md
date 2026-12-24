@@ -12,11 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - BDD
-  - Pester
-  - PowerShell
-  - Test
-  - Unitt Testing
+  - testing
+  - powershell
 ---
 Hace bastante tiempo que estoy por escribir sobre Pester. Si bien es un tema que ya conocía, todavía no había puesto en marcha su uso para mis scripts. Es por eso que decidí ponerme al día con este tema. Aquí les comparto una pequeña guía sobre los fundamentos de Pester y que podemos llegar a hacer con este framework.
 

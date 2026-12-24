@@ -9,10 +9,9 @@ categories:
   - Azure
   - PowerShell
 tags: 
-  - Azure Functions
-  - PowerShell
-  - Module
-  - Gallery
+  - serverless
+  - powershell
+  - azure
 ---
 
 I'll take a look at some of the cmdlets that are included in this initial release of the new Azure Functions module for PowerShell. The detailed tasks on this post using the module include: deploy a new function app, modify some of the settings using the Update cmdlets, and then clean-up-the-house by deleting the resources at the end.

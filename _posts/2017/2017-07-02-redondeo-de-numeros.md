@@ -12,12 +12,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - .Net
-  - '[Math]'
-  - Aritmética
-  - Matemática
-  - PowerShell
-  - Round
+  - powershell
 ---
 
 Según [Wikipedia](https://es.wikipedia.org/wiki/Aritmetica):

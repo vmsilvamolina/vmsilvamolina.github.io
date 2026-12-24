@@ -13,12 +13,8 @@ categories:
   - Azure
   - Docker
 tags:
-  - Azure
-  - Containers
-  - Docker
-  - docker images
-  - docker pull
-  - docker run
+  - azure
+  - docker
 ---
 ## Docker en Azure
 

@@ -13,9 +13,9 @@ categories:
   - DevOps
   - PowerShell
 tags:
-  - DevOps
-  - Linux
-  - PowerShell DSC
+  - linux
+  - automation
+  - powershell
 ---
 
 PowerShell DSC ya no es un producto nuevo, ya se ha consolidado como una gran herramienta de gestión de la configuración. Ahora también abarcando los sistemas Linux y cada vez con más fuerza. Por ello es que quiero hablar un poco más de este nicho, ya que es necesario estar a la altura a la hora de poder implementar DSC en Linux y no fracasar en el intento.

@@ -13,10 +13,8 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - Chequear dominio
-  - Cmdlets
-  - Disponibilidad de dominio en Office 365
-  - PowerShell
+  - powershell
+  - office-365
 ---
 A veces para poder crear algo interesante basta con mezclar cosas que no consideramos de primera como una opción valida. A mi me paso algo así cuando se me ocurrió este script.
 

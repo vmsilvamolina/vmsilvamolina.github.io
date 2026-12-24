@@ -9,16 +9,9 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - VPC Service Controls
-  - Terraform
-  - Security
-  - data perimeter
-  - VPC-SC dry run
-  - google_access_context_manager_service_perimeter
-  - google_access_context_manager_access_level
-  - Access Context Manager
-  - terraform google provider
+  - gcp
+  - network-security
+  - terraform
 ---
 
 When someone asks about cloud security on GCP the conversation almost always starts with IAM. Roles, least privilege, workload identity, Org Policy constraints — all solid controls. But IAM has a blind spot that becomes painfully obvious when you think through a specific attack scenario: IAM controls *who can act*, not *where data can go*.

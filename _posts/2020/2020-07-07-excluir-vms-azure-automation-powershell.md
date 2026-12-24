@@ -10,11 +10,9 @@ categories:
   - Azure
   - PowerShell
 tags: 
-  - Azure Automation Account
-  - Runbook
-  - PowerShell
-  - Az
-  - Azure
+  - automation
+  - powershell
+  - azure
 
 ---
 

@@ -9,12 +9,9 @@ categories:
   - OCI
   - Security
 tags:
-  - OCI
-  - Oracle Cloud
-  - IAM
-  - Security
-  - Terraform
-  - OCI CLI
+  - oci
+  - iam
+  - terraform
 ---
 
 When you spend enough time working with Azure RBAC or AWS IAM, you build a mental model that feels pretty universal: principals (users, service accounts, roles) get permissions, those permissions apply to resources, and the scope of that relationship is controlled through some kind of hierarchical namespace — subscriptions and resource groups in Azure, accounts and regions in AWS. Moving to Oracle Cloud Infrastructure (OCI) for the first time, I expected to find something roughly equivalent. What I found instead was a model that looks similar on the surface but has a genuinely different organizing principle, and understanding that difference early saves a lot of confusion later.

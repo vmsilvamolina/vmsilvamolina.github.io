@@ -9,15 +9,10 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - Workload Identity Federation
-  - GitHub Actions
-  - Terraform
-  - keyless auth GCP
-  - WIF Terraform
-  - google_iam_workload_identity_pool
-  - OIDC
-  - Security
+  - gcp
+  - workload-identity
+  - ci-cd
+  - terraform
 ---
 
 When you first connect a GitHub Actions pipeline to Google Cloud, the path of least resistance is a service account key. You create the key, base64-encode it, paste it into a GitHub secret, and move on. It works on day one. But it also introduces a problem that grows quietly in the background: a static, long-lived credential that never expires, is stored in plaintext in GitHub's secret store, and often ends up in `.env` files, CI logs, and git history before anyone notices.

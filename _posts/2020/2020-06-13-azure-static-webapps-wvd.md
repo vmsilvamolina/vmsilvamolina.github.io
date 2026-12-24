@@ -9,8 +9,8 @@ excerpt: "Windows Virtual Desktop presenta un cliente web para poder acceder a l
 categories: 
   - Azure
 tags: 
-  - Azure Static Web Apps
-  - Windows Virtual Desktop
+  - serverless
+  - azure
 
 ---
 

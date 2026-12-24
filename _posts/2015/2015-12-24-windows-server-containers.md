@@ -12,14 +12,10 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Cmdlet
-  - Containers
-  - Host
-  - Hyper-V
-  - PowerShell
-  - Windows Server 2016
-  - Windows Server Containers
-  - Windows Server TP4
+  - powershell
+  - docker
+  - hyper-v
+  - windows-server
 ---
 ### Windows Server Containers?
 

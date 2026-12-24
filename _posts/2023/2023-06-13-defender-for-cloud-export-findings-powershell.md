@@ -9,11 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Microsoft Defender for Cloud
-  - PowerShell
-  - Security
-  - Automation
+  - azure
+  - detection
+  - powershell
+  - automation
 ---
 
 Microsoft Defender for Cloud's portal is genuinely good for interactive security investigation. You can drill into a specific recommendation, trace affected resources, browse the secure score breakdown, and filter alerts by severity — all without writing a single line of code. The problem starts the moment someone asks you to produce a weekly security report, feed findings into a ticketing system, or trigger remediation workflows automatically. The portal was not built for that. Clicking through blades and copying rows from a grid does not scale, and it does not integrate with anything.

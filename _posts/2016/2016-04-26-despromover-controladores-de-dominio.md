@@ -13,10 +13,8 @@ categories:
   - Active Directory
   - PowerShell
 tags:
-  - Active Directory
-  - Despromover Domain Controller
-  - PowerShell
-  - Uninstall-ADDSDomainController
+  - active-directory
+  - powershell
 format: aside
 ---
 Los que han trabajado con Active Directory, en alguna oportunidad se preguntaron como despromover controladores de dominio. En algunos casos puede ser una tarea muy sencilla&#8230; o puede volverse algo tedioso.

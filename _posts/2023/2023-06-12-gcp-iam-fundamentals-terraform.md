@@ -11,13 +11,8 @@ tags:
   - gcp
   - terraform
   - iam
-  - service-accounts
-  - workload-identity-federation
-  - google-project-iam-member
-  - google-project-iam-binding
-  - gcp-least-privilege
-  - gcp-security
-  - iac-security
+  - workload-identity
+  - iac
 ---
 
 If you have spent time in Azure, GCP IAM will feel both familiar and subtly different in ways that matter. Azure RBAC and GCP IAM share the same core philosophy — principals, roles, and scopes — but GCP's resource hierarchy introduces inheritance behavior that creates real risk if you do not understand it upfront. More importantly, the Terraform resources for GCP IAM come in three distinct flavors with very different semantics, and picking the wrong one can either lock you out of your project or leave your policy in a permanently drifting state.

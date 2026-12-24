@@ -13,14 +13,9 @@ categories:
   - Replica
   - Windows Server
 tags:
-  - Hyper-V
-  - PowerShell
-  - DRP
-  - HA
-  - Cmdlets
-  - Maquinas Virtuales
-  - Replica
-  - Windows Server 2012 R2
+  - hyper-v
+  - powershell
+  - windows-server
 ---
 Si hablamos de Hyper-V tenemos en claro que existen métodos para poder mejorar la disponibilidad de nuestras maquinas virtuales, como lo son **Live Migration** y **Quick Migration**, pero ninguno cumple con una rápida recuperación ante desastres.
 

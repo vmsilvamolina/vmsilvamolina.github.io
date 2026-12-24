@@ -12,9 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - MySQL
-  - PowerShell
-  - PowerShell Scripting
+  - data-security
+  - powershell
 ---
 
 Hace unos días me surgió la necesidad de trabajar con una base de datos con **_MySQL_**, en un servidor Ubuntu, generado desde el marketplace de Azure. Por ello es que estoy compartiendo este post, para dejar accesible estos "apuntes" de lo que sería lo necesario para poder acceder a una base de datos MySQL desde PowerShell.

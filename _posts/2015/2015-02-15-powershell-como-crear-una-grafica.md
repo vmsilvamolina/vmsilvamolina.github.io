@@ -10,12 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - .Net
-  - Chart
-  - Cmdlets
-  - Gráfica
-  - PowerShell
-  - Scripts
+  - powershell
 ---
 Básicamente voy a describir cómo podemos hacer para plasmar nuestros datos de una manera más bonita, así como también poder presentarlos de una manera más apropiada y ordenada.
 

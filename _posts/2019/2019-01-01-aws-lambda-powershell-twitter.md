@@ -10,14 +10,10 @@ categories:
   - AWS 
   - DevOps 
 tags: 
-  - PowerShell Core 
-  - AWS 
-  - Serverless 
-  - Lambda
-  - S3
-  - Scripting
-  - Automation
-  - English
+  - powershell
+  - aws
+  - serverless
+  - automation
 --- 
 
 A few months ago, I started learning about Amazon Web Services (AWS) because I had the necessity to expand my knowledge of cloud services offers. In addition to this, I follow Amazon´s technical blog and I read about the support for PowerShell Core 6 (I worked a lot with serverless, using Azure Functions) so for that, serverless has a place in my heart nowadays. Well, with the above, I´ll share how to work with AWS, in particular with the serverless solution called Lambda with PowerShell Core.

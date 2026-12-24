@@ -9,11 +9,10 @@ excerpt: "En los días que corren, el concepto de IaC (Insfrastructure as Code) 
 categories:
   - Azure
 tags:
-  - Ansible
-  - Azure
-  - PowerShell
-  - Infrastructure as Code
-  - Azure Cloud Shell
+  - automation
+  - azure
+  - powershell
+  - iac
 ---
 
 <div>

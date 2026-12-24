@@ -10,12 +10,9 @@ categories:
   - PowerShell
   - Azure
 tags:
-  - PowerShell
-  - Azure
-  - SMTP
-  - SMTP relay
-  - SendGrid
-  - Azure Functions
+  - powershell
+  - azure
+  - serverless
 ---
 
 Me encontré con la necesidad de utilizar algún servicio de envío SMTP en Azure. La idea es poder enviar correos informando sobre ciertas acciones o situaciones de deploy, para una solución en particular. Dentro de todo lo que ofrece Azure, existe un servicio de terceros (no es el único) para realizar el envío SMTP de forma gratuita. Éste servicio ofrece enviar sin costo adicional **hasta 25.000 correos por mes** con la suscripción *free*.

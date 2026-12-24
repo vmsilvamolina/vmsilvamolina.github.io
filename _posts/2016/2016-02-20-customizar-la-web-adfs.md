@@ -13,10 +13,7 @@ categories:
   - Active Directory
   - Active Directory Federation Services
 tags:
-  - ADFS
-  - Default Webpage
-  - Federation Services
-  - sts portal
+  - active-directory
 ---
 ## Se puede customizar la web de ADFS?
 

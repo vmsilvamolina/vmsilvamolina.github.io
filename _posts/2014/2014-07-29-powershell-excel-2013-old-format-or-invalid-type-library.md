@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Excel
-  - Get-Culture
-  - Old format or invalid type library
-  - PowerShell
-  - Set-Culture
+  - powershell
 ---
 Si al intentar trabajar con scripts en Excel desde PowerShell , nos aparece un mensaje de error de este estilo:
 

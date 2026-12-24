@@ -13,10 +13,8 @@ categories:
   - Azure
   - DevOps
 tags:
-  - Azure
-  - Chef
-  - Chef Client
-  - Chef Server
+  - azure
+  - automation
 ---
 En el post anterior (Chef y Azure) vimos como implementar un servidor de Chef en Azure, usando el marketplace de Azure para facilitar la instalación de Chef.
 

@@ -9,14 +9,9 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP Cloud Armor Terraform
-  - google_compute_security_policy
-  - Cloud Armor WAF rules
-  - GCP WAF security policy
-  - OWASP CRS Terraform
-  - evaluatePreconfiguredWaf
-  - rate_based_ban GCP
-  - GCP security policy Terraform
+  - network-security
+  - terraform
+  - gcp
 ---
 
 When you put a workload behind a Google Cloud external Application Load Balancer, you get global reach, automatic DDoS mitigation at the network layer, and a managed TLS termination point. What you do not get by default is any application-layer inspection. A SQL injection payload, an XSS probe, or a Log4Shell exploit string goes straight through to your backend service unless you explicitly configure something to stop it. That something is Cloud Armor.

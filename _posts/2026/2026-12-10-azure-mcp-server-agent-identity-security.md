@@ -9,13 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - azure-mcp-server
   - ai-agents
-  - prompt-injection
-  - managed-identity
-  - azure-rbac
-  - mcp-security
-  - prompt-shields
+  - workload-identity
+  - iam
+  - azure
 ---
 
 The permissions section of the Azure MCP Server README has a sentence that deserves bold type and doesn't get it: "MCP clients can invoke operations based on the user's Azure RBAC permissions". The *user's* permissions, meaning yours. If you have an AI ops agent connected to the Azure MCP Server from VS Code or Claude Code today, it most likely holds exactly your roles, across all your subscriptions, and you never decided that. This post is about AI agent security on Azure, starting with the most boring and most important question: which identity does the agent authenticate as?

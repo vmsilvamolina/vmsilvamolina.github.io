@@ -8,10 +8,7 @@ permalink: /invoke-webrequest/
 categories:
   - PowerShell
 tags:
-  - cURL
-  - HTTP 200
-  - Invoke-WebRequest
-  - PowerShell
+  - powershell
 ---
 
 Hace algunos días tuve que resolver un pequeño problema que estaba rondando y decidí compartir lo que sé sobre este cmdlet en particular llamado *Invoke-WebRequest*. Así que a modo de introducción voy a señalar que gracias a su uso es posible monitorear sitios web. Si bien este no es su cometido más destacable, con pocas líneas de código podemos realizar cosas muy interesantes, que nos facilitan la tarea tanto de la parte de administración de los servicios web, como también a la hora de implementar una solución o diagnosticar un estado o situación.

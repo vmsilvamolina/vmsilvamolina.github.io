@@ -11,6 +11,9 @@ dsq_thread_id:
   - "4885925779"
 categories:
   - PowerShell
+tags:
+  - powershell
+  - secrets-management
 ---
 PowerShell ofrece un mundo de opciones y maneras de realizar las cosas, nunca existe una única solución para una tarea en particular. Dentro de PowerShell se encuentra la posibilidad de acceder con credenciales diferentes a las que se están utilizando en la consola al momento de ejecutarla, por lo que es indispensable conocer como manipular estos datos que en algunos casos pueden llegar a ocasionar brechas de seguridad si no se encuentran en buenas manos. Por lo que manipular credenciales con PowerShell tiene que ser un tema que debemos conocer en detalle.
 

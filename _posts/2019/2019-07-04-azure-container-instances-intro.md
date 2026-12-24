@@ -11,10 +11,9 @@ categories:
   - DevOps 
   - PowerShell 
 tags: 
-  - Azure
-  - Azure Container Instances
-  - PowerShell
-  - Azure CLI
+  - azure
+  - docker
+  - powershell
 ---
 Azure Container Instances es una solución que nos permite ejecutar contenedores basados en imágenes, públicas o privadas, partiendo del la siguiente premisa: no es necesario provisionar ningún tipo de infraestructura antes de ejecutar el o los contenedores. Sumado a la falta de necesidad de administrar la plataforma, este servicio tiene un modelo de facturación por segundo, lo que significa que vamos a pagar únicamente el tiempo en que el contenedor se encuentre en ejecución. Si necesitamos ejecutar un container por 20 minutos y luego lo eliminamos, vamos a tener que pagar solamente por esos 20 minutos que el contenedor se ha estado ejecutando.
 

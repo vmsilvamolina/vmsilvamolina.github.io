@@ -12,11 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Linux
-  - Linux Mint
-  - PowerShell
-  - PowerShell 6.0
-  - PowerShell en Linux
+  - linux
+  - powershell
 ---
 PowerShell en Linux debe ser una de las cosas que más llamó la atención de los administradores de sistemas debido a las nuevas posibilidades que aparecen a la hora de trabajar en ambientes donde no existe una plataforma unificada (es decir, que no utilizan Windows de forma única). Desde hace tiempo que la gente del equipo de desarrollo de PowerShell está trabajando sobre la usabilidad de Windows PowerShell enfocados en la multiplataforma. No es nuevo el amor que está demostrando Microsoft sobre Linux y MAC, por ello es que quiero hablar un poco de la manera de trabajar con esta grandiosa herramienta desde un SO que no sea de Microsoft.
 

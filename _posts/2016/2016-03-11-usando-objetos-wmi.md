@@ -14,11 +14,8 @@ categories:
   - Windows
   - Windows Server
 tags:
-  - Get-WmiObject
-  - PowerShell
-  - PowerShell WMI
-  - cimv2
-  - WMI
+  - windows-server
+  - powershell
 ---
 Al momento de aprovechar los beneficios de Powershell usando objectos WMI, estamos interactuando directamente con _WMI namespaces_ y clases. Ahora bien, que es WMI:
 

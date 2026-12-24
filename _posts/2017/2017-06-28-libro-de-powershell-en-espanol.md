@@ -12,10 +12,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Libro de PowerShell
-  - PowerShell
-  - PowerShell Scripting
-  - Scripting
+  - powershell
 ---
 
 Es para mi un gran honor y placer poder compartir de forma pública una grandiosa aventura por la que estoy incursionando: **_Mi primer libro_**. Y como no podía ser de otra manera, se va a centrar en _Windows PowerShell_, recorriendo varios temas como la sintaxis, buenas prácticas, usabilidad, extensión de la herramienta. Además de tocar temas como PowerShell DSC, Pester, y módulos para trabajar con diferentes plataformas como Azure y VMware (PowerCLI).

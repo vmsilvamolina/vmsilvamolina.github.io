@@ -9,14 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - oci-always-free
-  - oci-security
-  - cloud-guard
-  - compartment-quotas
-  - oci-budgets
-  - cryptomining-defense
-  - oracle-cloud-infrastructure
-  - cis-oci-foundations
+  - oci
+  - detection
+  - iam
+  - runtime-security
+  - policy-as-code
 ---
 
 When you stand up a home lab on Oracle Cloud Infrastructure's Always Free tier, the instinct is to threat-model the workloads first: which ports are open, what sits on the public subnet, whether the database is encrypted at rest. On an OCI Always Free tier security lab, that is the wrong first move. The asset most likely to be attacked, and the one with the largest blast radius, is your billing relationship with Oracle. A leaked Console password or an API key committed to a public repo does not just get an attacker a shell on a 1 GB micro instance. On the wrong account type, it gets them a fleet of GPU shapes mining Monero on your credit card until the invoice email wakes you up.

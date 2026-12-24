@@ -8,7 +8,7 @@ excerpt: "When working with Azure Private Endpoints across multiple regions, you
 categories:
   - Azure
 tags:
-  - Azure
+  - azure
 
 ---
 When working with Azure Private Endpoints across multiple regions, you've likely encountered a common problem: how do you access a resource with a private endpoint from a different region that isn't interconnected with your current virtual network? Microsoft's offer the "Fallback to Internet" feature for Azure Private DNS zones solves this challenge elegantly.

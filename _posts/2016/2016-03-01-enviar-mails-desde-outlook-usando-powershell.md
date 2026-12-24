@@ -12,11 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - enviar correos
-  - Outlook
-  - Outlook.Application
-  - PowerShell
-  - Send mails
+  - office-365
+  - powershell
 ---
 Siempre que trabajamos con scripts nos aparecen preguntas o diferentes situaciones que queremos resolver mediante el uso de, en este caso, PowerShell. Así me surgió la pregunta: Cómo enviar mails desde Outlook usando PowerShell?
 

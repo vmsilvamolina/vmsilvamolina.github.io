@@ -10,11 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - HKLM
-  - PowerShell
-  - Registro de Windows
-  - Registry
+  - powershell
+  - windows-server
 ---
 Si trabajamos con Software y mas que nada si trabajamos desde la parte de administración, en algún momento vamos a tener que trabajar con claves de registro. Ya sea para corroborar que existe y está creada, o que necesitemos asignarle un valor en particular, o directamente eliminarla. Así que vamos a ver como podemos manipular estas claves de registro desde nuestro querido PowerShell.
 

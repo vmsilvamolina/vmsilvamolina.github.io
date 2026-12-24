@@ -12,11 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - ISE
-  - ISE Themes
-  - Temas para la ISE
-  - Themes
-  - Windows PowerShell ISE
+  - powershell
+  - windows-server
 ---
 Para los que les gusta modificar y cambiar las cosas y no se conforman con las cosas _por defecto_, hoy quiero compartir como agregar un tema en nuestra querida **ISE** de PowerShell. Los temas en Windows PowerShell ISE permiten cambiar la visual a la hora de escribir nuestros scrits, ya sea por comodidad visual (algunos prefieren temas claros y otros _darks_) o simplemente por la estética de nuestra consola.
 

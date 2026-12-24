@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Array
-  - Cmdlets
-  - PowerShell
-  - Syntax
+  - powershell
 ---
 Este es un tema bastante confuso, por lo que vamos a ver algunos consejos a la hora de manipular arrays en PowerShell.
 

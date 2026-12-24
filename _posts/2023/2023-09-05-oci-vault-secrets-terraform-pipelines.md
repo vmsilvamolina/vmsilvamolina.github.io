@@ -9,13 +9,10 @@ categories:
   - OCI
   - Terraform
 tags:
-  - OCI
-  - Oracle Cloud
-  - Vault
-  - Terraform
-  - IaC
-  - Security
-  - Secrets Management
+  - oci
+  - secrets-management
+  - terraform
+  - iac
 ---
 
 Hardcoded credentials in Terraform variables files are a recurring problem in infrastructure teams. It starts small — someone runs `terraform apply` with a database password in `terraform.tfvars`, the file ends up committed to the repository, and that is the credential hygiene story for the entire project. The pattern is familiar because it is the path of least resistance: the credential needs to be somewhere, the variables file is right there, and the pipeline is working. The fact that the password is now readable by everyone with repository access tends to only become a problem when it becomes a problem.

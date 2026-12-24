@@ -10,10 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Get-HotFix
-  - HotFix
-  - KB
-  - PowerShell
+  - windows-server
+  - powershell
 ---
 Para verificar si tenemos un KB (o HotFix) instalado en nuestro equipo rápidamente, tenemos un comando que realiza esta función a la perfección.
 

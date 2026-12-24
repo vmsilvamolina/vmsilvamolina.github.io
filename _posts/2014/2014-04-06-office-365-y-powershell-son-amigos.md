@@ -11,11 +11,8 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - Cmdlets
-  - Exchange Online
-  - Office 365
-  - PowerShell
-  - Script
+  - powershell
+  - office-365
 ---
 **_Editado: 13/4/2015_**
 

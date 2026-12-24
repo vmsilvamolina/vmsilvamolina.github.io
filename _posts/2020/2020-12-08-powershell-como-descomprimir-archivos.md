@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - Descomprimir archivos
-  - PowerShell
-  - Unzip files
+  - powershell
 ---
 En PowerShell podemos hacer todo tipo de tareas, es por esto que prentendo compartir una manera de cómo podemos descomprimir archivos con PowerShell.
 

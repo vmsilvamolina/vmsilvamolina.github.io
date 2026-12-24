@@ -9,10 +9,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - PowerShell
-  - Development
-  - macOS
+  - azure
+  - powershell
+  - linux
 ---
 
 As cloud development continues to evolve, more developers are embracing cross-platform solutions. While Azure Functions traditionally felt more at home in Windows environments, macOS has become a first-class citizen for serverless development. Whether you're a Mac user diving into Azure or a Windows developer switching platforms, this guide will get you up and running with Azure Functions on macOS.

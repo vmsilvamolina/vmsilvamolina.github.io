@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - Office 365
 tags:
-  - Documentos
-  - Migración
-  - Office 365
+  - office-365
 format: aside
 ---
 En esta oportunidad no quiero opacar el trabajo de los especialistas de Office 365 de Microsoft... por lo que simplemente voy a adjuntar el link a este procedimiento que nos simplifica la migración desde Gmail hacia Office 365.

@@ -8,10 +8,8 @@ excerpt: "In the ever-evolving landscape of cloud infrastructure management, org
 categories:
   - Azure
 tags:
-  - Azure
-  - Policy
-  - Governance
-  - DevOps 
+  - azure
+  - policy-as-code
 ---
 
 In the ever-evolving landscape of cloud infrastructure management, organizations are increasingly seeking more robust, repeatable, and scalable ways to enforce governance and compliance. Azure Policy presents a powerful mechanism for implementing organizational standards, but managing these policies efficiently requires a strategic approach. This article explores a comprehensive methodology for deploying Azure Policies using Infrastructure as Code (IaC) principles.

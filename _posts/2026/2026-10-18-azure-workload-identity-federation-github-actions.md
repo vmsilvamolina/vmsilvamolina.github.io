@@ -9,15 +9,11 @@ categories:
   - Azure
   - Security
 tags:
-  - Workload Identity Federation
-  - GitHub Actions
-  - Azure OIDC
-  - Microsoft Entra ID
-  - Terraform
-  - Managed Identity
-  - Federated Identity Credential
-  - azure/login
-  - AADSTS700213
+  - workload-identity
+  - ci-cd
+  - iam
+  - terraform
+  - active-directory
 ---
 
 Open the secrets page of almost any GitHub repository that deploys to Azure with GitHub Actions and you'll find the same thing: an `AZURE_CREDENTIALS` JSON blob, or an `ARM_CLIENT_SECRET` sitting next to `ARM_CLIENT_ID`. Somebody ran `az ad sp create-for-rbac --sdk-auth` a few years ago, gave the service principal Contributor on the subscription "just to get it working", pasted the output into GitHub, and nobody has thought about it since. The pipeline works. Right up until the secret expires on a Friday afternoon, or until it shows up in a log, or a fork, or a laptop backup.

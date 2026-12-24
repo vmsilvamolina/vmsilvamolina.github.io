@@ -13,12 +13,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - BMP
-  - Draw
-  - Drawing
-  - FillPolygon
-  - FillRectangle
-  - PowerShell
+  - powershell
 ---
 Modificar una imagen con PowerShell es una de las cosas que quiero compartir ya que puede ser muy útil, como por ejemplo, en reportes.
 

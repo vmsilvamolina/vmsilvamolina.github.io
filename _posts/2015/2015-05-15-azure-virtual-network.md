@@ -13,10 +13,8 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure Virtual Network
-  - red virtual en azure
-  - Set-AzureRmVirtualNetwork
-  - VNet
+  - azure
+  - powershell
 ---
 Una Azure Virtual Network (red virtual en Azure o VNet) es una representación de nuestra propia red en la nube. Usando VNet se puede controlar la configuración de DNS, definir scopes de DHCP, políticas de seguridad y enrutamiento. También se puede trabajar en subredes y desplegar Azure IaaS Virtual Machines (VMs) e instancias de PaaS, al igual que se haría en las instalaciones de un entorno físico.
 

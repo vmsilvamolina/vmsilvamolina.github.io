@@ -12,9 +12,7 @@ medium_post:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Tarea programada
-  - Task Scheduler
+  - powershell
 ---
 Días atrás me encontré con la necesidad de recurrir al recurso de la tarea programada, para ejecutar periódicamente un script. En este post me voy a dedicar a compartir como sería el procedimiento para realizarlo.
 

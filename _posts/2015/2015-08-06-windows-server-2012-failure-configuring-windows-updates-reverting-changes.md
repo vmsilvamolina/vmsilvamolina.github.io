@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - Windows Server
 tags:
-  - "2012"
-  - Updates
-  - Windows Server
-  - WS
-  - WS 2k12
+  - windows-server
 ---
 En Windows Server 2012, luego de que se instalaran los updates correspondientes, me encuentro con la necesidad de reiniciar el servidor para que se terminen de instalar y aplicar los parches correspondientes.
 

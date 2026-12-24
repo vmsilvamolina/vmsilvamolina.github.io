@@ -13,11 +13,8 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - BackUp
-  - PowerShell
-  - Windows Backup
-  - Windows Server
-  - Windows Server 2016
+  - powershell
+  - windows-server
 ---
 Todos los administradores de sistemas en algún momento han tenido que lidiar con problemas de respaldos: desde los software de Backup que no funcionan o la falta de seguimiento de los trabajos. Ésto hace que al momento de requerir un respaldo en muchas oportunidades la respuesta sea negativa. Por todo lo anterior y más, es que he decidido escribir un pequeño artículo sobre como realizar el backup en Windows Server 2016.
 

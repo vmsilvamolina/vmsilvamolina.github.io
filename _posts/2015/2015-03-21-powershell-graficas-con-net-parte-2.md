@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - .Net Framework
-  - Chart
-  - Cmdlets
-  - Gráfica
-  - PowerShell
+  - powershell
 ---
 Continuando con el tema gráficas en PowerShell con .Net ([enlace](http://blog.victorsilva.com.uy/powershell-como-crear-una-grafica/)) me gustaría describir otras formas de gráficas y de manipular y mostrar la información de las mismas.
 

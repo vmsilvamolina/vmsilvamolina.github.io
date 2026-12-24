@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Funciones
-  - Hide Parameter
-  - Ocultar parámetro
-  - PowerShell
+  - powershell
 ---
 Si bien esto no es algo extraordinario, me pareció interesante cuando lo leí desde este [enlace](http://blogs.technet.com/b/heyscriptingguy/archive/2014/12/03/powertip-use-powershell-to-hide-parameter-from-intellisense.aspx "PowerTip: Use PowerShell to Hide Parameter From IntelliSense").
 

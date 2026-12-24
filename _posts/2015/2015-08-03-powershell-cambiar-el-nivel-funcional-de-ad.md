@@ -11,12 +11,8 @@ categories:
   - Active Directory
   - PowerShell
 tags:
-  - Active Directory
-  - Cmdlet
-  - Get-ADForest
-  - Nivel funcional
-  - PowerShell
-  - Set-ADForestMode
+  - active-directory
+  - powershell
 ---
 Active Directory posee diferentes niveles de funcionalidades que básicamente determinan las capacidades de dominio (o bosque) de _Active Directory Domain Services_ que están disponibles. A su vez, el nivel funcional determina cuales son los sistemas operativos Windows Server que tienen la posibilidad de ejecutar el rol de controlador de dominio del dominio o del bosque. Si bien limitan los SO soportados en los controladores no determinan ninguna restricción en las estaciones de trabajo o los servidores miembros.
 

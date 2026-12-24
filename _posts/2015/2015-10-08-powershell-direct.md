@@ -12,10 +12,7 @@ medium_post:
 categories:
   - PowerShell
 tags:
-  - Invoke-Command
-  - PowerShell
-  - PowerShell Direct
-  - PSSession
+  - powershell
 ---
 Una de las nuevas características de Hyper-V es PowerShell Direct. Hoy vamos a hablar de qué es y cómo funciona.
 

@@ -11,11 +11,9 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - Merge
-  - Office 365
-  - PowerShell
-  - sincronizar contraseña
-  - Usuario de AD
+  - office-365
+  - powershell
+  - active-directory
 ---
 La situación de hoy es la siguiente: Necesitamos mapear un usuario de AD con Office 365, teniendo ya configurado la sincronización de Active Directory con nuestra organización de Office 365. Básicamente tenemos que poder hacer un "
 merge"

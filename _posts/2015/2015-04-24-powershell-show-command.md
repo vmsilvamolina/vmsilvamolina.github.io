@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlet
-  - PowerShell
-  - Show-Command
+  - powershell
 ---
 El comando del que voy a hablar, es Show-Command. Si bien no es un comando que haga magias raras, es muy útil para aprender y/o enseñar sobre otros comandos. Por qué? Que tiene de mistico? Dicen que una imagen vale mas que mil palabras…
 

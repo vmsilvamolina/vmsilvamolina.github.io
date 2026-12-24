@@ -9,12 +9,9 @@ categories:
   - Azure
   - DevOps
 tags:
-  - Azure
-  - Bicep
-  - IaC
-  - ARM Templates
-  - PowerShell
-  - Azure CLI
+  - azure
+  - iac
+  - powershell
 ---
 
 ARM templates work. Nobody disputes that — they've been the backbone of Azure infrastructure-as-code since the Resource Manager model launched back in 2014. But if you've ever had to write 300 lines of JSON to deploy three resources, you know the experience isn't exactly pleasant. The schema declarations, the `[parameters()]` function noise, the deeply nested objects — ARM JSON has a way of burying your actual intent under a pile of boilerplate.

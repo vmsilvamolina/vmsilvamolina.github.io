@@ -9,9 +9,8 @@ excerpt: "Hace un tiempo leí por ahí que Pester tenía una característica sec
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Pester
-  - Gherkin
+  - powershell
+  - testing
 ---
 
 Hace un tiempo leí por ahí que Pester tenía una característica secreta, muy interesante, de la que tenía que hablar en mi blog. Para los que no recuerdan que es Pester, les comparto un enlace a un post en el blog del que hablamos sobre [Pester](https://blog.victorsilva.com.uy/pester-framework/). De lo que quiero hablar es sobre la compatibilidad con las especificaciones de características al estilo Gherkin. Para ser sinceros no tenía mucha idea sobre lo que era Gherkin, pero luego de leer un poco entendí que podría ser muy útil.

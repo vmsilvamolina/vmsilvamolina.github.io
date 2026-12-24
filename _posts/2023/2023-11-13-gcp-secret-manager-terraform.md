@@ -9,16 +9,10 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - Secret Manager
-  - Terraform
-  - Security
-  - google_secret_manager_secret
-  - Secret Manager IAM
-  - GCP secrets pipeline
-  - google_secret_manager_secret_version
-  - Cloud Run secrets
-  - GCP audit logging
+  - gcp
+  - secrets-management
+  - terraform
+  - logging-monitoring
 ---
 
 Secrets management is one of those problems that developers solve quickly the first time and correctly the second time — after something goes wrong. The quick solution is environment variables, a `.env` file, a CI/CD variable stored in plaintext, or the most direct path of all: the credential in the source code. These approaches share a common trait: the secret lives somewhere it was never designed to live, alongside code, logs, or pipeline output that gets read by people who do not need access to production credentials.

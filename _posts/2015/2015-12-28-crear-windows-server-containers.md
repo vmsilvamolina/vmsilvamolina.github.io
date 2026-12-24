@@ -12,12 +12,10 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Container
-  - Container Host
-  - Crear Windows Server Container
-  - Hyper-V
-  - PowerShell
-  - Windows Server Container
+  - docker
+  - hyper-v
+  - powershell
+  - windows-server
 ---
 Continuando con los post sobre los Windows Containers hoy vamos a ver como crear Windows Server Containers, considerando que cumplimos y configuramos nuestro sistema host, con el [tutorial anterior](http://blog.victorsilva.com.uy/windows-server-containers/).
 

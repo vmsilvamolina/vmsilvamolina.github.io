@@ -12,9 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Open-SSH
-  - PowerShell
-  - SSH
+  - linux
+  - powershell
 ---
 
 Actualmente que nos encontramos en un mundo en donde cada vez más los sistemas a administrar son heterogeneos (hablando de las diferentes soluciones implementadas). Por ello hablar de SSH hoy por hoy es moneda corriente, también para los administradores Windows que no estaban muy acostumbrados a manejarse puramente de la consola. Por ello hoy hablar de SSH en PowerShell es algo que no podemos dejar pasar.

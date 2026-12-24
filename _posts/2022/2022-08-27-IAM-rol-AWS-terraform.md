@@ -11,9 +11,9 @@ categories:
   - IAM
   - Terraform
 tags:
-  - AWS
-  - IAM
-  - Terraform
+  - aws
+  - iam
+  - terraform
 ---
 
 En esta entrada, vamos a ver tres formas de crear una política y un rol de IAM en AWS utilizando Terraform. También veremos una forma sencilla de conectar la política seleccionada a un rol de IAM en particular. Supongo que ya conoces un poco de Terraform y la nube de AWS, por lo que no explicaré los conceptos básicos.

@@ -9,12 +9,11 @@ categories:
   - DevOps
   - Security
 tags:
-  - Trivy
-  - GitHub Actions
-  - DevSecOps
-  - Terraform
-  - Container Security
-  - SARIF
+  - supply-chain
+  - ci-cd
+  - devsecops
+  - terraform
+  - container-security
 ---
 
 You have a Dockerfile and a Terraform directory sitting in the same repository. Somewhere in your CI pipeline you are running Snyk on the image, tfsec on the infrastructure code, and maybe a third tool for secrets. Each one needs its own action, its own config file, and its own set of suppressions. When a new CVE drops you update three places instead of one. When a developer asks why the build failed, you look at three different output formats. This is the kind of friction that makes security feel like a tax rather than a feature.

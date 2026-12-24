@@ -9,17 +9,11 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - Binary Authorization
-  - Kubernetes
-  - Terraform
-  - Security
-  - google_binary_authorization_policy
-  - Binary Authorization GKE
-  - container image signing GKE
-  - Cloud KMS
-  - supply chain security
-  - terraform google provider
+  - gcp
+  - supply-chain
+  - kubernetes
+  - terraform
+  - secrets-management
 ---
 
 The SolarWinds and 3CX attacks share a structural pattern: a trusted build system was compromised, and the resulting artifacts were distributed and run without anyone questioning their legitimacy. The code was signed — just by the wrong entity after the wrong build process. Once an attacker is inside your supply chain, the question shifts from "is this image signed?" to "can I prove this image was produced by a specific, audited pipeline and nothing else?"

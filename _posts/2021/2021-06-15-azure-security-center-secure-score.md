@@ -9,11 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Azure Security Center
-  - Security
-  - Secure Score
-  - PowerShell
+  - azure
+  - detection
+  - policy-as-code
+  - powershell
 ---
 
 When you first enable Azure Security Center, the alert feed is usually the first thing that grabs your attention. Something is misconfigured, something is exposed, something looks suspicious — and the natural instinct is to start chasing those alerts one by one. The problem is that working through individual alerts without a broader view of your posture is a bit like patching holes in a boat while ignoring the waterline.

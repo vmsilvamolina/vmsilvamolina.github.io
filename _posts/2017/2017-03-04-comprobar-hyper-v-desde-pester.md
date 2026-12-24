@@ -12,11 +12,9 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Hyper-V
-  - Pester
-  - Pester Framework
-  - PowerShell
-  - Test
+  - hyper-v
+  - testing
+  - powershell
 ---
 ## Pester
 

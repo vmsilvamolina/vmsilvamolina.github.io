@@ -9,10 +9,7 @@ excerpt: "Los 'loops' o bucles, son pilares fundamentales en los lenguajes de pr
 categories: 
   - PowerShell
 tags: 
-  - PowerShell 7.0
-  - PowerShell
-  - Loops
-  - Foreach paralelo
+  - powershell
 ---
 
 Los "loops" o bucles, son pilares fundamentales en los lenguajes de programación, y/o scripting, en donde se utilizan ampliamente debido al componente lógico crucial permitiendo iterar a través de una colección de objetos.

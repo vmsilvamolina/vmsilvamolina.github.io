@@ -9,11 +9,9 @@ categories:
   - Terraform
   - Azure
 tags:
-  - Terraform
-  - Azure
-  - IaC
-  - Azure Storage
-  - DevOps
+  - terraform
+  - azure
+  - iac
 ---
 
 Local Terraform state works perfectly fine when you're learning the tool or building something by yourself. You run `terraform apply`, the state file lands in your working directory as `terraform.tfstate`, and life is simple. The moment you introduce a second team member or a CI/CD pipeline into the picture, that setup breaks immediately. Two people run `terraform apply` at the same time, both read the same stale state file, both believe they're the sole owner of the world, and the results range from a failed apply to genuinely corrupted infrastructure state. That's not a theoretical risk — it's the first production incident most teams have with Terraform.

@@ -12,10 +12,7 @@ dsq_thread_id:
 categories:
   - Windows
 tags:
-  - Bash
-  - Bash on Ubuntu on Windows
-  - cmd
-  - Habilitar bash
+  - linux
 ---
 Dentro de las cosas que se presentaron en el [Build 2016](https://build.microsoft.com/), Microsoft anunció la capacidad de ejecutar la consola Bash dentro de Ubuntu en Windows. Así como suena. Bash en Ubuntu en Windows.
 

@@ -11,10 +11,8 @@ categories:
   - EC2
   - PowerShell
 tags:
-  - AWS
-  - EC2
-  - PowerShell
-  - Virtual Machines
+  - aws
+  - powershell
 ---
 
 Todo el mundo sabe que este blog está a favor de las línea de comando. Con la CLI, los administradores pueden controlar los recursos de AWS desde la consola y escribir scripts de automatización. AWS tiene sus comandos para poder integrarse a PowerShell y poder sacarle jugo a la consola.

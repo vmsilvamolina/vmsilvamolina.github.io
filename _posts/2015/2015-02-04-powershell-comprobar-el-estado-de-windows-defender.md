@@ -11,11 +11,8 @@ categories:
   - PowerShell
   - Windows
 tags:
-  - Definición de Virus
-  - PowerShell
-  - Script
-  - Status
-  - Windows Defender
+  - powershell
+  - detection
 ---
 Hace tiempo que tenía en mente tratar de resolver este tema, ya que en alguna oportunidad me hubiese sido muy útil. Me puse a investigar un poco y pude armar algo bastante aceptable y quiero compartirlo.
 

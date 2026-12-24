@@ -8,10 +8,8 @@ excerpt: "When something breaks in a distributed system, logs alone rarely tell 
 categories:
   - Observability
 tags:
-  - opentelemetry
+  - logging-monitoring
   - python
-  - grafana
-  - traces
   - cncf
 ---
 

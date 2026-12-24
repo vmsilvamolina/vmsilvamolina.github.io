@@ -9,10 +9,7 @@ excerpt: "Desde hace un tiempo soy usuario de Bit.ly, si no lo conocen la explic
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Short URL
-  - Bit.ly
-  - Acortar enlaces
+  - powershell
 ---
 
 Desde hace un tiempo soy usuario de [**Bit.ly**](https://app.bitly.com), si no lo conocen la explicación más breve es un servicio (y app) para acortar los links (URLs). Dentro de las opciones que permite se encuentran:

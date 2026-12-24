@@ -9,9 +9,6 @@ categories:
   - OCI
   - Security
 tags:
-  - OKE
-  - gatekeeper
-  - OPA
   - kubernetes
   - admission-control
   - oci

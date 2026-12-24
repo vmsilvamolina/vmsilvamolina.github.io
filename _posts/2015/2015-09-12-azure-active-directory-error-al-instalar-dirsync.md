@@ -12,14 +12,9 @@ medium_post:
 categories:
   - Azure
 tags:
-  - ADFS
-  - Asistente para el inicio de sesión
-  - Azure
-  - Azure Active Directory Sync tool
-  - DirSync
-  - Error 1605
-  - Microsoft Online Services
-  - Office365
+  - active-directory
+  - azure
+  - office-365
 ---
 Al implementar _Active Directory Federation Services_ junto con _Windows Azure_, durante el proceso de instalación de _DirSync_ me encontré con el siguiente error:
 

@@ -9,16 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - cosign
-  - kyverno
-  - ocir
-  - oke
-  - supply-chain-security
-  - image-signing
+  - supply-chain
+  - admission-control
+  - oci
+  - kubernetes
   - devsecops
-  - sigstore
-  - kyverno-verifyimages
-  - container-signing
 ---
 
 When Log4Shell dropped, the rush to patch images produced a different problem: how do you know the replacement image in your registry was actually built by your pipeline and not substituted by something else in the chaos? Vulnerability scanning with [OCI VSS](/oci-vulnerability-scanning-terraform/) tells you whether an image has known CVEs. Admission control with [Kyverno](/kyverno-oke-admission-policies/) tells you whether an image comes from OCIR. But neither of those controls answers the question: who produced this exact image artifact, and was it built from the code you expect?

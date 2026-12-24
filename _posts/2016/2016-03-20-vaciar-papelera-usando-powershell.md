@@ -12,10 +12,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Clear-RecycleBin
-  - Get-RecycleBin
-  - PowerShell 5.0
-  - WMF 5.0
+  - powershell
 format: aside
 ---
 Windows Management Framework 5.0 (WMF 5.0) trajo muchas novedades, entre ellas, varios comandos muy útiles para poder realizar las tareas de administración y/o automatización de manera más efectiva, y como ejemplifica el título hoy nos vamos a centrar en _Vaciar papelera usando PowerShell_.

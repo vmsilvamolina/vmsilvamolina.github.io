@@ -12,10 +12,8 @@ dsq_thread_id:
 categories:
   - Office 365
 tags:
-  - DirSync
-  - DirSync error
-  - Office 365
-  - Sincronización de AD
+  - active-directory
+  - office-365
 ---
 ## Cómo reparar la sincronización de directorios que usamos en Office 365?
 

@@ -14,11 +14,9 @@ categories:
   - Office 365
   - PowerShell
 tags:
-  - ADFS
-  - ADFS MultiDomain
-  - Convert-MsolDomainToFederated
-  - PowerShell
-  - Update-MsolFederatedDomain
+  - active-directory
+  - office-365
+  - powershell
 ---
 Configurar ADFS Multidominio es más sencillo de lo que parece realmente! Bastan unos simples pasos para poder tener todo configurado y funcionando.
 

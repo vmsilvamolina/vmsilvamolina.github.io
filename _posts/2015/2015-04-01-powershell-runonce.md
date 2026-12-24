@@ -10,11 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - post-inicio
-  - PowerShell
-  - Registry
-  - RunOnce
-  - Script
+  - powershell
+  - windows-server
 ---
 Que es **_RunOnce_**? Es una manera de ejecutar comandos gracias al registro de Windows. Con esta clave de registro podemos declarar acciones post-reinicio, para poder completar nuestros procedimientos y/o instalaciones de manera más automática.
 

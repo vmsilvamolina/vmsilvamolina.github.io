@@ -13,11 +13,8 @@ categories:
   - Azure
   - DevOps
 tags:
-  - Azure
-  - Chef
-  - Chef Server
-  - Chef y Azure
-  - DevOps
+  - azure
+  - automation
 ---
 # Chef, qué es?
 

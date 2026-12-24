@@ -11,10 +11,9 @@ categories:
   - IaC
   - Azure
 tags:
-  - Terraform
-  - Azure Terrafy
-  - aztfy
-  - IaC
+  - terraform
+  - iac
+  - azure
 ---
 
 <div>

@@ -13,10 +13,8 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - Azure Cloud Shell
-  - PowerShell
-  - Shell
+  - azure
+  - powershell
 ---
 
 Hace un tiempo se presentó la _public preview_ de una de las features de Azure que más me ha llamado la atención. No por el hecho de que Azure no tenga buenas features, si no porque es una que considero clave a la hora de lograr una mejor adopción de la plataforma. Esta feature es **_Azure Cloud Shell_**.

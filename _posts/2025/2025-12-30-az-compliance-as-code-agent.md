@@ -8,7 +8,7 @@ excerpt: "Manual compliance reviews are the bottleneck nobody talks about. Your 
 categories:
   - Azure
 tags:
-  - Azure
+  - azure
 
 ---
 Manual compliance reviews are the bottleneck nobody talks about. Your infrastructure code sits in a pull request, waiting for someone to verify naming conventions, check security policies, and ensure resource configurations align with company standards. Hours or even days pass before deployment can proceed.

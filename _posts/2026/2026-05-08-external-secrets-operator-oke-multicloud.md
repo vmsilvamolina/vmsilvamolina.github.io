@@ -9,15 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - OKE
   - kubernetes
-  - external-secrets-operator
-  - OCI Vault
-  - AWS Secrets Manager
-  - Azure Key Vault
   - secrets-management
   - devsecops
   - cncf
+  - oci
 ---
 
 Kubernetes Secrets are base64-encoded, not encrypted. If you store credentials directly in a manifest or create them with `kubectl create secret`, those values end up in etcd, in your Git history if you're not careful, and in any backup that ever touches the cluster. The solution everyone gravitates toward is a dedicated secrets manager — OCI Vault, AWS Secrets Manager, Azure Key Vault, HashiCorp Vault — but then you have a different problem: how does the workload in Kubernetes actually get those values at runtime without a human copy-pasting them across?

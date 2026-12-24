@@ -10,10 +10,9 @@ categories:
   - PowerShell
   - DevOps
 tags:
-  - PowerShell
-  - Ansible
-  - Scripting
-  - IaC
+  - powershell
+  - automation
+  - iac
 ---
 
 Hace un tiempo escribí sobre Ansible y la integración, o los mecanismos disponibles, que tenemos con Azure, haciendo foco en el uso de la Azure Cloud Shell. Pero ¿que métodos tenemos a disposición si queremos utilizar PowerShell dentro de un Playbook de Ansible?

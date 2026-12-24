@@ -10,10 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Certificados
-  - SelfSigned
-  - Cmdlets
+  - powershell
+  - tls
 ---
 A partir de la versión 4.0 de PowerShell (ya incluida en Windows 8.1 y Windows Server 2012 R2) se incluye un Cmdlet que permite crear un certificado selfsigned desde nuestra consola y con una simple línea de código.
 

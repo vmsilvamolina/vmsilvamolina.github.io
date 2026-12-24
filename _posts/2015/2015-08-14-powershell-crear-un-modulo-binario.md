@@ -10,16 +10,9 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - .Net Framework
-  - 'C#'
-  - Cmdlets
-  - Modulo
-  - Office365
-  - System.Management.Automation
-  - System.Net
-  - Visual Studio
-  - WebRequest
-  - WebResponse
+  - powershell
+  - office-365
+  - automation
 ---
 Unas de las cosas maravillosas de PowerShell es poder generar nuestros propios módulos personalizados. Esto nos permite poder agrupar nuestras funciones, con nuestros nombres y características particulares de la misma manera que los módulos tradicionales (por ejemplo: _ActiveDirectory_, _ServerManager_, etc.)
 

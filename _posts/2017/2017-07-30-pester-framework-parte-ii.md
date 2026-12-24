@@ -12,10 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Pester
-  - Pester Framework
-  - Pester Framework avanzado
-  - Pester keywords
+  - testing
+  - powershell
 ---
 
 En esta oportunidad vamos a profundizar sobre los conceptos que se presentaron en el post anterior sobre [Pester](http://blog.victorsilva.com.uy/pester-framework/). Luego de ver de forma introductoria lo que es Pester, vamos a detallar conceptos más avanzados para profundizar el conocimiento sobre este framework.

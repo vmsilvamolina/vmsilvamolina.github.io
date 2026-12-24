@@ -8,8 +8,7 @@ excerpt: "This post will introduce you to webservices and how you can interact w
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Webservices
+  - powershell
 ---
 
 This post will introduce you to webservices and how you can interact with them using PowerShell. But first: What is a web service? The term describes a standarized way of integrating Web-based applications using the open standards (XML, SOAP, WSDL and UDDI) over an Internet protocol network. 

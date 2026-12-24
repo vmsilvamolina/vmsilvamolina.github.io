@@ -13,9 +13,8 @@ categories:
   - Active Directory Federation Services
   - Office 365
 tags:
-  - Active Directory Sync Tool
-  - DirSync
-  - MIISClient
+  - active-directory
+  - office-365
 ---
 ## Exportar la configuración
 

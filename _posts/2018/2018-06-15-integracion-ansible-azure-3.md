@@ -9,11 +9,10 @@ excerpt: "Con lo expuesto en las entradas anteriores sobre Ansible vamos a despl
 categories:
   - Azure
 tags:
-  - Ansible
-  - Azure
-  - PowerShell
-  - Infrastructure as Code
-  - Azure Cloud Shell
+  - automation
+  - azure
+  - powershell
+  - iac
 ---
 
 <div>

@@ -9,10 +9,7 @@ excerpt: "Actualmente existen una gran oferta en el mundo de networking y seguri
 categories:
   - Kemp LoadMaster
 tags:
-  - ADC
-  - Application Delivery Controller
-  - Kemp
-  - Kemp LoadMaster 
+  - powershell
 ---
 
 Actualmente existen una gran oferta en el mundo de networking y seguridad sobre balanceadores de carga, o si queremos ir un poco más allá: Application Delivery Controller. ¿Cuál es la diferencia? Un controlador de entrega de aplicaciones (ADC) es un dispositivo de red específico para tal fin. Su rol es mejorar el rendimiento, la seguridad y capacidad de recuperación de las aplicaciones en la red. Un dispositivo ADC es un balanceador y mucho más.

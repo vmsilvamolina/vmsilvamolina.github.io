@@ -9,15 +9,10 @@ categories:
   - OCI
   - Security
 tags:
-  - mysql-dynamic-data-masking
-  - mysql-enterprise
-  - mysql-masking-policy
-  - mysql-heatwave
-  - mysql-enterprise-audit
+  - data-security
+  - logging-monitoring
   - ai-agents
-  - llm-security
-  - prompt-injection
-  - oci-security
+  - oci
 ---
 
 Give a language model a `run_sql` tool and think for a second about where the result set goes. It lands in the model's context window. From there it gets copied into the conversation history, the tracing backend, the token-usage logs, maybe an evaluation dataset somebody exports next quarter, and, depending on your setup, the infrastructure of whichever model provider you're calling. One `SELECT * FROM customers` that returns a full card number has now been replicated into five systems that were never in scope for PCI.

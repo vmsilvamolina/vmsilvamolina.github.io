@@ -9,14 +9,9 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - Chronicle SIEM
-  - YARA-L 2.0
-  - Detection Engineering
-  - Chronicle detection engineering
-  - GCP SIEM
-  - Cloud Audit Logs
-  - Security
+  - gcp
+  - detection
+  - logging-monitoring
 ---
 
 When working with GCP at any meaningful scale, you quickly realize that logs are not your problem — you have plenty of them. Cloud Audit Logs capture every IAM mutation, every API call to Secret Manager, every VPC firewall change. VPC Flow Logs record every accepted and rejected connection. Cloud Armor logs tell you what traffic was blocked at the edge. The problem is that none of those logs, on their own, will tell you that something is wrong. A single `SetIamPolicy` event binding `roles/owner` to an external email address looks exactly like a routine administrative change unless something correlates it, evaluates it against a policy, and raises an alert.

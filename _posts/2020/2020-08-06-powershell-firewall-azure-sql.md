@@ -11,9 +11,9 @@ categories:
   - PowerShell
   - Guest
 tags: 
-  - Azure SQL
-  - PowerShell
-  - Firewall
+  - azure
+  - powershell
+  - network-security
 ---
 
 <div>

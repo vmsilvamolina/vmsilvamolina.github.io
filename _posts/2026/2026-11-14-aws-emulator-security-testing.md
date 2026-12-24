@@ -9,15 +9,11 @@ categories:
   - AWS
   - Security
 tags:
-  - AWS Emulator
-  - AWS
-  - Terraform
-  - IAM
-  - GitHub Actions
-  - LocalStack
-  - Checkov
-  - Trivy
-  - devsecops
+  - aws
+  - terraform
+  - iam
+  - ci-cd
+  - policy-as-code
 ---
 
 "Don't use AWS Emulator to test security." That sentence is in the [security page](https://docs.aws.amazon.com/emulator/latest/userguide/security.html) of the tool's own user guide, and it is the first thing anyone planning AWS Emulator security testing should read. I got to it the long way round: Pablo Pérez-Aradros published a [Spanish introduction to the emulator](https://pabpereza.dev/blog/aws_emulator_probar_aws_en_local_gratis) that made me want to move my S3 guardrail tests off a sandbox account, and I went to the docs to see how much of that plan would survive.

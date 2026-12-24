@@ -10,16 +10,11 @@ categories:
   - GCP
   - Security
 tags:
-  - GCP
-  - Cloud Run
-  - Terraform
-  - Binary Authorization
-  - IAM
-  - VPC
-  - Security
-  - google_cloud_run_v2_service
-  - Direct VPC egress
-  - service-to-service authentication
+  - gcp
+  - serverless
+  - terraform
+  - supply-chain
+  - iam
 ---
 
 Cuando migrás una carga de trabajo de GKE a Cloud Run, es tentador asumir que el hardening que ya construiste se traslada directo. No es así. Cloud Run es un plano de control completamente distinto — no hay cluster, no hay admission webhook, no hay `cluster_admission_rules`. Cada uno de los tres controles que cubrí para GKE en posts anteriores tiene un equivalente en Cloud Run, pero la implementación en Terraform cambia lo suficiente como para que copiar y pegar el HCL de GKE no funcione.

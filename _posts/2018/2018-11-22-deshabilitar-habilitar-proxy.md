@@ -9,9 +9,7 @@ excerpt: "Hace un par de post comenté que estuve trabajando detrás de un proxy
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Internet Explorer proxy
-  - proxy
+  - powershell
 ---
 
 Hace un par de post comenté que estuve trabajando detrás de un proxy corporativo, y estos días he vuelto a estar en la misma condición. Por lo que al llevarme el equipo a mi casa, me encontraba con la necesidad de estar modificando la configuración del proxy en Internet Explorer para poder nevegar tranquilo.

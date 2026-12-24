@@ -9,15 +9,10 @@ categories:
   - GCP
 tags:
   - gcp
-  - google-adk
-  - agent-development-kit
-  - gcp-adk-compliance
-  - cloud-audit-logs
-  - gemini-2.5
+  - ai-agents
+  - logging-monitoring
   - python
-  - cloud-run
-  - gcp-compliance
-  - iam-security
+  - serverless
 ---
 
 Compliance audits have a standard ritual: gather evidence, review it for policy violations, classify the findings, write a report, and hand it to someone who will ask you to do it again next quarter. The gather-and-review steps are the bottleneck nobody talks about. In a GCP environment with half a dozen services generating audit events, even a 24-hour window can produce thousands of log entries. Manually grepping Cloud Logging for `SetIamPolicy` calls, checking whether `secretmanager.googleapis.com` data access logs are even enabled, and then formatting the results into something an auditor can read is the kind of work that takes an afternoon, introduces human error, and is immediately out of date by the time it is filed. The GCP Agent Development Kit gives you a better option.

@@ -11,11 +11,8 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - Azure Backup
-  - BackUp
-  - Backup Offsite
-  - PowerShell
+  - azure
+  - powershell
 ---
 Azure ofrece una extensa variedad de productos y servicios, que están ahí, para usarlos y conocerlos, probar si realmente es lo que estamos buscando para resolver nuestras necesidades, o no. Lo divertido es eso, evaluar las funcionalidades. Hoy quiero hablar de Azure Backup con PowerShell (como no podía ser de otra manera), ya que el backup off-site es, en algunos escenarios, un requerimiento fundamental.
 

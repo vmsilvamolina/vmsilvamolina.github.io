@@ -8,11 +8,11 @@ excerpt: "Built-in Checkov checks cover common misconfigurations, but every orga
 categories:
   - DevSecOps
 tags:
-  - checkov
+  - policy-as-code
   - terraform
   - azure
   - devsecops
-  - iac-security
+  - iac
 ---
 
 When you run Checkov against your Terraform for the first time, it finds things. A storage account with public blob access enabled. A Key Vault with soft delete disabled. An NSG rule open to 0.0.0.0/0. These are the obvious misconfigurations and the built-in check library covers them well. The problem is not finding what Checkov already knows about — it is finding the things that are specific to your organization.

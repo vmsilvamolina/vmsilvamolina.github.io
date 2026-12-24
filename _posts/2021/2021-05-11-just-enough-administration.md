@@ -13,11 +13,8 @@ categories:
   - DevOps
   - PowerShell
 tags:
-  - JEA
-  - Just Enough Administration
-  - PowerShell
-  - PowerShell RBAC
-  - RBAC
+  - iam
+  - powershell
 ---
 Just Enough Administration (JEA) proporciona una plataforma _Role Based Access Control (RBAC)_ a través de PowerShell. Permite a usuarios concretos realizar tareas administrativas específicas en los servidores sin darles derechos de administrador. Esto permite llenar los vacíos entre soluciones de RBAC existentes, y simplifica la administración a la hora de delegar permisos.
 

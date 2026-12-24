@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - PowerShell
-  - Split()
-  - String
+  - powershell
 ---
 En algunas oportunidades nos encontramos con situaciones en las que debemos de resolver. Una de estas situaciones puede ser trabajar con cadenas de caracteres y tener que utilizar solo una parte de ellas, como puede ser por ejemplo un alias de un mail, una sección de un directorio donde se encuentra un archivo, una parte de una fecha, en fin, ejemplos abundan.
 

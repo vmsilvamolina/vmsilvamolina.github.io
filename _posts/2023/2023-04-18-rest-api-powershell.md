@@ -8,9 +8,7 @@ permalink: /rest-api-powershell/
 categories:
   - PowerShell
 tags:
-  - REST API
-  - Invoke-RestMethod
-  - PowerShell
+  - powershell
 ---
 
 Hay muchos conceptos que generan confusión o escapan de nuestra zona de confort y por ello, no le dedicamos la atención necesaria para poder dominarlos. Más aún en los tiempos que corren donde los límites entre las tareas de los equipos de operaciones y desarrollo están tendiendo a desaparecer. Este es el motivo que impulsa el escribir el corriente post: quiero simplificar el uso de REST API en PowerShell.

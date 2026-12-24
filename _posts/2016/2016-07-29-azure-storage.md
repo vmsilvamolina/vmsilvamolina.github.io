@@ -13,13 +13,8 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - Azure Storage
-  - Blob
-  - PowerShell
-  - Queue
-  - Storage
-  - Table
+  - azure
+  - powershell
 ---
 Azure ofrece una variedad de servicios bastante amplia, por lo que abarcar todos los productos realmente se dificulta. Y más se dificulta con la velocidad en que evolucionan los mismos y las exigencias del negocio. Si bien es cierto que hay servicios en _preview_ que al tiempo desaparecen o mutan, muchos otros se vuelven el core de la plataforma, como lo es Azure Storage.
 

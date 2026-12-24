@@ -9,9 +9,8 @@ categories:
   - Cloud Security
 tags:
   - gcp
-  - security-command-center
-  - cloud-functions
-  - cloud-security
+  - detection
+  - serverless
   - automation
 ---
 

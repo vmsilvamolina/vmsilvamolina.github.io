@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - Funciones
-  - Funciones avanzadas
-  - PowerShell
+  - powershell
 ---
 Si bien el tema funciones ya lo tratamos, me gustaría hacer énfasis en la definición de funciones de una manera mas avanzada, desarrollada y estilizada.
 

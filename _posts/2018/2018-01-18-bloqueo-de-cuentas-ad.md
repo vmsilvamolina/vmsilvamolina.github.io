@@ -10,11 +10,9 @@ categories:
   - Windows Server
   - Active Directory
 tags:
-  - PowerShell
-  - Active Directory
-  - scripting
-  - Desbloqueo de cuentas
-  - Bloqueo de cuentas
+  - powershell
+  - active-directory
+  - windows-server
 ---
 
 La gestión de identidades es uno de los pilares de los administradores de sistemas. Ya sea por lo tedioso que se tornan algunos temas, como dar de alta usuarios nuevos, algunas tareas son automatizadas o se resuelven por medio de software de terceros. Otras, en cambio, son tareas que dependen de la capacidad de investigación del administrador para poder ser resueltas. Es por ello que hoy quiero conversar sobre el bloqueo de las cuentas y el desbloqueo de las mismas.

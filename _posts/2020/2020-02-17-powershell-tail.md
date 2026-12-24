@@ -9,10 +9,7 @@ excerpt: "¿A quién le gusta leer logs casi 'infinitos'? Creo que es una tarea 
 categories: 
   - PowerShell
 tags: 
-  - PowerShell 7.0
-  - PowerShell
-  - Get-Content
-  - scripting
+  - powershell
 ---
 
 ¿A quién le gusta leer logs casi 'infinitos'? Creo que es una tarea que en Windows por mucho tiempo resultó bastante tediosa, sin contar que hacerlo desde el bloc de notas le pone un condimento adicional y, más aún, resolviendo el problema en tiempo real...

@@ -9,11 +9,10 @@ excerpt: "En la entrega anterior se prepararon las credenciales que vamos a util
 categories:
   - Azure
 tags:
-  - Ansible
-  - Azure
-  - PowerShell
-  - Infrastructure as Code
-  - Azure Cloud Shell
+  - automation
+  - azure
+  - powershell
+  - iac
 ---
 
 <div>

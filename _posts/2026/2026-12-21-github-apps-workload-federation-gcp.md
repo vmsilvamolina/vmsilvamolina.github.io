@@ -10,14 +10,11 @@ categories:
   - DevOps
   - GCP
 tags:
-  - github-apps
-  - github-actions
-  - workload-federation
-  - oidc
-  - workload-identity-federation
-  - gcp-iam
-  - supply-chain-security
-  - keyless
+  - workload-identity
+  - ci-cd
+  - iam
+  - supply-chain
+  - gcp
 ---
 
 I took an OIDC token out of a GitHub Actions job, encrypted it, downloaded it to my laptop and sent it to the GitHub API. It had 287 seconds left. GitHub accepted it, and I used it to mint an installation token for my GitHub App with `contents`, `issues` and `pull_requests` all set to write, valid for one hour. No workflow was running anymore. Nobody had the App's private key.

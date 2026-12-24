@@ -10,10 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - Convert-Path
-  - PowerShell
-  - Tip
+  - powershell
 ---
 Es muy sencillo y quería compartirlo con ustedes.
 

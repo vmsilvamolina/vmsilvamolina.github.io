@@ -12,10 +12,8 @@ medium_post:
 categories:
   - PowerShell
 tags:
-  - Desired State Configuration
-  - DSC
-  - PowerShell
-  - PowerShell DSC
+  - automation
+  - powershell
 ---
 PowerShell DSC (Desired State Configuration) es una plataforma de gestión en Windows PowerShell que permite desplegar y administrar datos de configuración de servicios de software y gestión del entorno en el que se ejecutan estos servicios.
 

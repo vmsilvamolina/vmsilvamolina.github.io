@@ -10,13 +10,9 @@ categories:
   - DevOps
 tags:
   - docker
-  - docker-security
-  - container-escape
-  - runc
-  - copy-fail
-  - rootless-docker
-  - seccomp
-  - docker-hardened-images
+  - container-security
+  - runtime-security
+  - supply-chain
 ---
 
 Docker host hardening usually gets treated as a checklist: drop capabilities, add `--read-only`, run as non-root, done. Then a year like the last one happens. Between November 2025 and November 2026 we got three runc escapes in one disclosure, a Linux kernel bug that a default container could reach without any extra privilege, a checkpoint/restore escape, and an authorization bypass in the Engine itself. Each one was stopped by a different control. Some of the controls on that checklist did nothing against some of them.

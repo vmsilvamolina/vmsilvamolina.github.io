@@ -13,15 +13,8 @@ categories:
   - PowerShell
   - Windows
 tags:
-  - Cmdlet
-  - Cmdlets
-  - Drivers
-  - Export-WindowsDriver
-  - Funciones
-  - Get-WindowsDriver
-  - PowerShell
-  - Windows
-  - Windows Server
+  - powershell
+  - windows-server
 ---
 Un tema que siempre está en la vuelta de los que somos partidarios del borrón y cuenta nueva: **_Drivers en Windows_**. Los drivers a veces no los manejamos correctamente y tampoco tenemos apoyo para poder ser mas ordenados con este tema.
 

@@ -8,12 +8,10 @@ excerpt: "If ArgoCD is the GitOps tool with a UI, Flux is the one that lives ent
 categories:
   - IaC & GitOps
 tags:
-  - fluxcd
   - gitops
   - kubernetes
   - cncf
-  - continuous-delivery
-  - flux
+  - ci-cd
 ---
 
 You push a manifest change to your Git repository and then... something has to take it from there. In teams without GitOps tooling, that something is a human running `kubectl apply`, a CI pipeline calling `helm upgrade`, or worse, both — depending on who got to it first. The result is a cluster whose live state exists somewhere between several partial deployments and nobody's sure which commit it reflects.

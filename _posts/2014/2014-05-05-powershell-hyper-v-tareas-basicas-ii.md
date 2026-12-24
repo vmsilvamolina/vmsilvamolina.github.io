@@ -12,13 +12,9 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Hyper-V
-  - PowerShell
-  - Live Migration
-  - Cmdlets
-  - Recursos
-  - Virtual Machine
-  - Windows Server
+  - hyper-v
+  - powershell
+  - windows-server
 ---
 Siguiendo con el post anterior, en esta oportunidad vamos a crear un script que nos permita realizar comprobaciones antes de hacer Live Migration para que no se generen errores.
 

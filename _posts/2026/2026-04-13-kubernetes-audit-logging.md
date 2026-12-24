@@ -10,9 +10,7 @@ categories:
   - Kubernetes
 tags:
   - kubernetes
-  - observability
-  - fluent-bit
-  - kube-apiserver
+  - logging-monitoring
   - devsecops
 ---
 

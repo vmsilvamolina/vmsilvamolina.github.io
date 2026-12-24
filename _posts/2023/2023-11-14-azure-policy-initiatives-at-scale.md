@@ -9,12 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Azure Policy
-  - Terraform
-  - IaC
-  - Compliance
-  - Security
+  - azure
+  - policy-as-code
+  - terraform
+  - iac
 ---
 
 Individual Azure Policy definitions are useful. Thirty individual policy assignments are an administrative nightmare. Thirty separate compliance reports, thirty assignment histories, thirty places to look when an auditor asks you to prove a control is in place, thirty resources to update when scope needs to change. If you have ever tried to explain the governance posture of a multi-subscription Azure estate to someone outside the team using per-policy compliance reports, you already know the problem.

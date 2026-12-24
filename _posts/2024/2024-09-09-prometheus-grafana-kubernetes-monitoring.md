@@ -8,10 +8,8 @@ excerpt: "Most Kubernetes clusters run in production for weeks before anyone ask
 categories:
   - Observability
 tags:
-  - prometheus
-  - grafana
+  - logging-monitoring
   - kubernetes
-  - monitoring
   - cncf
 ---
 

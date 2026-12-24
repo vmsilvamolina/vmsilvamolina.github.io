@@ -11,12 +11,9 @@ categories:
   - DevOps
 tags:
   - aws
-  - aws-credential-daemon
-  - credsd
-  - iam-identity-center
-  - sts
   - ai-agents
-  - least-privilege
+  - iam
+  - active-directory
   - devsecops
 ---
 

@@ -9,11 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure Policy
-  - RBAC
-  - Terraform
-  - Security
-  - Governance
+  - policy-as-code
+  - iam
+  - terraform
+  - azure
 ---
 
 You open the Access Control (IAM) blade on a subscription that has been running for two years and you start scrolling. There is a contractor from a project that ended in Q2. Three service principals with Owner "just in case we need it." A break-glass account that got used once during an incident and never got scoped back down. A developer who asked for Contributor to debug something six months ago. Nobody removed any of it because removing role assignments feels risky and adding them feels urgent, so the list only ever grows.

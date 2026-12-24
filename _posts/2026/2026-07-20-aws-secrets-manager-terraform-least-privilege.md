@@ -9,12 +9,10 @@ categories:
   - AWS
   - Security
 tags:
-  - AWS Secrets Manager
-  - Terraform
-  - IAM
-  - Least Privilege
-  - Resource-Based Policy
-  - AWS Academy
+  - secrets-management
+  - terraform
+  - iam
+  - aws
 ---
 
 You've just been handed access to an AWS account, and the identity you're given — a role, not a user — already has broad permissions baked in. You didn't create it. You can't edit it. You definitely can't run `iam:CreatePolicy` to carve out something narrower. And yet the task in front of you is straightforward on paper: store this database password in AWS Secrets Manager, provision it with Terraform, and make sure only the application can read it.

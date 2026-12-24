@@ -12,9 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - FortiGate
-  - Fortinet
-  - PowerShell
+  - network-security
+  - powershell
 ---
 
 Hace un tiempo comencé a ver temas relacionados con Fortinet, en particular con el producto FortiGate. Lo divertido de esto fue que al verme frente a la consola web de administración de FortiGate, lo primero que dijeron fue: "¿Por qué no administras FortiGate sobre PowerShell?". Luego de esa pregunta es que me puse a escribir este artículo intentando armar algo para trabajar con FortiGate desde PowerShell.

@@ -13,11 +13,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Framework
-  - GitHub
-  - Polaris
-  - PowerShell
-  - PowerShell Polaris
+  - powershell
 ---
 
 PowerShell Polaris es un framework web, multi plataforma, que se ejecuta sobre PowerShell Core 6. Antes de seguir con los detalles de Polaris, quiero recalcar que un **_web framework_** es:

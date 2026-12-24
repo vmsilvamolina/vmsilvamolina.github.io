@@ -9,10 +9,7 @@ excerpt: "El parámetro 'passthru' es utilizado con frecuencia, pero sin conocer
 categories:
   - PowerShell
 tags:
-  - Cmdlet
-  - Parámetro Passthru
-  - Pasthru
-  - PowerShell
+  - powershell
 ---
 El parámetro **_passthru_** es utilizado con frecuencia, pero sin conocer realmente que es lo que permite realizar, o al menos que es lo que hace de manera simple. Básicamente permite agregar una salida a cmdlets que no tienen esta función por defecto, es decir que agrega una funcionalidad o extiende el uso de ciertos cmdlets.
 

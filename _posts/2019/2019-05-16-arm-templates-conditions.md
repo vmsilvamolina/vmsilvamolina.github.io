@@ -10,10 +10,9 @@ categories:
   - Azure
   - DevOps
 tags: 
-  - Azure
-  - Azure DevOps
-  - Azure CLI
-  - PowerShell
+  - azure
+  - ci-cd
+  - powershell
 ---
 
 Azure Resource Manager es "la" solución que ofrece Microsoft para hacer el deploy en Azure de forma nativa. Y cuando digo LA es porque, si bien existen otras soluciones, Azure Resource Manager es la base fundamental de los recursos actuales. También es cierto que algunos templates de ARM pueden volverse muy largos y confusos cuando agrupan la definición de varios recursos, ya que la estructura de JSON no es la mejor aliada para estos casos.

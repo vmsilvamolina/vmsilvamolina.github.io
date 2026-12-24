@@ -9,17 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - oci-cloud-guard
-  - cloud-guard
-  - threat-intelligence
+  - detection
   - terraform
-  - oracle-cloud
   - oci
-  - security-posture
-  - cspm
-  - oci-functions
-  - security-zones
-  - devsecops
+  - policy-as-code
+  - serverless
 ---
 
 OCI Cloud Guard is the continuous CSPM service that catches misconfigurations before they become incidents. A public Object Storage bucket created by a developer who didn't read the documentation. An IAM user provisioned without MFA because it was "just for testing". A database with a public endpoint because the private subnet setup was skipped to save time. These aren't exotic attack scenarios — they are the Monday morning findings in most cloud security reviews. Cloud Guard monitors your tenancy for exactly these issues, scores your security posture, and can remediate problems automatically.

@@ -10,12 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - ISO
-  - Montar
-  - Mount
-  - Mount-DiskImage
-  - VHD
+  - powershell
+  - hyper-v
 ---
 A veces nos encontramos con necesidades muy variadas al momento de crear scripts y de tratar de automatizar cosas.
 

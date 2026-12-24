@@ -10,11 +10,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure Virtual Desktop
-  - Azure
-  - PowerShell
-  - AVD
-  - ARM
+  - azure
+  - powershell
+  - iac
 ---
 Azure Virtual Desktop is a cloud-based virtual desktop experience that allows you to connect to Azure Virtual Machines and virtualized applications. This desktops are organized in pools named Host Pools. Each pool has a set of virtual machines that serve as the desktops or sessions and wen you add a new VM, the default size is taken from the Host Pool info.
 How about to change the default size of the VM? In this article, we will use the PowerShell power to change that.

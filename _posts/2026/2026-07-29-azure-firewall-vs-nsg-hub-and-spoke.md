@@ -9,13 +9,11 @@ categories:
   - Security
   - Azure
 tags:
-  - Azure Firewall
-  - NSG
-  - Defense in Depth
-  - Hub-and-Spoke
-  - Lateral Movement
-  - Terraform
-  - DevSecOps
+  - network-security
+  - detection
+  - terraform
+  - devsecops
+  - azure
 ---
 
 A single compromised VM in a spoke subnet doesn't need to reach the internet to be a problem. If it can reach every other VM in the same VNet by default, an attacker with a foothold has everything needed for lateral movement — internal reconnaissance, credential harvesting from adjacent hosts, staging data on a less-monitored host before exfiltration — and none of it will ever show up in your "centralized" Azure Firewall logs, because that traffic never leaves the subnet's local SDN fabric to reach the firewall in the first place.

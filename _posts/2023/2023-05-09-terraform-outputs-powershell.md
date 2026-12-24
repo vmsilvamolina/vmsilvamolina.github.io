@@ -9,9 +9,9 @@ categories:
   - Terraform
   - Python
 tags:
-  - Terraform
-  - Python
-  - IaC
+  - terraform
+  - python
+  - iac
 ---
 
 After working with Terraform for several years, I recently encountered a scenario where I needed to access Terraform outputs within my CI/CD pipeline. Despite my extensive experience with infrastructure as code, I had never needed to programmatically consume Terraform outputs until now.

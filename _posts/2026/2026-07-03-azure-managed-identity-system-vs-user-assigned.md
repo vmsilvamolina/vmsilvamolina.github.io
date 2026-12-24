@@ -10,11 +10,10 @@ categories:
   - Security
 tags:
   - azure
-  - managed-identity
+  - workload-identity
   - terraform
-  - key-vault
-  - rbac
-  - security
+  - secrets-management
+  - iam
 ---
 
 It's 3 AM, the pager is going off, and the new VM your pipeline just deployed can't read the connection string from Key Vault. Nothing changed in the application code. Nothing changed in the Key Vault policy — at least nothing anyone touched on purpose. What happened is simpler and more common than anyone wants to admit: the blue/green deployment destroyed the old VM, and with it, the **system-assigned managed identity** that had the `Key Vault Secrets User` role. Terraform dutifully created a brand-new VM with a brand-new identity — new object ID, zero role assignments — and nobody wired the RBAC grant to run again. The app is up. The app has no permissions. This is not a Key Vault problem, and it's not a Terraform bug. It's a managed identity type mismatch, and it's one of the most common self-inflicted outages in Azure environments that rely on immutable infrastructure.

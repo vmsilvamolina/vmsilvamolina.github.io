@@ -12,10 +12,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Excel
-  - Excel.Application
-  - Microsoft Excel
-  - PowerShell
+  - powershell
 ---
 A continuación vamos a ver como usar Excel desde PowerShell, como crear archivos, manipularlos y darles formato desde la consola de PowerShell.
 

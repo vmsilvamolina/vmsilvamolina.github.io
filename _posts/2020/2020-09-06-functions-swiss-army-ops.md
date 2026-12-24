@@ -9,10 +9,9 @@ categories:
   - Azure
   - PowerShell
 tags: 
-  - Azure Functions
-  - PowerShell
-  - Serverless
-  - Azure
+  - serverless
+  - powershell
+  - azure
 ---
 
 <div>

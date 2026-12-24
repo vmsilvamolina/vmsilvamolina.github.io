@@ -13,10 +13,9 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - Azure Functions
-  - PowerShell
-  - Serverless
+  - azure
+  - serverless
+  - powershell
 ---
 ## Serverless Computing - Azure Functions
 

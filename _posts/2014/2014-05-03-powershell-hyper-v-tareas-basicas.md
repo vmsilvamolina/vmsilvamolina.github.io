@@ -12,10 +12,9 @@ categories:
   - PowerShell
   - Windows Server
 tags:
-  - Hyper-V
-  - PowerShell
-  - Cmdlets
-  - Windows Server
+  - hyper-v
+  - powershell
+  - windows-server
 ---
 El módulo de Hyper-V para Windows PowerShell en Windows Server 2012 incluye más de 160 cmdlets para automatizar las tareas de administración de Hyper-V.
 

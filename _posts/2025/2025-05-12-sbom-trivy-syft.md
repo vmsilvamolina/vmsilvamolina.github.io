@@ -8,9 +8,6 @@ excerpt: "After a supply chain attack you find out what was actually inside your
 categories:
   - Supply Chain Security
 tags:
-  - sbom
-  - trivy
-  - syft
   - supply-chain
   - cncf
 ---

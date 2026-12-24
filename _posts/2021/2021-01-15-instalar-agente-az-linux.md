@@ -8,10 +8,8 @@ excerpt: 'Azure Virtual Machines use a lightweight process that manages the inte
 categories: 
   - Azure
 tags: 
-  - Bash
-  - Azure
-  - Azure Virtual Machines
-  - WALinuxAgent
+  - linux
+  - azure
 ---
 
 Azure Virtual Machines use a lightweight process that manages the interaction with the Azure Fabric Controller, has a fundamental role in enabling and executing virtual machine extensions. This extension also enables administrative features such as resetting a password of a VM user. Another key point is to work with post-deployment configurations like software installation and configuration or enable backup.

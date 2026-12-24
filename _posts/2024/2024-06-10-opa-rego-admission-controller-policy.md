@@ -8,10 +8,8 @@ excerpt: "Deploying workloads without resource limits is one of the most common 
 categories:
   - Kubernetes Security
 tags:
-  - opa
-  - rego
+  - admission-control
   - kubernetes
-  - admission-controller
   - cncf
 ---
 

@@ -9,16 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - kyverno
-  - OKE
-  - kubernetes
   - admission-control
+  - kubernetes
   - policy-as-code
-  - kyverno-oke
   - oci
   - devsecops
-  - cncf
-  - kyverno-policy
 ---
 
 In the [OPA Gatekeeper post](/gatekeeper-opa-oke-admission-policies/) we covered how to enforce admission control policies on Oracle Kubernetes Engine — no privileged containers, OCIR-only images, mandatory resource limits — using Gatekeeper's validating admission webhook and Rego policies. Gatekeeper is solid, production-proven, and broadly adopted. But if you've ever handed a Rego file to a developer who doesn't live in policy land, you know the reaction: a blank stare followed by a Slack message asking what `data.lib.has_field` does.

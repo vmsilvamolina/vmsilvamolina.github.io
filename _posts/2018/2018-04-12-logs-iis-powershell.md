@@ -9,11 +9,9 @@ excerpt: "Existen numerosas herramientas de análisis de logs para IIS y para lo
 categories:
   - PowerShell
 tags:
-  - IIS
-  - PowerShell
-  - Logs
-  - Analizar
-  - Expresiones regulares
+  - windows-server
+  - powershell
+  - logging-monitoring
 ---
 
 Existen numerosas herramientas de análisis de logs para IIS y para logs en general, y probablemente sea una excelente idea utilizar estos sistemas para realizar un monitoreo continuo de nuestras soluciones. Sin embargo, en el mundo real a veces solo tienes un montón de logs de IIS y algunas preguntas simples por responder con la información que allí se aloja. 

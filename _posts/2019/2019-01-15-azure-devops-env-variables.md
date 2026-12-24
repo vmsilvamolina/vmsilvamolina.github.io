@@ -11,11 +11,9 @@ categories:
   - DevOps
   - PowerShell
 tags: 
-  - Azure DevOps
-  - Pipelines
-  - Variables
-  - DevOps
-  - PowerShell
+  - ci-cd
+  - powershell
+  - azure
 --- 
 
 Azure DevOps es la solución que ofrece Microsoft, siendo la sucesora a VSTS (Visual Studio Team Services), que permite abarcar la totalidad del ciclo de vida del desarrollo para ayudar a ofrecer software más rápido y de mejor calidad. Según palabras del propio Microsoft, Azure DevOps Services representan la oferta más completa que existe en la nube pública.

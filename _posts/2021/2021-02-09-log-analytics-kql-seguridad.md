@@ -9,12 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Log Analytics
-  - KQL
-  - Security
-  - Azure Security Center
-  - PowerShell
+  - azure
+  - logging-monitoring
+  - detection
+  - powershell
 ---
 
 When you start working with **Azure Security Center**, the first impression is that the portal gives you everything you need: alerts, recommendations, secure score. That's fine for getting started. But at some point the uncomfortable moment arrives — someone tells you "check the failed sign-ins from last week" or "who assigned that Owner role at 3 AM yesterday" — and the ASC portal doesn't give you that answer directly.

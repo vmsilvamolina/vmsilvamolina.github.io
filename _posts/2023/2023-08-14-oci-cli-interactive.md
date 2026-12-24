@@ -8,10 +8,7 @@ excerpt: "Working with Oracle Cloud Infrastructure through the command line can 
 categories:
   - Oracle
 tags:
-  - Oracle Cloud
-  - CLI
-  - OCI
-  - Command Line
+  - oci
 ---
 
 Working with Oracle Cloud Infrastructure through the command line can sometimes feel like navigating a maze of parameters, OCIDs, and complex syntax. Whether you're new to OCI or a seasoned cloud engineer, remembering every parameter for every service can be challenging. This is where OCI CLI's interactive mode (`-i`) becomes your best friend—transforming complex commands into guided, user-friendly experiences.

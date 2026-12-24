@@ -10,12 +10,8 @@ dsq_thread_id:
 categories:
   - Office 365
 tags:
-  - Asignar licencias
-  - Connect-MSOLService
-  - Get-MsolAccountSku
-  - Office365
-  - PowerShell
-  - Set-MSOLUser
+  - office-365
+  - powershell
 ---
 A veces la disposición de la organización hace que tengamos que tener bastante flexibilidad a la hora de asignar herramientas de trabajo como Office365. Éste, gracias a los diferentes planes que ofrece ([Planes y Servicios](https://products.office.com/es-es/business/compare-office-365-for-business-plans)) para poder consumir los servicios, nos permite disponer dentro de la misma organización varios planes con diferentes sabores de servicios disponibles.
 

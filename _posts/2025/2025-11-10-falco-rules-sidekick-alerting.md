@@ -8,13 +8,10 @@ excerpt: "Default Falco rules get you started, but production clusters need dete
 categories:
   - Kubernetes Security
 tags:
-  - falco
-  - falco-sidekick
-  - kubernetes
   - runtime-security
+  - kubernetes
   - cncf
-  - alerting
-  - slack
+  - logging-monitoring
 ---
 
 You deployed Falco, watched the default rules fire a few times, and called it done. Then, two weeks later, an incident review reveals that a compromised workload was reading service account tokens for four hours before anyone noticed. The events were there in Falco's logs - they just never made it to anyone's attention.

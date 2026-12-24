@@ -9,12 +9,10 @@ categories:
   - Azure
   - Terraform
 tags:
-  - Azure
-  - Terraform
-  - Azure Monitor
-  - IaC
-  - DevOps
-  - Alerting
+  - azure
+  - terraform
+  - logging-monitoring
+  - iac
 ---
 
 When you configure Azure Monitor alerts through the portal, they feel solid right up until someone deletes and recreates a resource group. The alerts are gone. The action groups that defined who gets notified — also gone. The next time something goes down, nobody hears about it until a user files a ticket. This is the quiet failure mode of manual alert configuration: it works until the infrastructure changes, and infrastructure always changes.

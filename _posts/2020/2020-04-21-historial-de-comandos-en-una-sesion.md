@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Clear-History
-  - Get-History
-  - Historial
-  - PowerShell
-  - sesión
+  - powershell
 ---
 En la consola de PowerShell en reiteradas oportunidades ejecuto muchos comandos y con diferentes configuraciones de parámetros y variables para obtener resultados, así como también a veces ejecuto bloques de código que quiero desarrollar y mejorar. Esto hace que cuando necesito buscar rápido un comando que ya ejecute o quiero simplemente dejar en orden los comandos ejecutados que yo sé que funcionaron se me complique bastante la búsqueda.
 

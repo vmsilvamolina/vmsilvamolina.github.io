@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Redondear
-  - Round
+  - powershell
 ---
 Todos, absolutamente todos los que trabajan con datos, en algún momento tuvimos la necesidad de redondear esos números con montones de decimales.
 

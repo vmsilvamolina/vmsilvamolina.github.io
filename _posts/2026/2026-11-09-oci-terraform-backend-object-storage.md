@@ -10,12 +10,10 @@ categories:
   - Security
   - Terraform
 tags:
-  - terraform-oci-backend
-  - terraform-state
-  - oci-object-storage
-  - oci-vault
-  - oci-iam
-  - oci-always-free
+  - terraform
+  - oci
+  - secrets-management
+  - iam
 ---
 
 Here is a policy I would happily have written a year ago, straight off the HashiCorp documentation for the new Terraform OCI backend, which keeps state in Object Storage:

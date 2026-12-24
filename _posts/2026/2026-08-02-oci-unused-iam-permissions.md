@@ -9,14 +9,11 @@ categories:
   - OCI
   - Security
 tags:
-  - oci-iam
-  - least-privilege
-  - audit-service
-  - oci-sdk-python
-  - iam-access-analyzer
+  - iam
+  - logging-monitoring
+  - python
   - terraform
   - devsecops
-  - oci
 ---
 
 In [an earlier post]({% link _posts/2026/2026-01-09-oci-iam-terraform.md %}), we covered how to grant access in OCI — compartments, dynamic groups, policy statements, all wired up through Terraform so your IAM footprint lives in version control instead of a console click-through. That post answered "how do I give this team what it needs." This post answers a harder question: now that the policies are live, how do you prove that what you granted is actually what people use?

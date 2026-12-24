@@ -12,11 +12,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerCLI
-  - PowerShell
-  - Reporte
-  - Snapshots
-  - VMware
+  - vmware
+  - powershell
 ---
 En oportunidades anteriores se ha hablado sobre la proyección de PowerShell fuera del mundo Microsoft, en donde empresas externas han desarrollado extensiones para utilizarse desde PowerShell. Una de ellas es VMware, en donde ha crecido de manera exponencial el uso de PowerShell para realizar la administración de la plataforma. Es en este post que se pretende mostrar como podemos resolver una situación en la que necesitamos un reporte de snapshots de VMs en VMware con PowerShell.
 

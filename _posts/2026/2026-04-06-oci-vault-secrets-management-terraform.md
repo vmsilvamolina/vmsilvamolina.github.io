@@ -9,12 +9,10 @@ categories:
   - Oracle
   - Terraform
 tags:
-  - OCI
-  - vault
-  - terraform
+  - oci
   - secrets-management
+  - terraform
   - iam
-  - security
 ---
 
 If you've ever opened a Terraform repository and found something like `db_password = "Sup3rS3cr3t!"` hardcoded in a `.tfvars` file — or worse, in `main.tf` itself — you already know exactly what problem we're talking about. Hardcoded credentials are one of the most common vulnerabilities in infrastructure-as-code projects, and the risk doesn't stop there: even when secrets are passed correctly as variables, certain Terraform data sources write the secret value directly into the state file, which often lives in an S3 bucket or a remote backend without additional encryption.

@@ -10,12 +10,7 @@ dsq_thread_id:
 categories:
   - Office 365
 tags:
-  - Descargar Office 365
-  - Instalador
-  - Installer
-  - Office 365
-  - Offline Installer
-  - Pro Plus
+  - office-365
 ---
 Al intentar buscar una manera de poder realizar este procedimiento no encontré nada especifico por lo que pretendo compartir la manera en que me funcionó a mi en lo personal.
 

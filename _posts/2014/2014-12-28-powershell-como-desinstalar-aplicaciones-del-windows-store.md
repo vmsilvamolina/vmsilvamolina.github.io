@@ -11,11 +11,8 @@ categories:
   - PowerShell
   - Windows
 tags:
-  - Desinstalar
-  - Get-AppxPackage
-  - Remove-AppxPackage
-  - Uninstall app
-  - Windows Store
+  - powershell
+  - windows-server
 ---
 Todos sabemos que Windows 8/8.1 viene con aplicaciones ya instaladas del tipo "
 metro"

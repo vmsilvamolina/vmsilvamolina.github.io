@@ -10,14 +10,10 @@ categories:
   - Security
   - Terraform
 tags:
-  - oci-resource-manager
-  - drift-detection
-  - terraform-drift
-  - oci-functions
-  - oci-notifications
-  - iac-security
+  - iac
+  - detection
   - terraform
-  - devsecops
+  - serverless
   - oci
 ---
 

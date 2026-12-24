@@ -9,14 +9,10 @@ categories:
   - Security
   - DevOps
 tags:
-  - shirudo
-  - ebpf
-  - bpf-lsm
-  - linux-security
-  - virtual-patching
-  - ai-agents
-  - tpm-attestation
   - runtime-security
+  - linux
+  - network-security
+  - ai-agents
 ---
 
 On Monday, OpenAI and Cisco announced [Shirudo](https://github.com/shirudo-dev/shirudo), an open source Linux platform where AI agents write eBPF "shields" that block an exploit while the real patch is still on its way. The headline demo had Codex generate a shield that stopped a Java4Shell exploit against a running Elasticsearch, [without a restart](https://linuxiac.com/cisco-and-openai-unveil-shirudo-an-ebpf-based-linux-security-platform/). The press coverage is mostly that one sentence repeated.

@@ -8,10 +8,9 @@ excerpt: "HPA scales on CPU and memory, but most real workloads scale on work â€
 categories:
   - Kubernetes
 tags:
-  - keda
+  - logging-monitoring
   - kubernetes
   - azure
-  - service-bus
   - cncf
 ---
 

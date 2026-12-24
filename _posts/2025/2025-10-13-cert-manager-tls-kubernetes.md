@@ -8,11 +8,9 @@ excerpt: "Manual TLS certificate rotation is the kind of operational work that f
 categories:
   - Kubernetes
 tags:
-  - cert-manager
-  - kubernetes
   - tls
+  - kubernetes
   - cncf
-  - lets-encrypt
 ---
 
 Manual TLS certificate management is the kind of operational work that scales badly. You get a certificate, you put it in a Secret, you update your Ingress, and everything works. Then ninety days later it expires. Or your team rotates to a new domain. Or you add a new service behind an Ingress and forget to provision a certificate for it at all. The failure mode is always the same: a browser shows a certificate warning, a client library throws a TLS error, and someone is scrambling at an inconvenient hour.

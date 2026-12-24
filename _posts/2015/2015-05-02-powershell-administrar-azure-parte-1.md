@@ -11,11 +11,8 @@ categories:
   - Azure
   - PowerShell
 tags:
-  - Azure
-  - Cloud
-  - New-AzureService
-  - New-AzureVM
-  - PowerShell
+  - azure
+  - powershell
 ---
 Nos encontramos en un momento que necesitamos tener conocimiento sobre las nuevas tecnologías y por sobretodo, las tecnologías de nube. Microsoft esta apostando fuertemente a Azure, por lo que es una buena oportunidad escribir algo sobre este tema. Entonces, por que no comenzar con la parte de administración de la plataforma?
 

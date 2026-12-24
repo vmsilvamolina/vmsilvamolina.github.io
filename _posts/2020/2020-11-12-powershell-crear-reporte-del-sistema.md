@@ -10,14 +10,8 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - .Net
-  - .Net Framework
-  - Chart
-  - Checklist
-  - Get-WmiObject
-  - Gráfica
-  - HTML
-  - Reporte
+  - windows-server
+  - powershell
 ---
 Un excelente uso que podemos darle a nuestro querido lengueje de scripting es la de generar reportes. A todo el mundo le gustan los reportes!!! Ya sea con colores, información detallada, gráficas, etc. Existen muchos recursos para poder generar un reporte. Hoy, quiero compartir como armar un reporte del sistema (localhost :)), en donde se muestre el estado de uso del disco (o discos) locales, uso de memoria y CPU por medio de una gráfica con .NET (para los que no se acuerdan, este tema ya lo tramamos en un [post anterior](http://blog.victorsilva.com.uy/powershell-como-crear-una-grafica/)).
 

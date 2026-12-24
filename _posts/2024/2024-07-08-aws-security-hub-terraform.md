@@ -9,10 +9,8 @@ categories:
   - Cloud Security
 tags:
   - aws
-  - security-hub
+  - detection
   - terraform
-  - cloud-security
-  - findings
 ---
 
 When you start enabling AWS security services across an account, you quickly run into a coordination problem. GuardDuty is generating threat detections in one console. Inspector is flagging EC2 and ECR vulnerabilities in another. Config is reporting resource misconfigurations somewhere else. Macie has its own S3 data findings. Each service uses different severity labels, different finding schemas, and different notification mechanisms. If you want to know whether your account is in a good state right now, you are context-switching between four different UIs and trying to mentally normalize what HIGH means in GuardDuty versus CRITICAL in Inspector.

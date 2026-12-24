@@ -9,10 +9,8 @@ categories:
   - Oracle
   - Security
 tags:
-  - Oracle Cloud
-  - Cloud Guard
-  - Detection Rules
-  - Security
+  - oci
+  - detection
 ---
 
 In Oracle Cloud Infrastructure (OCI) environments, it's common to encounter scenarios where public datasets are hosted in Object Storage to facilitate access for researchers, open-source communities, or partners. However, Cloud Guard, OCI's automated security service, can generate constant alerts about these intentionally public buckets, creating noise in the monitoring system and making it difficult to identify real threats.

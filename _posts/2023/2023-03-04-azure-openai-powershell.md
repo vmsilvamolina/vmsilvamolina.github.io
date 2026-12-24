@@ -8,9 +8,9 @@ excerpt: 'As artificial intelligence (AI) continues to transform the way we work
 categories:
   - Azure
 tags:
-  - Azure OpenAI
-  - Azure
-  - PowerShell
+  - ai-agents
+  - azure
+  - powershell
 ---
 
 As artificial intelligence (AI) continues to transform the way we work and live, more and more businesses are turning to powerful AI tools to improve their operations. One such tool is Azure OpenAI, a platform that provides access to cutting-edge AI models and technologies. While Azure OpenAI is a powerful resource, getting started with it can be daunting, especially for those who are unfamiliar with the platform. 

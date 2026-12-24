@@ -8,10 +8,8 @@ excerpt: "Pushing an unsigned image to a registry and hoping nobody tampers with
 categories:
   - Supply Chain Security
 tags:
-  - cosign
-  - sigstore
-  - container-security
   - supply-chain
+  - container-security
   - cncf
 ---
 

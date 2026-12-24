@@ -10,9 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - Cmdlets
-  - Eliminar caracter
-  - PowerShell
+  - powershell
 ---
 Esto es bien cortito... No tengo ganas de escribir, pero si de compartir un "tip" importante!
 

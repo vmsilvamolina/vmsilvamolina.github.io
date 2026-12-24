@@ -9,12 +9,10 @@ categories:
   - Azure
   - Security
 tags:
-  - Azure
-  - Azure AD
-  - Identity Protection
-  - Security
-  - Conditional Access
-  - PowerShell
+  - azure
+  - iam
+  - policy-as-code
+  - powershell
 ---
 
 When a user's credentials get leaked in a third-party breach, the attacker typically doesn't move immediately. They wait, try a few quiet sign-ins from a residential proxy, and by the time someone notices something is wrong, the account has been used as a pivot point for weeks. Traditional security monitoring — alerts on failed sign-ins, reviewing audit logs on a schedule — catches these events after the fact, if it catches them at all.

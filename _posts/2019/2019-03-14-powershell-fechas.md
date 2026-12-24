@@ -10,11 +10,7 @@ dsq_thread_id:
 categories:
   - PowerShell
 tags:
-  - PowerShell
-  - Dates
-  - Fechas
-  - Cmdlets
-  - Script
+  - powershell
 ---
 En algunos casos debemos trabajar con fechas sobre nuestros scripts. Vamos a ver algunas maneras de trabajar con las fechas, de darles formato y de crear un objeto en X días hacia adelante.
 

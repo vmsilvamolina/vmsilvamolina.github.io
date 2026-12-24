@@ -8,9 +8,7 @@ permalink: /clases-powershell/
 categories:
   - PowerShell
 tags:
-  - Clases
-  - PowerShell
-  - PowerShell v5.0
+  - powershell
 ---
 
 En programación orientada a objetos, aunque suene un redundante, se utilizan objetos. Y estos objetos se pueden agrupar en las llamadas clases. Las clases dan forma a un objeto, como si fuese un template, definiendo como debe verse un objeto y potencialmente lo que se necesita para crear uno nuevo.
